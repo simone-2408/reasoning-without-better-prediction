@@ -2,8 +2,10 @@
 
 **A Controlled Audit of Reinforcement Learning and Positional Encoding in Language Models**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24839328.svg)](https://doi.org/10.5281/zenodo.24839328)
+
 **Author:** Simone Suma  
-**Preprint:** [`paper/main.pdf`](paper/main.pdf) · **LaTeX source:** [`paper/main.tex`](paper/main.tex)
+**Preprint (Zenodo):** [doi.org/10.5281/zenodo.24839328](https://doi.org/10.5281/zenodo.24839328) · **Local PDF:** [`paper/main.pdf`](paper/main.pdf) · **LaTeX source:** [`paper/main.tex`](paper/main.tex)
 
 ---
 
@@ -171,10 +173,12 @@ If you find this audit or codebase useful, please cite:
 
 ```bibtex
 @misc{suma2026reasoning,
-  title  = {Reasoning Without Better Prediction: A Controlled Audit of Reinforcement Learning and Positional Encoding in Language Models},
-  author = {Simone Suma},
-  year   = {2026},
-  url    = {https://github.com/simone-2408/reasoning-without-better-prediction}
+  title     = {Reasoning Without Better Prediction: A Controlled Audit of Reinforcement Learning and Positional Encoding in Language Models},
+  author    = {Simone Suma},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24839328},
+  url       = {https://doi.org/10.5281/zenodo.24839328}
 }
 ```
 
