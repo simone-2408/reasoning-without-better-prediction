@@ -1,0 +1,2281 @@
+{
+  "kind": "verified_phase1_secondary_benchmark",
+  "drive_run_dir": "artifacts/phase1/phase1_completion/20261201T224302.861151Z/secondary",
+  "log": "20261201T224302.861151Z.log",
+  "exit_status": 0,
+  "artifact_sha256": {
+    "summary_secondary_key.json": "b8c65e9378f51eaac9ac7b4e3ab1d4078bb1d700825b883e714455e1c8036b83",
+    "20261201T224302.861151Z.log": "5731100e912ef2362db96cb5c0bcd175e1ea0de7b5a45ce65b0a0644eaff398e"
+  },
+  "summary": {
+    "scope": "key",
+    "documents": 420,
+    "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+    "eligible_clusters": {
+      "arxiv_cs": 100,
+      "arxiv_math": 100,
+      "arxiv_physics": 100,
+      "github_cpp": 40,
+      "github_javascript": 40,
+      "github_python": 40
+    },
+    "contrasts": {
+      "focal_native_rl_math1_vs_mid2": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 3.2068659434237983,
+            "log_ppl_after": 3.0372864692669577,
+            "ppl_before": 24.70154873336183,
+            "ppl_after": 20.848593110780026,
+            "delta_log_ppl": -0.1695794741568408,
+            "ppl_ratio_after_before": 0.8440196740628648,
+            "bpb_before_aligned": 0.9593837224673877,
+            "bpb_after_aligned": 0.9086513906390872,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              -0.18297005214826967,
+              -0.1566526490790709
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.9295726010304244,
+            "log_ppl_after": 2.7685001867040677,
+            "ppl_before": 18.719628036939383,
+            "ppl_after": 15.934716978345433,
+            "delta_log_ppl": -0.16107241432635652,
+            "ppl_ratio_after_before": 0.8512304275972529,
+            "bpb_before_aligned": 1.0132672521392545,
+            "bpb_after_aligned": 0.9575562577769722,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              -0.1756913510034771,
+              -0.14692823397894328
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.956641832200218,
+            "log_ppl_after": 2.803013684652378,
+            "ppl_before": 19.233274620870144,
+            "ppl_after": 16.494280503327733,
+            "delta_log_ppl": -0.1536281475478398,
+            "ppl_ratio_after_before": 0.8575908589913073,
+            "bpb_before_aligned": 0.904829844259387,
+            "bpb_after_aligned": 0.8578145679057658,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              -0.1641300981200545,
+              -0.1432499653070068
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.1859403793115464,
+            "log_ppl_after": 1.0206849085548804,
+            "ppl_before": 3.27376395429667,
+            "ppl_after": 2.7750947993834676,
+            "delta_log_ppl": -0.165255470756666,
+            "ppl_ratio_after_before": 0.8476771197084257,
+            "bpb_before_aligned": 0.5215399816258953,
+            "bpb_after_aligned": 0.44886572524207685,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.18402199754316698,
+              -0.14709276939115037
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4907754121766421,
+            "log_ppl_after": 1.333378368421913,
+            "ppl_before": 4.440537431175871,
+            "ppl_after": 3.793838746699995,
+            "delta_log_ppl": -0.15739704375472935,
+            "ppl_ratio_after_before": 0.854364771269448,
+            "bpb_before_aligned": 0.6684210104680925,
+            "bpb_after_aligned": 0.5978486826902846,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.1736912581318232,
+              -0.14174868269770471
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.6558797355450918,
+            "log_ppl_after": 1.477442388998938,
+            "ppl_before": 5.237685674220761,
+            "ppl_after": 4.381724590427193,
+            "delta_log_ppl": -0.1784373465461536,
+            "ppl_ratio_after_before": 0.8365764696406847,
+            "bpb_before_aligned": 0.6709463660798513,
+            "bpb_after_aligned": 0.5986452884906251,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.1968073215974092,
+              -0.16125769138399274
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.91611472163732,
+          "log_ppl_after": 1.750927539759608,
+          "ppl_before": 6.794508562834525,
+          "ppl_after": 5.7599427749826795,
+          "delta_log_ppl": -0.16518718187771203,
+          "ppl_ratio_after_before": 0.847735008605207,
+          "bpb_before_aligned": 0.7439083785110122,
+          "bpb_after_aligned": 0.6797764519442939,
+          "delta_log_ppl_ci95": [
+            -0.17268973836794696,
+            -0.15785621607964492
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.164228316181431,
+          "delta_log_ppl_ci95": [
+            -0.17064214906924868,
+            -0.15792513954756737
+          ]
+        },
+        "rope_from": {
+          "before": "mid_2_47684",
+          "after": "rl_math1"
+        }
+      },
+      "focal_fixed_yarn_rl_math1_vs_mid2": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 3.032622032994142,
+            "log_ppl_after": 3.0372864692669577,
+            "ppl_before": 20.75157262567777,
+            "ppl_after": 20.848593110780026,
+            "delta_log_ppl": 0.004664436272815265,
+            "ppl_ratio_after_before": 1.0046753316894255,
+            "bpb_before_aligned": 0.9072559521288488,
+            "bpb_after_aligned": 0.9086513906390872,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.003172813586772583,
+              0.006150878237938311
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.7651145618623967,
+            "log_ppl_after": 2.7685001867040677,
+            "ppl_before": 15.880859227213787,
+            "ppl_after": 15.934716978345433,
+            "delta_log_ppl": 0.003385624841671039,
+            "ppl_ratio_after_before": 1.0033913625428625,
+            "bpb_before_aligned": 0.956385253249251,
+            "bpb_after_aligned": 0.9575562577769722,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.001445820822946436,
+              0.0053379333465266715
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.799987567248509,
+            "log_ppl_after": 2.803013684652378,
+            "ppl_before": 16.444442320161333,
+            "ppl_after": 16.494280503327733,
+            "delta_log_ppl": 0.003026117403868974,
+            "ppl_ratio_after_before": 1.0030307007191905,
+            "bpb_before_aligned": 0.8568884762468326,
+            "bpb_after_aligned": 0.8578145679057658,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0014260547980921843,
+              0.004645300009790228
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0177734028057468,
+            "log_ppl_after": 1.0206849085548804,
+            "ppl_before": 2.7670268455668783,
+            "ppl_after": 2.7750947993834676,
+            "delta_log_ppl": 0.002911505749133522,
+            "ppl_ratio_after_before": 1.0029157482984001,
+            "bpb_before_aligned": 0.44758533486040497,
+            "bpb_after_aligned": 0.44886572524207685,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0018010803216529315,
+              0.0040516461314337145
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.3292335612630046,
+            "log_ppl_after": 1.333378368421913,
+            "ppl_before": 3.7781465597126362,
+            "ppl_after": 3.793838746699995,
+            "delta_log_ppl": 0.00414480715890824,
+            "ppl_ratio_after_before": 1.0041534087519761,
+            "bpb_before_aligned": 0.5959902698356564,
+            "bpb_after_aligned": 0.5978486826902846,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0030022351745631584,
+              0.005322134655945383
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.471500836813726,
+            "log_ppl_after": 1.477442388998938,
+            "ppl_before": 4.355767534075765,
+            "ppl_after": 4.381724590427193,
+            "delta_log_ppl": 0.0059415521852123395,
+            "ppl_ratio_after_before": 1.0059592382165399,
+            "bpb_before_aligned": 0.5962378293243774,
+            "bpb_after_aligned": 0.5986452884906251,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.00469108047172736,
+              0.007280485185009947
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.746782657980682,
+          "log_ppl_after": 1.750927539759608,
+          "ppl_before": 5.736117902875493,
+          "ppl_after": 5.7599427749826795,
+          "delta_log_ppl": 0.004144881778926056,
+          "ppl_ratio_after_before": 1.0041534836819241,
+          "bpb_before_aligned": 0.6781672516973244,
+          "bpb_after_aligned": 0.6797764519442939,
+          "delta_log_ppl_ci95": [
+            0.003581816108764183,
+            0.004694540232010486
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.0040123406019348965,
+          "delta_log_ppl_ci95": [
+            0.003417319059843504,
+            0.0045998353450915
+          ]
+        },
+        "rope_from": {
+          "before": "rl_math1",
+          "after": "rl_math1"
+        }
+      },
+      "rl_code1_vs_rl_math1": {
+        "before": "rl_math1",
+        "after": "rl_code1",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 3.0372864692669577,
+            "log_ppl_after": 3.042288072974281,
+            "ppl_before": 20.848593110780026,
+            "ppl_after": 20.953130721299214,
+            "delta_log_ppl": 0.005001603707323512,
+            "ppl_ratio_after_before": 1.0050141326066333,
+            "bpb_before_aligned": 0.9086513906390872,
+            "bpb_after_aligned": 0.9101476980207159,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.003657153588721799,
+              0.006441097713264738
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.7685001867040677,
+            "log_ppl_after": 2.7702604928381906,
+            "ppl_before": 15.934716978345433,
+            "ppl_after": 15.962791661156578,
+            "delta_log_ppl": 0.0017603061341227568,
+            "ppl_ratio_after_before": 1.0017618563824695,
+            "bpb_before_aligned": 0.9575562577769722,
+            "bpb_after_aligned": 0.9581651044595288,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.00014912137351688335,
+              0.0033154753025717225
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.803013684652378,
+            "log_ppl_after": 2.8049607565207353,
+            "ppl_before": 16.494280503327733,
+            "ppl_after": 16.52642733882813,
+            "delta_log_ppl": 0.0019470718683573757,
+            "ppl_ratio_after_before": 1.0019489686436405,
+            "bpb_before_aligned": 0.8578145679057658,
+            "bpb_after_aligned": 0.8584104360681588,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0006032314160033736,
+              0.003295264758299957
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0206849085548804,
+            "log_ppl_after": 1.0141173267565537,
+            "ppl_before": 2.7750947993834676,
+            "ppl_after": 2.756928855746916,
+            "delta_log_ppl": -0.006567581798326607,
+            "ppl_ratio_after_before": 0.993453937631036,
+            "bpb_before_aligned": 0.44886572524207685,
+            "bpb_after_aligned": 0.44597750543762577,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.008969800220169608,
+              -0.004444885528976636
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.333378368421913,
+            "log_ppl_after": 1.3241474547045327,
+            "ppl_before": 3.793838746699995,
+            "ppl_after": 3.7589792884275055,
+            "delta_log_ppl": -0.009230913717380258,
+            "ppl_ratio_after_before": 0.9908115603746175,
+            "bpb_before_aligned": 0.5978486826902846,
+            "bpb_after_aligned": 0.593709805281845,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.011567315520268876,
+              -0.007000140677532979
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.477442388998938,
+            "log_ppl_after": 1.4677470906674075,
+            "ppl_before": 4.381724590427193,
+            "ppl_after": 4.339447737829589,
+            "delta_log_ppl": -0.009695298331530575,
+            "ppl_ratio_after_before": 0.9903515495496988,
+            "bpb_before_aligned": 0.5986452884906251,
+            "bpb_after_aligned": 0.5947168478895576,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.011789268869551488,
+              -0.007785129843876154
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.750927539759608,
+          "log_ppl_after": 1.7458085230431184,
+          "ppl_before": 5.7599427749826795,
+          "ppl_after": 5.730532870749433,
+          "delta_log_ppl": -0.005119016716489643,
+          "ppl_ratio_after_before": 0.9948940631214284,
+          "bpb_before_aligned": 0.6797764519442939,
+          "bpb_after_aligned": 0.6777890555832449,
+          "delta_log_ppl_ci95": [
+            -0.006062024721298689,
+            -0.0041980534959390236
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.0027974686895722994,
+          "delta_log_ppl_ci95": [
+            -0.0035772328336453447,
+            -0.0020575358089625867
+          ]
+        },
+        "rope_from": {
+          "before": "rl_math1",
+          "after": "rl_code1"
+        }
+      },
+      "rl_code2_vs_mid2_yarn": {
+        "before": "mid_2_47684",
+        "after": "rl_code2",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 3.032622032994142,
+            "log_ppl_after": 3.0419704682157582,
+            "ppl_before": 20.75157262567777,
+            "ppl_after": 20.94647696396461,
+            "delta_log_ppl": 0.00934843522161605,
+            "ppl_ratio_after_before": 1.0093922683259997,
+            "bpb_before_aligned": 0.9072559521288488,
+            "bpb_after_aligned": 0.9100526816274894,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.007161335970638394,
+              0.011593111750292538
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.7651145618623967,
+            "log_ppl_after": 2.7703757279277395,
+            "ppl_before": 15.880859227213787,
+            "ppl_after": 15.96463124087313,
+            "delta_log_ppl": 0.00526116606534255,
+            "ppl_ratio_after_before": 1.005275030302881,
+            "bpb_before_aligned": 0.956385253249251,
+            "bpb_after_aligned": 0.9582049614483934,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0028694884909399253,
+              0.00789646852875509
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.799987567248509,
+            "log_ppl_after": 2.8042919565156406,
+            "ppl_before": 16.444442320161333,
+            "ppl_after": 16.51537815939721,
+            "delta_log_ppl": 0.004304389267131521,
+            "ppl_ratio_after_before": 1.0043136664567154,
+            "bpb_before_aligned": 0.8568884762468326,
+            "bpb_after_aligned": 0.8582057612246049,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0020751840672447617,
+              0.0066153678695367165
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0177734028057468,
+            "log_ppl_after": 1.014387762442836,
+            "ppl_before": 2.7670268455668783,
+            "ppl_after": 2.7576745285177697,
+            "delta_log_ppl": -0.0033856403629108963,
+            "ppl_ratio_after_before": 0.9966200844548755,
+            "bpb_before_aligned": 0.44758533486040497,
+            "bpb_after_aligned": 0.44609643470701826,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.005260212965887712,
+              -0.001528983469567136
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.3292335612630046,
+            "log_ppl_after": 1.3238206545658788,
+            "ppl_before": 3.7781465597126362,
+            "ppl_after": 3.757751054179343,
+            "delta_log_ppl": -0.005412906697125886,
+            "ppl_ratio_after_before": 0.9946017166854308,
+            "bpb_before_aligned": 0.5959902698356564,
+            "bpb_after_aligned": 0.5935632774567173,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.007330236754118152,
+              -0.0034955623844690367
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.471500836813726,
+            "log_ppl_after": 1.4676142549694586,
+            "ppl_before": 4.355767534075765,
+            "ppl_after": 4.3388713425444045,
+            "delta_log_ppl": -0.0038865818442672326,
+            "ppl_ratio_after_before": 0.9961209611396432,
+            "bpb_before_aligned": 0.5962378293243774,
+            "bpb_after_aligned": 0.5946630241565223,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.005825919171035597,
+              -0.001958523356652254
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.746782657980682,
+          "log_ppl_after": 1.745666758699543,
+          "ppl_before": 5.736117902875493,
+          "ppl_after": 5.729720543099582,
+          "delta_log_ppl": -0.0011158992811389512,
+          "ppl_ratio_after_before": 0.9988847231029364,
+          "bpb_before_aligned": 0.6781672516973244,
+          "bpb_after_aligned": 0.6777340172905116,
+          "delta_log_ppl_ci95": [
+            -0.0020019648431714382,
+            -0.00024372962287270056
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.0010381436082976846,
+          "delta_log_ppl_ci95": [
+            0.00016079533740150139,
+            0.0019128924651518671
+          ]
+        },
+        "rope_from": {
+          "before": "rl_math1",
+          "after": "rl_code2"
+        }
+      },
+      "rl_stem_vs_mid2_yarn": {
+        "before": "mid_2_47684",
+        "after": "rl_stem",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 3.032622032994142,
+            "log_ppl_after": 3.0412902576695116,
+            "ppl_before": 20.75157262567777,
+            "ppl_after": 20.932233794153344,
+            "delta_log_ppl": 0.00866822467536957,
+            "ppl_ratio_after_before": 1.008705902522878,
+            "bpb_before_aligned": 0.9072559521288488,
+            "bpb_after_aligned": 0.9098491860846658,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.006476137818408613,
+              0.010833965763346888
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.7651145618623967,
+            "log_ppl_after": 2.770908915276255,
+            "ppl_before": 15.880859227213787,
+            "ppl_after": 15.973145649960372,
+            "delta_log_ppl": 0.0057943534138582145,
+            "ppl_ratio_after_before": 1.0058111731504074,
+            "bpb_before_aligned": 0.956385253249251,
+            "bpb_after_aligned": 0.9583893778643975,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.003336280333447502,
+              0.008287525234486842
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.799987567248509,
+            "log_ppl_after": 2.806356541969132,
+            "ppl_before": 16.444442320161333,
+            "ppl_after": 16.54951079164779,
+            "delta_log_ppl": 0.0063689747206228334,
+            "ppl_ratio_after_before": 1.0063892997671098,
+            "bpb_before_aligned": 0.8568884762468326,
+            "bpb_after_aligned": 0.8588375924170062,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0039375177320331205,
+              0.008817773950001329
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0177734028057468,
+            "log_ppl_after": 1.014800516897403,
+            "ppl_before": 2.7670268455668783,
+            "ppl_after": 2.758813005903305,
+            "delta_log_ppl": -0.002972885908343893,
+            "ppl_ratio_after_before": 0.9970315287411348,
+            "bpb_before_aligned": 0.44758533486040497,
+            "bpb_after_aligned": 0.44627795137885623,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.0049611316346072545,
+              -0.0011424688504492974
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.3292335612630046,
+            "log_ppl_after": 1.3238415349658021,
+            "ppl_before": 3.7781465597126362,
+            "ppl_after": 3.757829518343345,
+            "delta_log_ppl": -0.005392026297202559,
+            "ppl_ratio_after_before": 0.9946224845838599,
+            "bpb_before_aligned": 0.5959902698356564,
+            "bpb_after_aligned": 0.5935726396301887,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.007361716780893543,
+              -0.003481724526688421
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.471500836813726,
+            "log_ppl_after": 1.4674269914062044,
+            "ppl_before": 4.355767534075765,
+            "ppl_after": 4.338058906108543,
+            "delta_log_ppl": -0.00407384540752147,
+            "ppl_ratio_after_before": 0.9959344414437444,
+            "bpb_before_aligned": 0.5962378293243774,
+            "bpb_after_aligned": 0.5945871467817543,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.005937000656996259,
+              -0.002209351745035973
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.746782657980682,
+          "log_ppl_after": 1.7459105693367232,
+          "ppl_before": 5.736117902875493,
+          "ppl_after": 5.731117680227586,
+          "delta_log_ppl": -0.0008720886439587206,
+          "ppl_ratio_after_before": 0.999128291514824,
+          "bpb_before_aligned": 0.6781672516973244,
+          "bpb_after_aligned": 0.6778286738231922,
+          "delta_log_ppl_ci95": [
+            -0.0017611054155026238,
+            -4.0183724939438924e-06
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.0013987991994637826,
+          "delta_log_ppl_ci95": [
+            0.0005124738387516109,
+            0.0022682047499577897
+          ]
+        },
+        "rope_from": {
+          "before": "rl_math1",
+          "after": "rl_stem"
+        }
+      },
+      "mopd_vs_mid2_yarn": {
+        "before": "mid_2_47684",
+        "after": "rl-mopd_249",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 3.032622032994142,
+            "log_ppl_after": 3.041441677888362,
+            "ppl_before": 20.75157262567777,
+            "ppl_after": 20.93540359755559,
+            "delta_log_ppl": 0.008819644894220133,
+            "ppl_ratio_after_before": 1.0088586525558236,
+            "bpb_before_aligned": 0.9072559521288488,
+            "bpb_after_aligned": 0.9098944857934097,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.006579801089058979,
+              0.011139753965068645
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.7651145618623967,
+            "log_ppl_after": 2.771377177408691,
+            "ppl_before": 15.880859227213787,
+            "ppl_after": 15.980627020688734,
+            "delta_log_ppl": 0.006262615546294335,
+            "ppl_ratio_after_before": 1.0062822667242075,
+            "bpb_before_aligned": 0.956385253249251,
+            "bpb_after_aligned": 0.9585513382418421,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.003710399071375529,
+              0.008887350468512176
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.799987567248509,
+            "log_ppl_after": 2.8049857822447812,
+            "ppl_before": 16.444442320161333,
+            "ppl_after": 16.526840929813364,
+            "delta_log_ppl": 0.004998214996272392,
+            "ppl_ratio_after_before": 1.0050107269099062,
+            "bpb_before_aligned": 0.8568884762468326,
+            "bpb_after_aligned": 0.8584180947645029,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0025505175382757998,
+              0.0074703774654746495
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0177734028057468,
+            "log_ppl_after": 1.0132410853100426,
+            "ppl_before": 2.7670268455668783,
+            "ppl_after": 2.754514178493072,
+            "delta_log_ppl": -0.004532317495704253,
+            "ppl_ratio_after_before": 0.9954779379557326,
+            "bpb_before_aligned": 0.44758533486040497,
+            "bpb_after_aligned": 0.4455921614895779,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.0066051441659721296,
+              -0.002483201954284602
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.3292335612630046,
+            "log_ppl_after": 1.3227558097423526,
+            "ppl_before": 3.7781465597126362,
+            "ppl_after": 3.753751762111826,
+            "delta_log_ppl": -0.006477751520652097,
+            "ppl_ratio_after_before": 0.993543183882558,
+            "bpb_before_aligned": 0.5959902698356564,
+            "bpb_after_aligned": 0.593085831526821,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.008469750984998596,
+              -0.004530106554172256
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.471500836813726,
+            "log_ppl_after": 1.466158410677714,
+            "ppl_before": 4.355767534075765,
+            "ppl_after": 4.332559217318356,
+            "delta_log_ppl": -0.005342426136011899,
+            "ppl_ratio_after_before": 0.9946718192429126,
+            "bpb_before_aligned": 0.5962378293243774,
+            "bpb_after_aligned": 0.5940731302070063,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.007413518642950915,
+              -0.003240129005896909
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.746782657980682,
+          "log_ppl_after": 1.7449128291605072,
+          "ppl_before": 5.736117902875493,
+          "ppl_after": 5.72540236553707,
+          "delta_log_ppl": -0.0018698288201748957,
+          "ppl_ratio_after_before": 0.9981319182206747,
+          "bpb_before_aligned": 0.6781672516973244,
+          "bpb_after_aligned": 0.6774413132605481,
+          "delta_log_ppl_ci95": [
+            -0.0028150242936876256,
+            -0.0009446301696107616
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.000621330047403102,
+          "delta_log_ppl_ci95": [
+            -0.0002926719161861073,
+            0.0015317009217033952
+          ]
+        },
+        "rope_from": {
+          "before": "rl_math1",
+          "after": "rl-mopd_249"
+        }
+      }
+    },
+    "trajectory_vs_pretrain": [
+      {
+        "before": "pretrain_600000",
+        "after": "pretrain_600000",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 2.8867127417443936,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 17.934258058030142,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.8636049229148526,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.6689646041411184,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 14.425025845972982,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.9231293430119428,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.632855713334004,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 13.913446036702029,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8057406206962306,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.0030861685768073,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.726683862799404,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.4411263424831128,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.359813757842202,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.8954677339152513,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.6097015543999326,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.4897588562495243,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.436025670147861,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.603635801247883,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.7142555420862218,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.552540340723551,
+          "delta_log_ppl": 0.0,
+          "ppl_ratio_after_before": 1.0,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6655389921419617,
+          "delta_log_ppl_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.0,
+          "delta_log_ppl_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "pretrain_600000"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "mid_2_47684",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.2068659434237983,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 24.70154873336183,
+            "delta_log_ppl": 0.32015320167940464,
+            "ppl_ratio_after_before": 1.3773387587841472,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9593837224673877,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.3037170948392278,
+              0.3373982294029948
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.9295726010304244,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 18.719628036939383,
+            "delta_log_ppl": 0.260607996889306,
+            "ppl_ratio_after_before": 1.2977188558844297,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 1.0132672521392545,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.24319575540139976,
+              0.2786594257198125
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.956641832200218,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 19.233274620870144,
+            "delta_log_ppl": 0.32378611886621367,
+            "ppl_ratio_after_before": 1.3823516165682486,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.904829844259387,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.3080953850259213,
+              0.3401442156795115
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.1859403793115464,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 3.27376395429667,
+            "delta_log_ppl": 0.182854210734739,
+            "ppl_ratio_after_before": 1.2006393549913026,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.5215399816258953,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.1637314586850417,
+              0.2033256455224308
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.4907754121766421,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 4.440537431175871,
+            "delta_log_ppl": 0.13096165433444013,
+            "ppl_ratio_after_before": 1.139924069326787,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.6684210104680925,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.11397412153773342,
+              0.14934547816208876
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.6558797355450918,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 5.237685674220761,
+            "delta_log_ppl": 0.16612087929556735,
+            "ppl_ratio_after_before": 1.1807158171936771,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.6709463660798513,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.14750399111884915,
+              0.18692719226013405
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.91611472163732,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 6.794508562834525,
+          "delta_log_ppl": 0.20185917955109836,
+          "ppl_ratio_after_before": 1.223675677419596,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.7439083785110122,
+          "delta_log_ppl_ci95": [
+            0.19325150673087346,
+            0.21077287276248935
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.23074734363327845,
+          "delta_log_ppl_ci95": [
+            0.22332439908638094,
+            0.2381761962506355
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "mid_2_47684"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "mid_2_47684",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.032622032994142,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 20.75157262567777,
+            "delta_log_ppl": 0.14590929124974858,
+            "ppl_ratio_after_before": 1.1570912249913883,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9072559521288488,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.13334899001280837,
+              0.15853495501032228
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.7651145618623967,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 15.880859227213787,
+            "delta_log_ppl": 0.09614995772127845,
+            "ppl_ratio_after_before": 1.1009241436920705,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.956385253249251,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.07964375011318442,
+              0.11394197694721238
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.799987567248509,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 16.444442320161333,
+            "delta_log_ppl": 0.1671318539145049,
+            "ppl_ratio_after_before": 1.1819100945073444,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8568884762468326,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.15341135306507422,
+              0.18146513692308391
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.0177734028057468,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.7670268455668783,
+            "delta_log_ppl": 0.014687234228939488,
+            "ppl_ratio_after_before": 1.0147956216405871,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.44758533486040497,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.006000592781034244,
+              0.02426017652838521
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.3292335612630046,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.7781465597126362,
+            "delta_log_ppl": -0.030580196579197465,
+            "ppl_ratio_after_before": 0.9698826476776645,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.5959902698356564,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.04514631358948144,
+              -0.014341576298464876
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.471500836813726,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.355767534075765,
+            "delta_log_ppl": -0.01825801943579859,
+            "ppl_ratio_after_before": 0.9819076484132653,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.5962378293243774,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.0296731352328818,
+              -0.006639984516687576
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.746782657980682,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.736117902875493,
+          "delta_log_ppl": 0.03252711589446026,
+          "ppl_ratio_after_before": 1.0330619051617767,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6781672516973244,
+          "delta_log_ppl_ci95": [
+            0.026121495703985732,
+            0.03919457430492208
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.06250668684991256,
+          "delta_log_ppl_ci95": [
+            0.05705924648113986,
+            0.06826834122198312
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_math1"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.0372864692669577,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 20.848593110780026,
+            "delta_log_ppl": 0.15057372752256384,
+            "ppl_ratio_after_before": 1.1625010102631468,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9086513906390872,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.138030653320803,
+              0.16326980723941226
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.7685001867040677,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 15.934716978345433,
+            "delta_log_ppl": 0.09953558256294949,
+            "ppl_ratio_after_before": 1.1046577765955208,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.9575562577769722,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.08288512538808884,
+              0.11727667620791779
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.803013684652378,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 16.494280503327733,
+            "delta_log_ppl": 0.17015797131837387,
+            "ppl_ratio_after_before": 1.1854921102807865,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8578145679057658,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.15610412681675578,
+              0.18476381926776783
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.0206849085548804,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.7750947993834676,
+            "delta_log_ppl": 0.01759873997807301,
+            "ppl_ratio_after_before": 1.0177545102476095,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.44886572524207685,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.008884418891515816,
+              0.02724744811650701
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.333378368421913,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.793838746699995,
+            "delta_log_ppl": -0.026435389420289227,
+            "ppl_ratio_after_before": 0.9739109667549187,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.5978486826902846,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.041383995219922434,
+              -0.009942358436088396
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.477442388998938,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.381724590427193,
+            "delta_log_ppl": -0.012316467250586249,
+            "ppl_ratio_after_before": 0.9877590699968024,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.5986452884906251,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.023997934250960556,
+              -0.0003248357475423515
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.750927539759608,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.7599427749826795,
+          "delta_log_ppl": 0.03667199767338631,
+          "ppl_ratio_after_before": 1.0373527109272838,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6797764519442939,
+          "delta_log_ppl_ci95": [
+            0.03017111774070371,
+            0.04337074026307705
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.06651902745184746,
+          "delta_log_ppl_ci95": [
+            0.06101658204721681,
+            0.07232122077611794
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_math1"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_code1",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.042288072974281,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 20.953130721299214,
+            "delta_log_ppl": 0.15557533122988737,
+            "ppl_ratio_after_before": 1.1683299444839514,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9101476980207159,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.1429368078031108,
+              0.1682755678057601
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.7702604928381906,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 15.962791661156578,
+            "delta_log_ppl": 0.10129588869707225,
+            "ppl_ratio_after_before": 1.10660402494966,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.9581651044595288,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.08459119739777067,
+              0.11919239348213019
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.8049607565207353,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 16.52642733882813,
+            "delta_log_ppl": 0.17210504318673125,
+            "ppl_ratio_after_before": 1.187802597231007,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8584104360681588,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.15812449042311968,
+              0.18678127544972137
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.0141173267565537,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.756928855746916,
+            "delta_log_ppl": 0.011031158179746403,
+            "ppl_ratio_after_before": 1.0110922257472343,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.44597750543762577,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0026187761158194393,
+              0.02044818388972779
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.3241474547045327,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.7589792884275055,
+            "delta_log_ppl": -0.03566630313766948,
+            "ppl_ratio_after_before": 0.9649622446363932,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.593709805281845,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.050225103871822496,
+              -0.019110999482070262
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.4677470906674075,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.339447737829589,
+            "delta_log_ppl": -0.022011765582116823,
+            "ppl_ratio_after_before": 0.9782287255531027,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.5947168478895576,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.03312405298456039,
+              -0.010511330678351973
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.7458085230431184,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.730532870749433,
+          "delta_log_ppl": 0.03155298095689667,
+          "ppl_ratio_after_before": 1.0320560534644738,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6777890555832449,
+          "delta_log_ppl_ci95": [
+            0.025057470794730058,
+            0.038242264435286145
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.06372155876227516,
+          "delta_log_ppl_ci95": [
+            0.05831678220809363,
+            0.0694916009351703
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_code1"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_code2",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.0419704682157582,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 20.94647696396461,
+            "delta_log_ppl": 0.15525772647136465,
+            "ppl_ratio_after_before": 1.1679589362541671,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9100526816274894,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.14264531175471595,
+              0.16795747156861615
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.7703757279277395,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 15.96463124087313,
+            "delta_log_ppl": 0.101411123786621,
+            "ppl_ratio_after_before": 1.1067315519112193,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.9582049614483934,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.08462261325836591,
+              0.11927023429162747
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.8042919565156406,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 16.51537815939721,
+            "delta_log_ppl": 0.17143624318163644,
+            "ppl_ratio_after_before": 1.1870084604368742,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8582057612246049,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.15728934282001572,
+              0.18625665939463004
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.014387762442836,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.7576745285177697,
+            "delta_log_ppl": 0.011301593866028591,
+            "ppl_ratio_after_before": 1.0113656981438797,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.44609643470701826,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0030063429371244804,
+              0.020597802259466284
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.3238206545658788,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.757751054179343,
+            "delta_log_ppl": -0.03599310327632335,
+            "ppl_ratio_after_before": 0.964646946363616,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.5935632774567173,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.05063193220987913,
+              -0.019342028796046403
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.4676142549694586,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.3388713425444045,
+            "delta_log_ppl": -0.02214460128006582,
+            "ppl_ratio_after_before": 0.9780987904877887,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.5946630241565223,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.03307416758513005,
+              -0.010893007052146783
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.745666758699543,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.729720543099582,
+          "delta_log_ppl": 0.0314112166133213,
+          "ppl_ratio_after_before": 1.0319097550857133,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6777340172905116,
+          "delta_log_ppl_ci95": [
+            0.02499938980693188,
+            0.03808755777457898
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.06354483045821026,
+          "delta_log_ppl_ci95": [
+            0.05811143987050716,
+            0.06930127840560396
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_code2"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_stem",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.0412902576695116,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 20.932233794153344,
+            "delta_log_ppl": 0.15457751592511818,
+            "ppl_ratio_after_before": 1.1671647484062408,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9098491860846658,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.1416331580296672,
+              0.16750156871863786
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.770908915276255,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 15.973145649960372,
+            "delta_log_ppl": 0.10194431113513666,
+            "ppl_ratio_after_before": 1.107321804516529,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.9583893778643975,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.08512796601107789,
+              0.11999318997819047
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.806356541969132,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 16.54951079164779,
+            "delta_log_ppl": 0.17350082863512775,
+            "ppl_ratio_after_before": 1.189461672398925,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8588375924170062,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.15916754883605164,
+              0.1884434952058775
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.014800516897403,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.758813005903305,
+            "delta_log_ppl": 0.011714348320595595,
+            "ppl_ratio_after_before": 1.0117832300041247,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.44627795137885623,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0033913841767151806,
+              0.021045831054562425
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.3238415349658021,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.757829518343345,
+            "delta_log_ppl": -0.03597222287640003,
+            "ppl_ratio_after_before": 0.9646670887879312,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.5935726396301887,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.05066564602255746,
+              -0.01933713837472832
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.4674269914062044,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.338058906108543,
+            "delta_log_ppl": -0.02233186484332006,
+            "ppl_ratio_after_before": 0.977915645371806,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.5945871467817543,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.03326615249301652,
+              -0.01099936688254916
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.7459105693367232,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.731117680227586,
+          "delta_log_ppl": 0.03165502725050153,
+          "ppl_ratio_after_before": 1.032161376333335,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6778286738231922,
+          "delta_log_ppl_ci95": [
+            0.02518284045108703,
+            0.0383534093933641
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.06390548604937635,
+          "delta_log_ppl_ci95": [
+            0.0584384095867588,
+            0.0697572779645678
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_stem"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl-mopd_249",
+        "protocol": {
+          "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "arxiv_cs": {
+            "documents": 100,
+            "tokens": 31075,
+            "aligned_bytes": 149856,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.8867127417443936,
+            "log_ppl_after": 3.041441677888362,
+            "ppl_before": 17.934258058030142,
+            "ppl_after": 20.93540359755559,
+            "delta_log_ppl": 0.15472893614396874,
+            "ppl_ratio_after_before": 1.1673414941289795,
+            "bpb_before_aligned": 0.8636049229148526,
+            "bpb_after_aligned": 0.9098944857934097,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.14192966990750183,
+              0.1675765580397386
+            ]
+          },
+          "arxiv_math": {
+            "documents": 100,
+            "tokens": 25967,
+            "aligned_bytes": 108312,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.6689646041411184,
+            "log_ppl_after": 2.771377177408691,
+            "ppl_before": 14.425025845972982,
+            "ppl_after": 15.980627020688734,
+            "delta_log_ppl": 0.10241257326757279,
+            "ppl_ratio_after_before": 1.1078404428058637,
+            "bpb_before_aligned": 0.9231293430119428,
+            "bpb_after_aligned": 0.9585513382418421,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.08526558255991011,
+              0.1207950553537063
+            ]
+          },
+          "arxiv_physics": {
+            "documents": 100,
+            "tokens": 30285,
+            "aligned_bytes": 142769,
+            "aligned_documents": 100,
+            "log_ppl_before": 2.632855713334004,
+            "log_ppl_after": 2.8049857822447812,
+            "ppl_before": 13.913446036702029,
+            "ppl_after": 16.526840929813364,
+            "delta_log_ppl": 0.1721300689107773,
+            "ppl_ratio_after_before": 1.1878323232229822,
+            "bpb_before_aligned": 0.8057406206962306,
+            "bpb_after_aligned": 0.8584180947645029,
+            "clusters": 100,
+            "delta_log_ppl_ci95": [
+              0.15795459919930652,
+              0.18706662194448218
+            ]
+          },
+          "github_cpp": {
+            "documents": 40,
+            "tokens": 67362,
+            "aligned_bytes": 220986,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.0030861685768073,
+            "log_ppl_after": 1.0132410853100426,
+            "ppl_before": 2.726683862799404,
+            "ppl_after": 2.754514178493072,
+            "delta_log_ppl": 0.010154916733235235,
+            "ppl_ratio_after_before": 1.0102066528772775,
+            "bpb_before_aligned": 0.4411263424831128,
+            "bpb_after_aligned": 0.4455921614895779,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              0.0018310250752035435,
+              0.019460446049268592
+            ]
+          },
+          "github_javascript": {
+            "documents": 40,
+            "tokens": 73573,
+            "aligned_bytes": 236731,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.359813757842202,
+            "log_ppl_after": 1.3227558097423526,
+            "ppl_before": 3.8954677339152513,
+            "ppl_after": 3.753751762111826,
+            "delta_log_ppl": -0.037057948099849566,
+            "ppl_ratio_after_before": 0.963620293766112,
+            "bpb_before_aligned": 0.6097015543999326,
+            "bpb_after_aligned": 0.593085831526821,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.051851129714605794,
+              -0.020268824705413063
+            ]
+          },
+          "github_python": {
+            "documents": 40,
+            "tokens": 67091,
+            "aligned_bytes": 238880,
+            "aligned_documents": 40,
+            "log_ppl_before": 1.4897588562495243,
+            "log_ppl_after": 1.466158410677714,
+            "ppl_before": 4.436025670147861,
+            "ppl_after": 4.332559217318356,
+            "delta_log_ppl": -0.02360044557181049,
+            "ppl_ratio_after_before": 0.9766758669757527,
+            "bpb_before_aligned": 0.603635801247883,
+            "bpb_after_aligned": 0.5940731302070063,
+            "clusters": 40,
+            "delta_log_ppl_ci95": [
+              -0.03460165666744428,
+              -0.012229036590493797
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 420,
+          "tokens": 295353,
+          "aligned_bytes": 1097534,
+          "aligned_documents": 420,
+          "log_ppl_before": 1.7142555420862218,
+          "log_ppl_after": 1.7449128291605072,
+          "ppl_before": 5.552540340723551,
+          "ppl_after": 5.72540236553707,
+          "delta_log_ppl": 0.03065728707428536,
+          "ppl_ratio_after_before": 1.031132061039829,
+          "bpb_before_aligned": 0.6655389921419617,
+          "bpb_after_aligned": 0.6774413132605481,
+          "delta_log_ppl_ci95": [
+            0.02418695259420415,
+            0.03740386424964419
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.06312801689731566,
+          "delta_log_ppl_ci95": [
+            0.05765698983777284,
+            0.06897375574141655
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl-mopd_249"
+        }
+      }
+    ]
+  }
+}

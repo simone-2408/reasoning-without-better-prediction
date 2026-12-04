@@ -1,0 +1,1329 @@
+{
+  "dataset": "Jellyfish042/UncheatableEval-2026-10",
+  "revision": "87a300906c15c2433c5285035042dabdcbec0725",
+  "parquet_sha256": "bf8a59a3b4a248bfcb1af454594e83a39eee129340e049a11784a2536840748f",
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "eligible_reported_unique_urls": 500,
+  "candidates": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saveh",
+      "date": "2026-10-14T15:39:40Z",
+      "benchmark_text_sha256": "343ef8cf392cbee3ee4888f5e8e1ba18e275d2854cf13f5f24b5b304cdec850c",
+      "benchmark_crawled_at": "2026-10-24T14:43:45Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stormy_Weather_(Stella_Parton_song)",
+      "date": "2026-10-11T22:31:39Z",
+      "benchmark_text_sha256": "9b746f7f59f1b5a6763373cf43f4442daa4f7cbbd3dc00cae2e4f32b7b425203",
+      "benchmark_crawled_at": "2026-10-24T14:44:36Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bernhard_Greuter",
+      "date": "2026-10-13T18:55:39Z",
+      "benchmark_text_sha256": "c22f76bfa100902aa711d307f6436d8c0ba3f0e86658697c718793d05f51d575",
+      "benchmark_crawled_at": "2026-10-24T14:29:21Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Canal_55_El_Líder",
+      "date": "2026-10-16T22:56:29Z",
+      "benchmark_text_sha256": "628a124e93de6d5bba80847fbf14b00b2680a59d07ef5ee7dc3618e1e6212e9d",
+      "benchmark_crawled_at": "2026-10-24T14:36:51Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tomasz_Kupka",
+      "date": "2026-10-15T19:09:56Z",
+      "benchmark_text_sha256": "4abcd90f76f9fd429586209ef3b532472e483a04de7bf7215fff94eaebf5c6f6",
+      "benchmark_crawled_at": "2026-10-24T14:40:31Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1934–35_Jersey_Reds_season",
+      "date": "2026-10-09T23:36:11Z",
+      "benchmark_text_sha256": "624493028f5b1268901b0f094223c28bec40bbc8118d959ce2f7e95b4ccfa674",
+      "benchmark_crawled_at": "2026-10-24T14:29:41Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_government_schools_in_New_South_Wales_(B)",
+      "date": "2026-10-13T21:04:36Z",
+      "benchmark_text_sha256": "dab11753841ff2f5f5835b7f4f1660f2c2d05db1bc4d585ae602cb700f0cf474",
+      "benchmark_crawled_at": "2026-10-24T14:28:02Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HSwMS_Virgo_(1902)",
+      "date": "2026-10-07T22:48:13Z",
+      "benchmark_text_sha256": "f1008cebef9f67e5c36e33ca49afc765c36f74fca529837c1029e9b6ead5c820",
+      "benchmark_crawled_at": "2026-10-24T14:34:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poseidon_Karpathos_F.C.",
+      "date": "2026-10-07T18:58:53Z",
+      "benchmark_text_sha256": "b3dbdbed9c5668b98a0f5ef0ab78a1a8c0d39693e5a40ea0bedd0450b9aeb7d2",
+      "benchmark_crawled_at": "2026-10-24T14:36:21Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Senne",
+      "date": "2026-10-11T23:45:15Z",
+      "benchmark_text_sha256": "18ad08d26946159326f628472ce2a487e3023e71d6eaacf7ad1a6d68bdbbd8bc",
+      "benchmark_crawled_at": "2026-10-24T14:44:06Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026–27_Oregon_Ducks_men's_basketball_team",
+      "date": "2026-10-14T21:47:43Z",
+      "benchmark_text_sha256": "a486c1768404bcc29bc01af382cd7f4abaa690dc1acf5c0f90675558ac14180b",
+      "benchmark_crawled_at": "2026-10-24T14:26:16Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rodolfo_Zimmermann",
+      "date": "2026-10-13T19:18:11Z",
+      "benchmark_text_sha256": "3baac70b6591f260afad8a41f5ae759a7c69d7d6a8222a6ef1ecd4639fa8c55e",
+      "benchmark_crawled_at": "2026-10-24T14:28:51Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Future_one_China",
+      "date": "2026-10-14T18:31:25Z",
+      "benchmark_text_sha256": "ab0216a744d3460d9cad41f76c5606c1991dd16821035c46c6a39f58eae4b151",
+      "benchmark_crawled_at": "2026-10-24T14:42:08Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships_–_Men's_singles",
+      "date": "2026-10-15T23:50:16Z",
+      "benchmark_text_sha256": "4eac78b3afa2886baa6671b6e77e3403483dd12481ed52cb5473278fabe4ec62",
+      "benchmark_crawled_at": "2026-10-24T14:38:45Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chandra_Narayan_Singha",
+      "date": "2026-10-13T22:32:16Z",
+      "benchmark_text_sha256": "bca8ce0aec1aac7c12a935e6c9e2c252e9b4409199024ad09a625e9966db642b",
+      "benchmark_crawled_at": "2026-10-24T14:27:20Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1971–72_Tunisian_National_Championship",
+      "date": "2026-10-14T18:35:45Z",
+      "benchmark_text_sha256": "3965908b073d4efa5d8d25d4e7825c8791a15a0f0e0908e7dcff6e5163376e7e",
+      "benchmark_crawled_at": "2026-10-24T14:42:05Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_series",
+      "date": "2026-10-15T19:55:14Z",
+      "benchmark_text_sha256": "8ee405e270136cd3d333e25e12ea8057ab9da18ce255f5765743a89275cb61bc",
+      "benchmark_crawled_at": "2026-10-24T14:40:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026–27_UC_San_Diego_Tritons_men's_basketball_team",
+      "date": "2026-10-13T22:01:46Z",
+      "benchmark_text_sha256": "fe373c5914260c7d09624dcface9e3e4b83b419f3653ca5a58a47fcef35f58c4",
+      "benchmark_crawled_at": "2026-10-24T14:27:35Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gymnocalycium_schickendantzii",
+      "date": "2026-10-14T18:27:28Z",
+      "benchmark_text_sha256": "9dcc0fd9c57e6e5f62668faf6a096d16a2cd51b478efec06e25e1e066cd85788",
+      "benchmark_crawled_at": "2026-10-24T14:42:10Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Coudekerque-Branche",
+      "date": "2026-10-15T19:33:11Z",
+      "benchmark_text_sha256": "05f90b133de8b9e72f09899588e6adccdeab7be76ae7f5dae526fc9315d59c12",
+      "benchmark_crawled_at": "2026-10-24T14:40:24Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Baazəm_language",
+      "date": "2026-10-16T19:27:55Z",
+      "benchmark_text_sha256": "ad8c99f816689ddedfa163ec82c6b5b3a4816df47342ec3c571521f8bd94a369",
+      "benchmark_crawled_at": "2026-10-24T14:38:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_Ples_sa_zvijezdama_episodes",
+      "date": "2026-10-16T20:57:02Z",
+      "benchmark_text_sha256": "14f3c75e1b35778acefd34f8187aaa053337e2ac8a969e6c319264a2ca06539f",
+      "benchmark_crawled_at": "2026-10-24T14:37:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yoelkis_Guibert",
+      "date": "2026-10-15T23:34:41Z",
+      "benchmark_text_sha256": "7c04dcc88c27bab73de1b96e844d046f351684b10fe131d74262d9745cc6c899",
+      "benchmark_crawled_at": "2026-10-24T14:38:47Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Max_20",
+      "date": "2026-10-13T21:34:24Z",
+      "benchmark_text_sha256": "deb1f6004f5c7874e323a873cf4c93b9a93b20fc78d1ea2eab3561c57a3278bc",
+      "benchmark_crawled_at": "2026-10-24T14:27:41Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Christian_Zedig",
+      "date": "2026-10-09T21:04:01Z",
+      "benchmark_text_sha256": "f26824b7e409442ecab32371a51feb6a7ef20cacd55f71b9f56395783828737b",
+      "benchmark_crawled_at": "2026-10-24T14:31:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Crookedwood_GAA",
+      "date": "2026-10-14T18:38:31Z",
+      "benchmark_text_sha256": "61a9c02dcaab5ab697f4cc778616fd2eb87cdc7020d50c3ec5a047815e37267c",
+      "benchmark_crawled_at": "2026-10-24T14:42:03Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Muse_Knoxville",
+      "date": "2026-10-14T18:24:05Z",
+      "benchmark_text_sha256": "3b947e37fdb5052e20a61b0ae4d894037568af588b6ca6e33a197635641fa466",
+      "benchmark_crawled_at": "2026-10-24T14:42:11Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stella_Grace_Fitzgerald",
+      "date": "2026-10-14T19:47:37Z",
+      "benchmark_text_sha256": "d0ccb529916751832cdea39fafe5eb5d5eaba157e2a185d7994fee236d6c8de7",
+      "benchmark_crawled_at": "2026-10-24T14:41:30Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capture_of_American_Fishing_Boats_(1994)",
+      "date": "2026-10-07T22:23:19Z",
+      "benchmark_text_sha256": "982d475fb0e8d665d0ec6d82cca61e1f9a4e7b5b938c84663b52bac101d0c800",
+      "benchmark_crawled_at": "2026-10-24T14:34:21Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wahala_(series)",
+      "date": "2026-10-17T22:32:06Z",
+      "benchmark_text_sha256": "4584132ccfe27b05815ab7c8fde9c53cfacb3403bee19cba39795ed499310744",
+      "benchmark_crawled_at": "2026-10-24T14:33:50Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Young-Kyoon_Kim_(urologist)",
+      "date": "2026-10-16T22:10:48Z",
+      "benchmark_text_sha256": "17167bcf044372724fc8b939e7db1aeb14a01b04479de6978af29df39ed3495b",
+      "benchmark_crawled_at": "2026-10-24T14:37:04Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Patricia_Radelet-de_Grave",
+      "date": "2026-10-14T21:31:20Z",
+      "benchmark_text_sha256": "290374304bf49bfdbb1f4b5efc31638dc3dfe5daf94f114548f39cdb719cefb2",
+      "benchmark_crawled_at": "2026-10-24T14:26:19Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Counter-Attack_(1960s_British_TV_series)",
+      "date": "2026-10-14T22:48:24Z",
+      "benchmark_text_sha256": "024c39c323489a3ca37fb9d9c6b4adf4f23acdc7da3f40d79e48851f57cdd31c",
+      "benchmark_crawled_at": "2026-10-24T14:25:51Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/UK–US_Exchange_of_Notes_on_the_British_Indian_Ocean_Territory",
+      "date": "2026-10-15T18:41:17Z",
+      "benchmark_text_sha256": "20c24337c49e3ff0a76297eda138276a3443981a85ef72aa949ff1a1aa239330",
+      "benchmark_crawled_at": "2026-10-24T14:40:42Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Abu_Zayyan_IV",
+      "date": "2026-10-15T20:19:35Z",
+      "benchmark_text_sha256": "91a4928918480ad5043426c23952f176d1db096ef97edd69b05270bea7c39bbe",
+      "benchmark_crawled_at": "2026-10-24T14:40:03Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Amzacea",
+      "date": "2026-10-01T20:42:28Z",
+      "benchmark_text_sha256": "d487313e9f4de85b1ddfd6028c415a59fe5f682aba24d4e5ab9cf207f2beaee5",
+      "benchmark_crawled_at": "2026-10-24T14:32:37Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Agnes_Hutapea",
+      "date": "2026-10-14T16:33:00Z",
+      "benchmark_text_sha256": "a67849d2ccc13d29eb80d23bf6a1e098d6fbf8e37615d0a8cf35ee9f8384aff5",
+      "benchmark_crawled_at": "2026-10-24T14:43:20Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mary_Wiedman",
+      "date": "2026-10-13T23:57:27Z",
+      "benchmark_text_sha256": "d96de0d51600b08befa435d9dd31fb913780ff241fb59e27dec8ed5a4773289d",
+      "benchmark_crawled_at": "2026-10-24T14:26:29Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sumner_Township,_Sumner_County,_Kansas",
+      "date": "2026-10-14T23:40:00Z",
+      "benchmark_text_sha256": "d677f48ff101d49e3ce193a6ae4d7ae42e0130ed60df0977ccdbf469a385444a",
+      "benchmark_crawled_at": "2026-10-24T14:25:37Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/EV10_Baltic_Sea_Cycle_Route",
+      "date": "2026-10-15T21:06:26Z",
+      "benchmark_text_sha256": "80aac9ccf8257edcbf4762211663496a224e031ae5094f2aee11011bd05e2ce4",
+      "benchmark_crawled_at": "2026-10-24T14:39:45Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/AL_Deville-Maromme",
+      "date": "2026-10-13T22:23:25Z",
+      "benchmark_text_sha256": "38514cfd2648ac016f408d39678ce89566adc88e56abe232ee8fb89f15dd504c",
+      "benchmark_crawled_at": "2026-10-24T14:27:25Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/L'appel_(Belgian_magazine)",
+      "date": "2026-10-13T19:17:36Z",
+      "benchmark_text_sha256": "7251e14e86e4694aa91c49f99e196d93d855eb0b19e8e507bddb0ec41f15af6c",
+      "benchmark_crawled_at": "2026-10-24T14:28:53Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/A._D._Sui",
+      "date": "2026-10-07T19:19:45Z",
+      "benchmark_text_sha256": "63f3982aeab3c9fe81be885825cc403366e80d37f2ea6ce41393dd1b693239d2",
+      "benchmark_crawled_at": "2026-10-24T14:36:05Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Villaranon",
+      "date": "2026-10-13T18:57:47Z",
+      "benchmark_text_sha256": "e705e856d3574d12a991c9c1805fe85612a6e81ad73c09e4b83b1eccd40c9752",
+      "benchmark_crawled_at": "2026-10-24T14:29:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lordship_of_Rothenburg",
+      "date": "2026-10-13T18:55:52Z",
+      "benchmark_text_sha256": "e207d8b617533a2bc3bc5f75647d11d313a9d2c6e82d79f8b6acc75122c9ccd4",
+      "benchmark_crawled_at": "2026-10-24T14:29:20Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_Cali_Open",
+      "date": "2026-10-16T23:35:51Z",
+      "benchmark_text_sha256": "ea445e49b832dcd18c48bea6a68932a333751cb2f2158bf237cbd6206b301047",
+      "benchmark_crawled_at": "2026-10-24T14:36:42Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anton_von_Wiplinger",
+      "date": "2026-10-16T19:33:17Z",
+      "benchmark_text_sha256": "f124c03b4d214262e00fa058102d42002d4aa455c8dea9e646170a1aa60f7e7d",
+      "benchmark_crawled_at": "2026-10-24T14:38:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_Central_Oklahoma_Bronchos_football_team",
+      "date": "2026-10-07T20:31:05Z",
+      "benchmark_text_sha256": "2b5baa152c501b4820e2d6a6f148ead48ff624b74d0e8b4203abc8713b76c917",
+      "benchmark_crawled_at": "2026-10-24T14:35:14Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2000_All-Big_East_Conference_football_team",
+      "date": "2026-10-14T21:52:40Z",
+      "benchmark_text_sha256": "d3aa19b8bdc07f8d18956238e693673c9e0b8c1b3005137286ef3d249244d8d2",
+      "benchmark_crawled_at": "2026-10-24T14:26:14Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/REO_Royale",
+      "date": "2026-10-15T19:57:08Z",
+      "benchmark_text_sha256": "dbdc3b5378be07ae07239506a1a337201e620941f19e32a3fe693b05d27ca5c7",
+      "benchmark_crawled_at": "2026-10-24T14:40:16Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Steven_Lawrence_(documentary_filmmaker)",
+      "date": "2026-10-07T22:21:42Z",
+      "benchmark_text_sha256": "734a739a6f06c0bccb1e359e162cfcda4237c326980d08a6df66597747d60e6e",
+      "benchmark_crawled_at": "2026-10-24T14:34:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2001_ITU_Long_Distance_Triathlon_World_Championships",
+      "date": "2026-10-15T21:05:22Z",
+      "benchmark_text_sha256": "d2b9d113cb684f62c8a99f748421a73f194e10a950a456f0eee96f0ecbf651f1",
+      "benchmark_crawled_at": "2026-10-24T14:39:47Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HSwMS_Orkan",
+      "date": "2026-10-07T19:41:48Z",
+      "benchmark_text_sha256": "3077e68c7d8886635110ed154898a340afc013efbc67407aee9b9bc7ab3b2f5d",
+      "benchmark_crawled_at": "2026-10-24T14:35:46Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Emerita_Quito",
+      "date": "2026-10-13T21:37:47Z",
+      "benchmark_text_sha256": "315798fa68add6a4871d439650f73d5bd43dc95e0207952a31445b7088194a5a",
+      "benchmark_crawled_at": "2026-10-24T14:27:39Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dorothy_Hutton_(politician)",
+      "date": "2026-10-09T23:30:32Z",
+      "benchmark_text_sha256": "69229e07ed04069a6cae09d2fd1a4b8a62858d5641eecae013811af7ac2165fc",
+      "benchmark_crawled_at": "2026-10-24T14:29:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statue_of_László_Kubala",
+      "date": "2026-10-14T20:23:17Z",
+      "benchmark_text_sha256": "b07ad54cd76e8abc2189f2b1e06ad8414b08146e1d2228a675468a7bb657b507",
+      "benchmark_crawled_at": "2026-10-24T14:41:16Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/FF_(song)",
+      "date": "2026-10-16T22:08:56Z",
+      "benchmark_text_sha256": "bef422a21408b3afea8cbac12f21a8dde0181002b146791ea349e3f95cfc6a7e",
+      "benchmark_crawled_at": "2026-10-24T14:37:04Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_E._Skinner",
+      "date": "2026-10-01T20:53:39Z",
+      "benchmark_text_sha256": "ccac3d57226746e794e5086aa06b2f203f862cdeff99dfe05ffe39c01e86bbed",
+      "benchmark_crawled_at": "2026-10-24T14:32:35Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/All_Saints'_Church,_Market_Weighton",
+      "date": "2026-10-01T22:59:09Z",
+      "benchmark_text_sha256": "369eed36883d2a54afb3add0e9797ef8b14f2fce7136f2c0392655da1c07da0b",
+      "benchmark_crawled_at": "2026-10-24T14:31:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_of_Troyes",
+      "date": "2026-10-07T20:58:27Z",
+      "benchmark_text_sha256": "4b4f44adfd330fb2764d9476c8091b4a1406274bfc9a3817b57c2fdb4a9b7c0b",
+      "benchmark_crawled_at": "2026-10-24T14:34:57Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Neu-Halbstadt",
+      "date": "2026-10-16T18:08:00Z",
+      "benchmark_text_sha256": "e73e49ad5393292967685eccceb92ad4c9eda6ef3f0214a84276dae2d2b5ec44",
+      "benchmark_crawled_at": "2026-10-24T14:38:41Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Johann_von_Planta_(died_1615)",
+      "date": "2026-10-07T18:55:46Z",
+      "benchmark_text_sha256": "62d12bca5e9079c279c9c46b10c0b34cce74f20f21d74d11fb0b863b2c1e094f",
+      "benchmark_crawled_at": "2026-10-24T14:36:25Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Waser_family",
+      "date": "2026-10-07T18:58:15Z",
+      "benchmark_text_sha256": "c450708929dabe646d7da5dbecd0c861d2e0ac5796dc0ea7b05e0854bef2acda",
+      "benchmark_crawled_at": "2026-10-24T14:36:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ectochondral_ossification",
+      "date": "2026-10-13T22:05:02Z",
+      "benchmark_text_sha256": "8f90cd111679f7fc07bafc188340222097e4b7dc94c6ea18ca60fe3135b7fe0f",
+      "benchmark_crawled_at": "2026-10-24T14:27:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tavibo",
+      "date": "2026-10-07T21:52:51Z",
+      "benchmark_text_sha256": "c59d5b34bfcec60d824835ac7cb6aa08a4eecb4bbdb674d3187fbcde85723f74",
+      "benchmark_crawled_at": "2026-10-24T14:34:27Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maigret_in_Vichy",
+      "date": "2026-10-01T23:28:41Z",
+      "benchmark_text_sha256": "7eb19eabe319f59776628d3665d3211a79a3336c33d0dc7bb8ae891eb9cdf91b",
+      "benchmark_crawled_at": "2026-10-24T14:31:31Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026–27_Florida_Gators_men's_basketball_team",
+      "date": "2026-10-17T23:39:54Z",
+      "benchmark_text_sha256": "9c81797192463384229083d52919b1410163cd4f30b035964b252f3b7b461139",
+      "benchmark_crawled_at": "2026-10-24T14:33:19Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Salis",
+      "date": "2026-10-07T18:56:34Z",
+      "benchmark_text_sha256": "0688c44d0ec5f02d885b5899cde4b08ba8b61288cdfa71513d3257e153e56d72",
+      "benchmark_crawled_at": "2026-10-24T14:36:23Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Athie_Sale_Davis",
+      "date": "2026-10-15T19:26:33Z",
+      "benchmark_text_sha256": "235e599e94fde8f88ad5c7dc2c9d60b3948c38b7c16828d70a4d006a2da3b419",
+      "benchmark_crawled_at": "2026-10-24T14:40:26Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cass_Lake,_Michigan",
+      "date": "2026-10-16T22:47:46Z",
+      "benchmark_text_sha256": "4204fef8e31232ff7e140e946cbcc37959db8c058e4599ed9cd33ccd0a27153e",
+      "benchmark_crawled_at": "2026-10-24T14:36:54Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tahirou_Sarr",
+      "date": "2026-10-16T23:35:42Z",
+      "benchmark_text_sha256": "f06b79346e917aaa2defb163daaec5fd40ea9101de703a0fdb5640b7e08cae82",
+      "benchmark_crawled_at": "2026-10-24T14:36:43Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Flying_Lugaw",
+      "date": "2026-10-17T23:50:34Z",
+      "benchmark_text_sha256": "4ffd889c4590f954da9a6ece19613acdf08f8bb2b77f32a519fa22b4df7e8f9d",
+      "benchmark_crawled_at": "2026-10-24T14:33:13Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Slow_Your_Roll_(album)",
+      "date": "2026-10-17T23:41:38Z",
+      "benchmark_text_sha256": "8a19f12d9a71a1c4888285973342054a838c7377d81c91ebd2048957538002cc",
+      "benchmark_crawled_at": "2026-10-24T14:33:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kebbi_United",
+      "date": "2026-10-14T21:41:01Z",
+      "benchmark_text_sha256": "e475a365354494261469b7e13c848e5e3a791dc53fb03b3bb2664993095736f5",
+      "benchmark_crawled_at": "2026-10-24T14:26:16Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stafford_Township,_Kansas",
+      "date": "2026-10-09T21:22:28Z",
+      "benchmark_text_sha256": "061aafe60fc26a2bec0da389afe382a9b5f54e84a85494c1040d1900d392de67",
+      "benchmark_crawled_at": "2026-10-24T14:31:08Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/City_Manager_of_Dallas",
+      "date": "2026-10-13T19:14:56Z",
+      "benchmark_text_sha256": "6bffe70a2558bf1537f181febb0d6b1eb0159644371b0e16092bcf81e206994e",
+      "benchmark_crawled_at": "2026-10-24T14:28:56Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fernanda_Abra",
+      "date": "2026-10-09T23:52:57Z",
+      "benchmark_text_sha256": "af72cd5c526e996bf5cd79edd62aa4ff70a568b93d50d178a1b87dcc792ddc22",
+      "benchmark_crawled_at": "2026-10-24T14:29:26Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/American_Cathedral_in_Paris_during_World_War_II",
+      "date": "2026-10-15T19:46:39Z",
+      "benchmark_text_sha256": "39676036704266b1e418e694ab9e122a5054ed4009304a28eddc4d3cce2e48c7",
+      "benchmark_crawled_at": "2026-10-24T14:40:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/St_Augustines_Soccer_Club",
+      "date": "2026-10-14T23:56:28Z",
+      "benchmark_text_sha256": "ed0e9663351c7366e83022311f91fa87826023a910bcf432dbc02b2f80b764ce",
+      "benchmark_crawled_at": "2026-10-24T14:25:31Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/All_Saints'_Church,_Nafferton",
+      "date": "2026-10-17T23:23:03Z",
+      "benchmark_text_sha256": "a6f70849f08ec0f12b6b3a561603d7b5ae0006715dcfd447417c9f67ee07d9db",
+      "benchmark_crawled_at": "2026-10-24T14:33:27Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anzali_Free_Trade-Industrial_Zone",
+      "date": "2026-10-14T19:09:20Z",
+      "benchmark_text_sha256": "c9ed6dbd6c3193503c781c46b64f647d0e7f8e10c7b0f072927afe361f9947fc",
+      "benchmark_crawled_at": "2026-10-24T14:41:40Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sacred_Creatures",
+      "date": "2026-10-14T16:36:44Z",
+      "benchmark_text_sha256": "41d957678b3b1d23931ceb35c0e776ace85bda153ceb47b618f769a392ee5cbf",
+      "benchmark_crawled_at": "2026-10-24T14:43:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Antonio_Mizzi",
+      "date": "2026-10-16T19:33:53Z",
+      "benchmark_text_sha256": "68c52d2ce13e0f53380b54029c25b8b5cf0b4519110f90aca5048fc7a22db4e2",
+      "benchmark_crawled_at": "2026-10-24T14:38:14Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1968–69_Tunisian_National_Championship",
+      "date": "2026-10-14T17:57:04Z",
+      "benchmark_text_sha256": "e02e4add2c830627c94cdc6e874df94ee83119512421a60f8d997556553f9adc",
+      "benchmark_crawled_at": "2026-10-24T14:42:27Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Wasquehal",
+      "date": "2026-10-16T19:18:10Z",
+      "benchmark_text_sha256": "1880e6f453a10bad99f05e6c31522446e5c8d50d843e96bdc6b01c05add094db",
+      "benchmark_crawled_at": "2026-10-24T14:38:18Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Georges_Sizaire",
+      "date": "2026-10-16T18:32:27Z",
+      "benchmark_text_sha256": "0c42b4568aa2e31587936a3bf1f99e900108345836ef87ee8e3b257a7ac01638",
+      "benchmark_crawled_at": "2026-10-24T14:38:34Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assefa_Abraha_Hagos",
+      "date": "2026-10-16T18:08:07Z",
+      "benchmark_text_sha256": "2de9c197dd234725577fbcc8658ea55a4be19f7850a7e548a7b2e5b639125066",
+      "benchmark_crawled_at": "2026-10-24T14:38:40Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wisconsin's_Iowa–Richland_2nd_Assembly_district",
+      "date": "2026-10-14T16:26:18Z",
+      "benchmark_text_sha256": "e82dbe4e0549fc22e749de946d98349252f12acdb771ce725c928347f25de486",
+      "benchmark_crawled_at": "2026-10-24T14:43:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/This_Suspicious_Figure",
+      "date": "2026-10-14T22:04:55Z",
+      "benchmark_text_sha256": "415bf90eb21234bb030f731aeac4ffd49a67345b6775b5e8448b9034844809c8",
+      "benchmark_crawled_at": "2026-10-24T14:26:13Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ebenezer_Bray",
+      "date": "2026-10-07T20:41:08Z",
+      "benchmark_text_sha256": "30f543e262d0fb874f61603e3d979e69d7ccff7bf02117c7d4e9d4ee14b9b64f",
+      "benchmark_crawled_at": "2026-10-24T14:35:10Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Carl_Bennett_(statistician)",
+      "date": "2026-10-09T23:31:56Z",
+      "benchmark_text_sha256": "fd9e337084e3741f462fc2b8f3be31483f924395d8d062a7e859d70ca5d3a1a9",
+      "benchmark_crawled_at": "2026-10-24T14:29:43Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jonaki_Bose",
+      "date": "2026-10-07T23:44:34Z",
+      "benchmark_text_sha256": "e16a26b53dbbdbf66331b6e97bfd7eecac52934ab9157333a969e5399ce7a4a9",
+      "benchmark_crawled_at": "2026-10-24T14:33:59Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statue_of_Felipe_Calderón",
+      "date": "2026-10-01T20:53:58Z",
+      "benchmark_text_sha256": "b7a49a3c29239be5a434132393171ebb54a5ef09b0ffcb060e8eee6051ee0745",
+      "benchmark_crawled_at": "2026-10-24T14:32:34Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships_–_Men's_doubles",
+      "date": "2026-10-11T22:07:00Z",
+      "benchmark_text_sha256": "86ddfda8d2941268c3e45fade6c5cf00ce0a1aab26b994cbb21d7f455a59879b",
+      "benchmark_crawled_at": "2026-10-24T14:44:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Novig",
+      "date": "2026-10-16T20:29:34Z",
+      "benchmark_text_sha256": "cd6604e6a81c4f6f1243433f2969fb077757013b9653a30a0b0f321ca44729a7",
+      "benchmark_crawled_at": "2026-10-24T14:37:48Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/West_Cooper_Township,_Kansas",
+      "date": "2026-10-09T22:06:28Z",
+      "benchmark_text_sha256": "c43e934d09b60f352685edbfc5c7c82271f370fe03046b454c621416d70feb29",
+      "benchmark_crawled_at": "2026-10-24T14:30:31Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jackson_Township,_Sumner_County,_Kansas",
+      "date": "2026-10-13T20:29:12Z",
+      "benchmark_text_sha256": "ea8ad65e7307f6d30235706ead2dff613c3d5f14b5695219bfce360937175351",
+      "benchmark_crawled_at": "2026-10-24T14:28:11Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arseni_Khachaturan",
+      "date": "2026-10-07T22:47:04Z",
+      "benchmark_text_sha256": "e9fdacf8ee9cf871e0101bb91de5569601cf0623bda7eb909de2502adee1159c",
+      "benchmark_crawled_at": "2026-10-24T14:34:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gilbert_Beket",
+      "date": "2026-10-07T21:40:12Z",
+      "benchmark_text_sha256": "f73a7d9cccc0cf8e20992b1f55c28eb5b21c21f7bcf4fa7f70ad27f7ea25fcdc",
+      "benchmark_crawled_at": "2026-10-24T14:34:37Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_rojasii",
+      "date": "2026-10-15T19:52:56Z",
+      "benchmark_text_sha256": "0c89245e2c53fab04611dbf34a7501b707bbac410373163f8763f23c9f838622",
+      "benchmark_crawled_at": "2026-10-24T14:40:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ibrahim_Afa",
+      "date": "2026-10-17T23:27:47Z",
+      "benchmark_text_sha256": "54538368b662e62f898f171710ee889b443a0c5c6a59029239b706bfe65680cb",
+      "benchmark_crawled_at": "2026-10-24T14:33:24Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kirisun",
+      "date": "2026-10-15T19:23:46Z",
+      "benchmark_text_sha256": "5f8f24c58d74c96b08d943e40228070235232cce4e66b42b75ec70d543a56137",
+      "benchmark_crawled_at": "2026-10-24T14:40:27Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Awake_Tonight",
+      "date": "2026-10-16T21:36:11Z",
+      "benchmark_text_sha256": "a6eed604d56e7ee3479973480e1208c9bc669664ef65f7784392559e47e93668",
+      "benchmark_crawled_at": "2026-10-24T14:37:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Balbino_Fuenmayor",
+      "date": "2026-10-11T22:59:05Z",
+      "benchmark_text_sha256": "b5667afbd3672e04c96cf0afc2077a64654909c23eecc6707cabfa205ceeeebf",
+      "benchmark_crawled_at": "2026-10-24T14:44:25Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jevgēnijs_Kosuškins",
+      "date": "2026-10-15T23:20:56Z",
+      "benchmark_text_sha256": "73715b5b32c7ff2b4acb535027b13a7a68977ffc7be41d9b0ec5e538c58b2e10",
+      "benchmark_crawled_at": "2026-10-24T14:38:52Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Revenge_(1859)",
+      "date": "2026-10-13T19:49:51Z",
+      "benchmark_text_sha256": "be3550b450d9a2ccbb1779fbd253aecb54443bbd22be34c548aac2969751bb68",
+      "benchmark_crawled_at": "2026-10-24T14:28:32Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026–27_Israeli_Basketball_National_League",
+      "date": "2026-10-09T23:23:55Z",
+      "benchmark_text_sha256": "574d743be25875c8e3c80f12f9f4e1368352c067594709fd7e78f6b4d9d391b7",
+      "benchmark_crawled_at": "2026-10-24T14:29:48Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cenarth_Mill",
+      "date": "2026-10-14T19:18:44Z",
+      "benchmark_text_sha256": "2c78312dc0fe38019071fb4d84d8facf5f707fa6564e4ab8f8651e8ff2083758",
+      "benchmark_crawled_at": "2026-10-24T14:41:36Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Euphorbia_leandriana",
+      "date": "2026-10-13T23:39:37Z",
+      "benchmark_text_sha256": "ea0286be86b40c7f5cdf6526afa0efdf72ea7f6e7896248b2ebf63755d60ebf2",
+      "benchmark_crawled_at": "2026-10-24T14:26:36Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chico_Pedro's_raids",
+      "date": "2026-10-16T23:11:58Z",
+      "benchmark_text_sha256": "123329d21e0f2c4d1c3d3bc9a8aed10a8d40b2af16c7cbd7adfbef8e9c91d479",
+      "benchmark_crawled_at": "2026-10-24T14:36:47Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2000_ITU_Long_Distance_Triathlon_World_Championships",
+      "date": "2026-10-14T20:27:56Z",
+      "benchmark_text_sha256": "202bfc76bcad8aad8f64feec59eceb3fb990a8f21fe83528819d309dc2659752",
+      "benchmark_crawled_at": "2026-10-24T14:41:13Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1975–76_Tunisian_National_Championship",
+      "date": "2026-10-14T19:39:10Z",
+      "benchmark_text_sha256": "49f599463b05fbd28f3c0284b5b42ac93e9e34184c705bb4a0a73662cd297cd9",
+      "benchmark_crawled_at": "2026-10-24T14:41:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Louise_Barton_Freeman",
+      "date": "2026-10-09T23:31:51Z",
+      "benchmark_text_sha256": "ac21dad30b4b01a6895ee825a413410768bb7387106f0ba387733e4aad70a575",
+      "benchmark_crawled_at": "2026-10-24T14:29:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/R.I.P.T.",
+      "date": "2026-10-07T22:41:38Z",
+      "benchmark_text_sha256": "0a2ee2e5e84ed05c9c87ab2b9f4162fa16569586a3b55b644451374117ea9e9b",
+      "benchmark_crawled_at": "2026-10-24T14:34:16Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/PEU_Resavica",
+      "date": "2026-10-07T23:08:47Z",
+      "benchmark_text_sha256": "4f53eaac5f7f4210ca1815a8d2d1dfa72847afee9f49c5247578920f49981862",
+      "benchmark_crawled_at": "2026-10-24T14:34:11Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mozambique–Netherlands_relations",
+      "date": "2026-10-09T20:56:26Z",
+      "benchmark_text_sha256": "614bf66a2dd7b496b0d9da2b2147d73dc5d1ef7ee49f3d676f83a057a7163c46",
+      "benchmark_crawled_at": "2026-10-24T14:31:26Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Morgan_Township,_Kansas",
+      "date": "2026-10-15T18:32:43Z",
+      "benchmark_text_sha256": "7aa4dfe013b8424e08e6136405327addbc22e3f84dd78de0ac401416a27e4df9",
+      "benchmark_crawled_at": "2026-10-24T14:40:41Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alex_Berwick",
+      "date": "2026-10-07T23:46:31Z",
+      "benchmark_text_sha256": "ea750ce37ebe3e7d1d7d91c6dc0eb1294d2e7da818b8881384ed53010c118375",
+      "benchmark_crawled_at": "2026-10-24T14:33:59Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gastrotheca_elicioi",
+      "date": "2026-10-09T22:02:46Z",
+      "benchmark_text_sha256": "9ef02016bd8822364ade43c81398e46af6fadc452ec3b088df388f8c0c10690f",
+      "benchmark_crawled_at": "2026-10-24T14:30:32Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chang_Shr-lun",
+      "date": "2026-10-07T19:37:02Z",
+      "benchmark_text_sha256": "387f6f20dc42c5accc8600dba6af6eab386b31be19db64aadec56847d6b69083",
+      "benchmark_crawled_at": "2026-10-24T14:35:48Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Heal_My_Faith",
+      "date": "2026-10-17T22:35:37Z",
+      "benchmark_text_sha256": "da2f7657e98ee65e4e016317b3a7f95b0707cbe15c7c25df8901a368abacae10",
+      "benchmark_crawled_at": "2026-10-24T14:33:49Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sled_tow",
+      "date": "2026-10-14T20:42:36Z",
+      "benchmark_text_sha256": "5a864f2439a98b8d9b114ec6d6f7778fa0638d1a7602071c5fd4a43f5fe8c90b",
+      "benchmark_crawled_at": "2026-10-24T14:41:04Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1999_All-Big_East_Conference_football_team",
+      "date": "2026-10-14T21:14:23Z",
+      "benchmark_text_sha256": "5fd0f46ecacf0b3c765791f675df8ea04bad8005afb80eb25ff70e103e8c11bb",
+      "benchmark_crawled_at": "2026-10-24T14:26:29Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2018_WPT_Andorra_Open",
+      "date": "2026-10-13T19:29:06Z",
+      "benchmark_text_sha256": "393fa2691c1c9f36ca8b17d7b9f999470bf06aa4299d5c7889f6827ba488926a",
+      "benchmark_crawled_at": "2026-10-24T14:28:42Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ivane_Kupradze",
+      "date": "2026-10-15T21:25:44Z",
+      "benchmark_text_sha256": "63818684d580f5b133854fd598be45cfe0b6a31f082bbfa922797859283f2d75",
+      "benchmark_crawled_at": "2026-10-24T14:39:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volendam_Colony",
+      "date": "2026-10-14T20:05:48Z",
+      "benchmark_text_sha256": "ed964d33c0e8e917261e28b6b9a0575b9f15ee09988500243e9992a4c98676fd",
+      "benchmark_crawled_at": "2026-10-24T14:41:18Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Melany_Letelier",
+      "date": "2026-10-14T21:26:08Z",
+      "benchmark_text_sha256": "b62c5f80bbf3233188e97ee240c49cc3f979c95b117694f5e0f4f16a7a8573ca",
+      "benchmark_crawled_at": "2026-10-24T14:26:24Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026–27_European_Aquatics_Champions_League",
+      "date": "2026-10-15T19:43:38Z",
+      "benchmark_text_sha256": "ee5c2d6b1d399bbb163a94d8d36985e48adda59a44918be90186b54e56e25d34",
+      "benchmark_crawled_at": "2026-10-24T14:40:24Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1935–36_New_York_Jewels_season",
+      "date": "2026-10-09T23:29:20Z",
+      "benchmark_text_sha256": "77ef845c121cd2441d06c496393b80d80e07063392222984ac06e7ec770b6a08",
+      "benchmark_crawled_at": "2026-10-24T14:29:46Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Ulrome",
+      "date": "2026-10-07T23:35:07Z",
+      "benchmark_text_sha256": "54de8d094202079ffb24dddd6eb4973b90d96e5de995bceb565ad6179da11a67",
+      "benchmark_crawled_at": "2026-10-24T14:34:01Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Freies_Fernsehen_Gesellschaft",
+      "date": "2026-10-13T20:47:16Z",
+      "benchmark_text_sha256": "b48fbaf76447effe3afcef6445c49fd50a791944fbb7a7345c742d739462b40a",
+      "benchmark_crawled_at": "2026-10-24T14:28:06Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vermamoeba_vermiformis",
+      "date": "2026-10-11T23:24:01Z",
+      "benchmark_text_sha256": "802a5186561c6111e51f0df3ddb89aabf8957beebcb02b595182e2e88b10519f",
+      "benchmark_crawled_at": "2026-10-24T14:44:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_H._Keith",
+      "date": "2026-10-14T20:42:49Z",
+      "benchmark_text_sha256": "f91ee3ee72400feb5e5ceec16365e4ef0f6cbd0e56d08358385489a9e68eec74",
+      "benchmark_crawled_at": "2026-10-24T14:41:04Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026–27_East_Carolina_Pirates_women's_basketball_team",
+      "date": "2026-10-16T23:00:25Z",
+      "benchmark_text_sha256": "3ed385ae650fafeb4c17c6aa29189a2e8aefd4b5e61c21bc61a6dcb1ac8e0906",
+      "benchmark_crawled_at": "2026-10-24T14:36:51Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Costanza_Costantino",
+      "date": "2026-10-09T20:44:13Z",
+      "benchmark_text_sha256": "71edeb0c29654b299ab5a1b3ee2b3e6b53cb72f3de60e429065396f8bb1e6e7b",
+      "benchmark_crawled_at": "2026-10-24T14:25:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Edvaldo_Brito",
+      "date": "2026-10-15T22:18:48Z",
+      "benchmark_text_sha256": "3edf28c540d0bbc84062d20dc8664c6039bb31dc386b66e9edc0f292f0712d87",
+      "benchmark_crawled_at": "2026-10-24T14:39:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships_–_Women's_doubles",
+      "date": "2026-10-11T22:22:13Z",
+      "benchmark_text_sha256": "507c2da7d137a345a05d7fe65d10ad24a5cadcc955874a39200ebf9927584b1d",
+      "benchmark_crawled_at": "2026-10-24T14:44:39Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al_Hassan_ibn_Abu_Muhammad_II",
+      "date": "2026-10-14T21:29:29Z",
+      "benchmark_text_sha256": "4394968fdb7aa24dc1982b2189a56010e0f5c626630b0caec4c8863b0c0019b3",
+      "benchmark_crawled_at": "2026-10-24T14:26:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alexander_Donelson_Coffee",
+      "date": "2026-10-07T22:15:10Z",
+      "benchmark_text_sha256": "bda2086525c98ca3330a0e0d517b4bc80fd590bad948622ee39d2acecb12b694",
+      "benchmark_crawled_at": "2026-10-24T14:34:24Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wannakorn_Reungrat",
+      "date": "2026-10-01T21:46:55Z",
+      "benchmark_text_sha256": "3afa79f4cacbccefdc2cae7d76f8daef55d9f5b90c57e34955cc02ac9c20fc57",
+      "benchmark_crawled_at": "2026-10-24T14:32:14Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stelios_Angeloudis",
+      "date": "2026-10-07T21:31:24Z",
+      "benchmark_text_sha256": "d5a5391a3e3e502b924a93b1869203db7aec90ef0886bc34ee6dd9d0666e3464",
+      "benchmark_crawled_at": "2026-10-24T14:34:43Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamiat_Khan_II",
+      "date": "2026-10-13T21:01:45Z",
+      "benchmark_text_sha256": "e2b05fab766c1822807700e52a9374893489baf1331c08bca62388a9249655a3",
+      "benchmark_crawled_at": "2026-10-24T14:28:00Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ohan_Breiding",
+      "date": "2026-10-07T21:54:12Z",
+      "benchmark_text_sha256": "db773524633f21830be8540e9cc417a0e99497e2de164ede54640b3d10f20b8c",
+      "benchmark_crawled_at": "2026-10-24T14:34:26Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Daniel_Furlan",
+      "date": "2026-10-14T20:40:07Z",
+      "benchmark_text_sha256": "b71057ea79978b6e824a6e99fba8c9124a71c004b3e1cf2877ac4d6a24b28a6c",
+      "benchmark_crawled_at": "2026-10-24T14:41:06Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_UN_resolutions_concerning_the_Chagos_Archipelago",
+      "date": "2026-10-15T22:26:56Z",
+      "benchmark_text_sha256": "83d3eafe61984dd30f50a38feb4d33047f0abf059eacf5c41426164b6b993d80",
+      "benchmark_crawled_at": "2026-10-24T14:39:14Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Seventy-Six_Township,_Kansas",
+      "date": "2026-10-14T16:41:19Z",
+      "benchmark_text_sha256": "80813aebaf8aa0f53c9036798dfa09b6a4127a8df656ef7b2daac806d2373937",
+      "benchmark_crawled_at": "2026-10-24T14:43:14Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Baby_Don't_Say_That,_I'm_Sensitive",
+      "date": "2026-10-16T20:14:25Z",
+      "benchmark_text_sha256": "add118f3eb1c5072659aef2a9f3974f68dd770e03755eaf68e3d8a4a3cf2f98f",
+      "benchmark_crawled_at": "2026-10-24T14:37:54Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gabriel_Wesseh",
+      "date": "2026-10-09T23:46:35Z",
+      "benchmark_text_sha256": "6f3e7326d41ae9bc9ca578fcfecc566c606ad34611706040da8bc78258b4a504",
+      "benchmark_crawled_at": "2026-10-24T14:29:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Beeson_Carroll",
+      "date": "2026-10-14T23:39:22Z",
+      "benchmark_text_sha256": "6ab0e5b536254eecfc86af764f24a29eaa4ce3342229e1d6c103718d84405661",
+      "benchmark_crawled_at": "2026-10-24T14:25:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Natsumy_Millones",
+      "date": "2026-10-13T22:05:00Z",
+      "benchmark_text_sha256": "4c52a901cabdfb56891ec9ef149da70468d4638339765d25485cac30c7699d7f",
+      "benchmark_crawled_at": "2026-10-24T14:27:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fritziana_ulei",
+      "date": "2026-10-15T18:19:03Z",
+      "benchmark_text_sha256": "f4921f501eca0fceba8496e81317eb18702a1b93792a49f7391119e505f6897c",
+      "benchmark_crawled_at": "2026-10-24T14:40:51Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/North_Randall_Township,_Kansas",
+      "date": "2026-10-15T18:49:15Z",
+      "benchmark_text_sha256": "742799701e6c49f21a7d27be578912eaa251ccc1d4a3f62a6da833844d0b048f",
+      "benchmark_crawled_at": "2026-10-24T14:40:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Union_Township,_Stafford_County,_Kansas",
+      "date": "2026-10-09T21:36:10Z",
+      "benchmark_text_sha256": "57e803e3019dcb50abf79e4b8ee917a5c72291151b094025379bdac5bee6a099",
+      "benchmark_crawled_at": "2026-10-24T14:30:58Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Han_and_traitors_cannot_coexist",
+      "date": "2026-10-13T20:32:59Z",
+      "benchmark_text_sha256": "8f25092fd13c9593a0901bbbff32c6786a1a840ec67ec41a9a63744c97f619cd",
+      "benchmark_crawled_at": "2026-10-24T14:28:10Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hermann_Sprecher_von_Bernegg",
+      "date": "2026-10-07T18:50:01Z",
+      "benchmark_text_sha256": "c1d9bb6b07f7e74dda8b573ffb83d3a88876f6511a1a2ffde561e613a6a14070",
+      "benchmark_crawled_at": "2026-10-24T14:36:31Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hydroxyproline_dehydrogenase",
+      "date": "2026-10-16T21:37:43Z",
+      "benchmark_text_sha256": "64886d75e8ecfb63dda6e605a78c5f6c6b8068c33376b537405ccdddfddeaa9f",
+      "benchmark_crawled_at": "2026-10-24T14:37:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aliafsar_Najafov",
+      "date": "2026-10-14T21:50:20Z",
+      "benchmark_text_sha256": "99734b720f27282fb01b9bd7650a70fa87b098f8fc44c7164955a5be2f7b94d9",
+      "benchmark_crawled_at": "2026-10-24T14:26:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reuben_Butters",
+      "date": "2026-10-11T23:26:35Z",
+      "benchmark_text_sha256": "80e0b87dacd192f8e0b79e2cf4a0d8fa03f78675cc5122e11640c80239ac71f9",
+      "benchmark_crawled_at": "2026-10-24T14:44:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Karma_4",
+      "date": "2026-10-01T20:29:38Z",
+      "benchmark_text_sha256": "80ef90515c316f9e035d413289a21a5c421b2d8b0aff315f38f572a630be4111",
+      "benchmark_crawled_at": "2026-10-24T14:32:42Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tabulosphenoid",
+      "date": "2026-10-01T20:43:35Z",
+      "benchmark_text_sha256": "523a58e30bdb54801fe42d1f836fb9c9cad18a03b1a09c46c5b901264d346c70",
+      "benchmark_crawled_at": "2026-10-24T14:32:36Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aldo_Cantarutti",
+      "date": "2026-10-16T22:26:45Z",
+      "benchmark_text_sha256": "0cb91fbc2531a4fccd2b058dc36624e2083cd456db8689ebb375925673482b63",
+      "benchmark_crawled_at": "2026-10-24T14:37:01Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mizanur_Rahman_(journalist)",
+      "date": "2026-10-13T20:18:34Z",
+      "benchmark_text_sha256": "8de1cf126c56a20b037c9fe86cec90400c680a9edcef47ad3cac862cf1ab16bc",
+      "benchmark_crawled_at": "2026-10-24T14:28:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dual_recognition",
+      "date": "2026-10-13T20:57:47Z",
+      "benchmark_text_sha256": "0fe150476ae10f4b9abffa7c7e9b1a1642b3ec2379855f4d0b4c78e762869844",
+      "benchmark_crawled_at": "2026-10-24T14:28:00Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aria_puellarum",
+      "date": "2026-10-13T20:21:45Z",
+      "benchmark_text_sha256": "a44f9ea9fa9c2823d1856dcd7e5c3271b55c7a34300be450fe6f84a23c3ae1d3",
+      "benchmark_crawled_at": "2026-10-24T14:28:16Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chikiani",
+      "date": "2026-10-14T20:18:38Z",
+      "benchmark_text_sha256": "c38f8ef39ca251e6444990ecf2732b7feda3e88641d09ca09f985a58ec074624",
+      "benchmark_crawled_at": "2026-10-24T14:41:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1937–38_New_Haven_/_New_York_Jewels_season",
+      "date": "2026-10-09T21:47:45Z",
+      "benchmark_text_sha256": "4e433c5212c551ead81665d5bc6495c2c701439db4c462dc1da83a791fb2d23f",
+      "benchmark_crawled_at": "2026-10-24T14:30:41Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cal_Bolder",
+      "date": "2026-10-16T21:01:37Z",
+      "benchmark_text_sha256": "85b85c632bb68d0b8bf2384ed14877e167ce379f91e4790b16da766378974ee0",
+      "benchmark_crawled_at": "2026-10-24T14:37:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yugoslav_offensive_near_Prizren",
+      "date": "2026-10-11T22:45:04Z",
+      "benchmark_text_sha256": "586c85f5fe349d3c9ae7bb0dd44041ee1e04936aa097039522f4565f37a807fe",
+      "benchmark_crawled_at": "2026-10-24T14:44:31Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anis_Soubeir",
+      "date": "2026-10-15T22:15:49Z",
+      "benchmark_text_sha256": "904196e9c439df493d7323f22bd514e3fdc5872dd67a7e1e08ebf81410217e9a",
+      "benchmark_crawled_at": "2026-10-24T14:39:19Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aranha_(footballer,_born_1946)",
+      "date": "2026-10-13T20:13:13Z",
+      "benchmark_text_sha256": "0c8860b3b4562414f6893ee15ab6b237b5716dfee6822cd7bc14fc184c53d62f",
+      "benchmark_crawled_at": "2026-10-24T14:28:19Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delon_family",
+      "date": "2026-10-13T22:48:21Z",
+      "benchmark_text_sha256": "371b255b85919e70d64e9884149ba32bea9123bb4130edfe38fb14fe1039c6f0",
+      "benchmark_crawled_at": "2026-10-24T14:27:02Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Panton_Street",
+      "date": "2026-10-15T22:38:52Z",
+      "benchmark_text_sha256": "1e5ae8f78eca5bef3f18990f56497303376de2db209408fbb19cb5bd626d7abb",
+      "benchmark_crawled_at": "2026-10-24T14:39:11Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cystic_neutrophilic_granulomatous_mastitis",
+      "date": "2026-10-01T22:44:37Z",
+      "benchmark_text_sha256": "cb8e2a9eab493f92d062c7d9a8fed2792a23a1445df0e5a76547f77f55f2ca45",
+      "benchmark_crawled_at": "2026-10-24T14:31:43Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sir_Jocelyn_Charles_Roden_Buxton,_7th_Baronet",
+      "date": "2026-10-11T22:45:46Z",
+      "benchmark_text_sha256": "b159423a92782776e322603445bc128fe10991b9a01727bc5dba5297a6ccd41c",
+      "benchmark_crawled_at": "2026-10-24T14:44:30Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cheryl_Schmidt",
+      "date": "2026-10-14T23:09:39Z",
+      "benchmark_text_sha256": "380b000f2be76fbfe73f757f5dedcfa5316d26a6f52e5d8f70eab0e170a7bfa6",
+      "benchmark_crawled_at": "2026-10-24T14:25:47Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jean_du_Quélennec",
+      "date": "2026-10-16T21:20:54Z",
+      "benchmark_text_sha256": "b32c88cf99510f2f2f6cb33a7f9c7b2fec1f5f82859e7b8cbacfd5053353298b",
+      "benchmark_crawled_at": "2026-10-24T14:37:22Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arnold_Stam",
+      "date": "2026-10-15T21:06:44Z",
+      "benchmark_text_sha256": "520d2bf8ee95ee9bcaedcf0c0ba4614e5172c4dce7d40e4bd0a12d264ec4d9b4",
+      "benchmark_crawled_at": "2026-10-24T14:39:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vencatessen_v_Attorney_General",
+      "date": "2026-10-13T22:19:14Z",
+      "benchmark_text_sha256": "d38a3cd5dd6e075c51f7e3faf1eea0c9be4744d72f9a7df2f2f45e57a36baac0",
+      "benchmark_crawled_at": "2026-10-24T14:27:28Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hubert_Yao",
+      "date": "2026-10-09T21:46:35Z",
+      "benchmark_text_sha256": "76139f9249911af97c57fd48c489878a53e5b5b7e42acc9a0bcf9214b8ccec2e",
+      "benchmark_crawled_at": "2026-10-24T14:30:42Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Luca_Eden",
+      "date": "2026-10-14T23:00:28Z",
+      "benchmark_text_sha256": "b5f961b383586076841e92667aced15c610b31323792f7fad7b0b445e1f08756",
+      "benchmark_crawled_at": "2026-10-24T14:25:50Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Working_Families_Party",
+      "date": "2026-10-09T21:10:35Z",
+      "benchmark_text_sha256": "d1668f160fd04f197225296ad4e8f4b8b532b656177cd46ee3233dc4964bb275",
+      "benchmark_crawled_at": "2026-10-24T14:31:19Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aria_pontis-satanae",
+      "date": "2026-10-07T18:59:30Z",
+      "benchmark_text_sha256": "2e81f52685ac4ed936e91486072a6be985ffbf7c7c4c3f0bedd97f00af553e5a",
+      "benchmark_crawled_at": "2026-10-24T14:36:20Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_Kolkata_Durga_Puja_crowd_crush",
+      "date": "2026-10-17T22:41:42Z",
+      "benchmark_text_sha256": "99bb86bfd808738941bfc9b9664b7564c37d3dc286ab1fe61a03cf5f59a264a6",
+      "benchmark_crawled_at": "2026-10-24T14:33:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_North_Edy",
+      "date": "2026-10-13T19:20:45Z",
+      "benchmark_text_sha256": "806df30ac0bcd425f72cbbe7b88e35378f105d6d09fa8dae262a02d96638357d",
+      "benchmark_crawled_at": "2026-10-24T14:28:48Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nell_Hirschberg",
+      "date": "2026-10-17T23:02:36Z",
+      "benchmark_text_sha256": "5286fb232ac6b9be2b9da29057cad6e9a15c17bac935a5c2e24aebb4fad7b922",
+      "benchmark_crawled_at": "2026-10-24T14:33:36Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tyran_Walker-Hunt",
+      "date": "2026-10-14T23:47:23Z",
+      "benchmark_text_sha256": "d82c86b6fbfadc388b7f1c5234a5b35bd64b3b7932f5ae042e8159b51355c719",
+      "benchmark_crawled_at": "2026-10-24T14:25:36Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/My_Soul_Summer",
+      "date": "2026-10-14T18:06:42Z",
+      "benchmark_text_sha256": "bbc6da2e543c1a91aeece62713735d178bd6f28a08f736383d022f8d2ebaad66",
+      "benchmark_crawled_at": "2026-10-24T14:42:21Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Homage_to_Manet",
+      "date": "2026-10-13T23:51:21Z",
+      "benchmark_text_sha256": "ed70b30af8f20396a61a4e473dc87c0cfd234a46afcc9e8ab59c11aa3efd9551",
+      "benchmark_crawled_at": "2026-10-24T14:26:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/One_China,_two_political_entities",
+      "date": "2026-10-13T22:37:04Z",
+      "benchmark_text_sha256": "0fe5536ed35263f534c55639983d1b5fbdbae65c45a76fb1dfd09c1a61fb4d0b",
+      "benchmark_crawled_at": "2026-10-24T14:27:15Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ismaël_Kamissoko",
+      "date": "2026-10-09T23:19:09Z",
+      "benchmark_text_sha256": "9db6376f6fc9bb5b9f718f160d3007c6a7a6b3df65e44de45d764e3c56baf431",
+      "benchmark_crawled_at": "2026-10-24T14:29:53Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simon_of_Maugastel",
+      "date": "2026-10-09T21:11:08Z",
+      "benchmark_text_sha256": "db234f6adc44a000e221d38efd4f5610c1ff2ac16ded9cf67de807da673add89",
+      "benchmark_crawled_at": "2026-10-24T14:31:17Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaden_Williams_(gridiron_football)",
+      "date": "2026-10-16T23:51:26Z",
+      "benchmark_text_sha256": "56b0380fb98b56942536b3218e6a21e3d993f74048e19094842c96794d6e8a2d",
+      "benchmark_crawled_at": "2026-10-24T14:36:37Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/\"W\"_Road",
+      "date": "2026-10-09T20:48:52Z",
+      "benchmark_text_sha256": "627312a0b9a4eb09a9758aec2938763a0b429d3c0cf317f0fb570457d51b031f",
+      "benchmark_crawled_at": "2026-10-24T14:31:27Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Desmeal_Leigh",
+      "date": "2026-10-01T23:44:29Z",
+      "benchmark_text_sha256": "626020c19c34b730464d2205d81e7a9c163a19026bfe8a80aa7fad3406a4c470",
+      "benchmark_crawled_at": "2026-10-24T14:31:29Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Cressy_(1853)",
+      "date": "2026-10-07T19:56:31Z",
+      "benchmark_text_sha256": "7c7928a0157c1f3516d87f49fc61333819b20da63acdf244efe6619d7d046747",
+      "benchmark_crawled_at": "2026-10-24T14:35:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Erik_Hallén",
+      "date": "2026-10-14T17:00:13Z",
+      "benchmark_text_sha256": "62de9164a0295660253cc696a20c33c6bcec55b5f56bf2d77f6c211df5f866b5",
+      "benchmark_crawled_at": "2026-10-24T14:43:02Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quinn_Urwiler",
+      "date": "2026-10-15T22:50:36Z",
+      "benchmark_text_sha256": "596fb5f44eb9a1b0753b8bec8a7634ea2c0423fd8338c3151efcb955137855ce",
+      "benchmark_crawled_at": "2026-10-24T14:39:02Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jules_Duvillard",
+      "date": "2026-10-07T19:00:38Z",
+      "benchmark_text_sha256": "d3599dc0ddb9590165088c648ba4d5051e442d56ee8abafee61c6bb242cf1652",
+      "benchmark_crawled_at": "2026-10-24T14:36:18Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Blerton_Isufi",
+      "date": "2026-10-16T18:39:04Z",
+      "benchmark_text_sha256": "ff5116137a21aa6d00e5efc86ea925b33d14fe80b4017972af9db631a4669803",
+      "benchmark_crawled_at": "2026-10-24T14:38:30Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2357_(XXII)",
+      "date": "2026-10-17T22:36:28Z",
+      "benchmark_text_sha256": "4789bbed75a518a5541ec6656e8a61c020fc5e5c45714dd6235b98077451f5f4",
+      "benchmark_crawled_at": "2026-10-24T14:33:48Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Henry_Zankov",
+      "date": "2026-10-14T16:34:37Z",
+      "benchmark_text_sha256": "d9492b7d5bae3b9a06524174e3e798decf901864acdc75975074f66201fe50b0",
+      "benchmark_crawled_at": "2026-10-24T14:43:18Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Salisbury_Downs_Primary_School",
+      "date": "2026-10-14T22:00:43Z",
+      "benchmark_text_sha256": "d744e7510782076c1326ce809bfd0dc0c3479f2bfa8522b5413f9d4eda0606e6",
+      "benchmark_crawled_at": "2026-10-24T14:26:13Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paul_Louverture",
+      "date": "2026-10-07T19:11:42Z",
+      "benchmark_text_sha256": "a2cbafa64685ecc9a177a2b595eb2e11a8e7496cead0ead4c1f03bc9d0bae42e",
+      "benchmark_crawled_at": "2026-10-24T14:36:11Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rudstroj",
+      "date": "2026-10-01T22:02:00Z",
+      "benchmark_text_sha256": "3aac968baa02f1e33cdeaf3fcd44e57485477ae076805f12888f2d8ac48638c6",
+      "benchmark_crawled_at": "2026-10-24T14:31:54Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kartskhal_Malsagov",
+      "date": "2026-10-13T21:46:15Z",
+      "benchmark_text_sha256": "357865b2ab5b0440fb42ba0c0c5f07916bb58da983428959c541154049db46b3",
+      "benchmark_crawled_at": "2026-10-24T14:27:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shahid_Beheshti_Port",
+      "date": "2026-10-14T18:46:39Z",
+      "benchmark_text_sha256": "aba3230a60fe327a298a903ce28e14e3787535e25c62b498abddb2ea086c142b",
+      "benchmark_crawled_at": "2026-10-24T14:41:58Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Agapito_García_Atadell",
+      "date": "2026-10-09T23:22:10Z",
+      "benchmark_text_sha256": "a7d7f41bc3eb19df128f14e22803e3693b17d27b6692902f14ce483a892e71e7",
+      "benchmark_crawled_at": "2026-10-24T14:29:51Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Andrew_Perez",
+      "date": "2026-10-01T20:15:11Z",
+      "benchmark_text_sha256": "511554fcb662e70c4666796efae4ccf55856efef67e9b03d17183b4402313a53",
+      "benchmark_crawled_at": "2026-10-24T14:33:01Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aria_rhombiformis",
+      "date": "2026-10-15T19:48:16Z",
+      "benchmark_text_sha256": "35e23749dc33d8458a729ede7788f1c26946d6727d29016d85398240de695e82",
+      "benchmark_crawled_at": "2026-10-24T14:40:19Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wisconsin's_Brown_County_3rd_Assembly_district",
+      "date": "2026-10-11T22:38:34Z",
+      "benchmark_text_sha256": "96c9efa220079260ca347ac809f4d09b6a69671279e88884a3c076df94dc38f1",
+      "benchmark_crawled_at": "2026-10-24T14:44:33Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1934–35_New_York_Jewels_season",
+      "date": "2026-10-07T19:41:52Z",
+      "benchmark_text_sha256": "8d8efbff4011084a7bd3c75b93d36621e6f6bb82155ee529ccb3b5d2fc677ff6",
+      "benchmark_crawled_at": "2026-10-24T14:35:46Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dolyna_Rural_Council",
+      "date": "2026-10-16T22:51:29Z",
+      "benchmark_text_sha256": "3c2f823f170c120480d801114dcf5c12415cff1cef893dcd79533ec5d4c55e35",
+      "benchmark_crawled_at": "2026-10-24T14:36:53Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships",
+      "date": "2026-10-15T22:55:28Z",
+      "benchmark_text_sha256": "9dca17f87b249517ee8d910c1483c9b3a97c76ee97c9bcefb015aa521c055a27",
+      "benchmark_crawled_at": "2026-10-24T14:39:00Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_Stoney_Springsteen_Jr.",
+      "date": "2026-10-13T22:08:18Z",
+      "benchmark_text_sha256": "375aafede2176b45ea7c20ac3b68c3ceecedfaca97f02bfef02b7a5ee94fb6a4",
+      "benchmark_crawled_at": "2026-10-24T14:27:32Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rừng_Sác_Road",
+      "date": "2026-10-07T21:37:34Z",
+      "benchmark_text_sha256": "49d91ced2d931c244d00d291d5b982f261b09ee41f4196c3440e137555bfbf83",
+      "benchmark_crawled_at": "2026-10-24T14:34:38Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eduardo_Pape",
+      "date": "2026-10-07T23:35:34Z",
+      "benchmark_text_sha256": "9493eac41bc4d066c3175252bab61b6c4b8f977e50e799a27cca521336abf107",
+      "benchmark_crawled_at": "2026-10-24T14:34:00Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dries_van_Wijhe",
+      "date": "2026-10-14T18:36:07Z",
+      "benchmark_text_sha256": "1429ed214eca72e7bed45aa3a7d639b0da48919109f637558ffea882fa76defb",
+      "benchmark_crawled_at": "2026-10-24T14:42:04Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyllarion_Goore",
+      "date": "2026-10-16T20:37:01Z",
+      "benchmark_text_sha256": "147dfa161056523a4c6c05e96b3ba2690f7cd4435227cd570b6e428f33ae5a01",
+      "benchmark_crawled_at": "2026-10-24T14:37:44Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ajatushautomo_Kompassi",
+      "date": "2026-10-13T19:12:02Z",
+      "benchmark_text_sha256": "8d5388c90b1f32d6b7242dd8ef710cee81bb7aa78f7f068dc829259b0698dcff",
+      "benchmark_crawled_at": "2026-10-24T14:29:00Z"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conrad_von_Planta",
+      "date": "2026-10-07T18:50:09Z",
+      "benchmark_text_sha256": "f6ab4c0b258d70671054ed664300dd77964e7e3278b8f255bc3de125ce16ab9d",
+      "benchmark_crawled_at": "2026-10-24T14:36:31Z"
+    }
+  ]
+}

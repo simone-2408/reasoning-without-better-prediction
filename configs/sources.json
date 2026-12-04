@@ -1,0 +1,68 @@
+{
+  "model": "IFM/K2-Horizon-0.9B",
+  "checkpoint_order": [
+    "pretrain_600000",
+    "mid_1_75000",
+    "mid_2_47684",
+    "rl_math1",
+    "rl_code1",
+    "rl_math2a",
+    "rl_math2b",
+    "rl_code2",
+    "rl_if",
+    "rl_stem",
+    "rl_rl-merged",
+    "rl-mopd_249"
+  ],
+  "checkpoints": {
+    "pretrain_600000": "78aadbb59cd1aabaf29f549a9f0d2bf119411ba8",
+    "mid_1_75000": "6006a98f9305197a1f4a8c64e4ca1e9f8f12251f",
+    "mid_2_47684": "7bf45b3582c2e0348c2cde47d5366588c357e771",
+    "rl_math1": "f7c200ee6b26e20123b028b64bd5c95021403395",
+    "rl_code1": "8c9b1ad08276298965b1d4d2369f831d8f839e7f",
+    "rl_math2a": "0d0a12642b8db5157ce3a4256f10316da9c01cdc",
+    "rl_math2b": "c1e52cdebc28aa59c5126922f2d4b96e934c10af",
+    "rl_code2": "49b919a9e19f65b6638d600f855885b0d7f5968f",
+    "rl_if": "be908c0a4267e62a9fc42ea19c414b4f8f60b96d",
+    "rl_stem": "acd705e71fb8c088352ac92602da9ed8ad7c7179",
+    "rl_rl-merged": "80ff53c554af345e8d18930ad2b5b9413d13a8f7",
+    "rl-mopd_249": "7abae15437c2e7f1b2cd986be562344f204a17f3"
+  },
+  "model_card": "6b4f28e81b8a77c8b44465a93a452eea198d4ceb",
+  "earlier_candidates": {
+    "pretrain_500000": "d090ed782fd1e3c0d0f8545efe89c8ceb8d5aa86",
+    "pretrain_550000": "ec5fe53e9547d48a7029d24a48219f7313e3d3f9"
+  },
+  "datasets": {
+    "Jellyfish042/UncheatableEval-2026-10": "87a300906c15c2433c5285035042dabdcbec0725",
+    "udgamlabs/fresh-text-2026-10": "0d43169b7a0fa379d04c5d2dbe86a76436241413"
+  },
+  "source_repositories": {
+    "open-thought/reasoning-gym": "d0b2364a1889fc667df31205cff88395b4dd1e5e",
+    "ifm-ai/xllm": "0087cfde5062fe85f2a43855abdba22e7e980f89",
+    "ifm-ai/Eval360": "30e14ec1d4127dcaf8e07317968c7aee3d313601",
+    "ifm-ai/DATA_NAVIGATOR": "69453f3d35664d36a8bcf28b514b6dc796387513",
+    "ifm-ai/RL360": "72fb16a335f20a811c3a3067eb5f578b1bb59388",
+    "Jellyfish042/uncheatable_eval": "b18f91c6bc65f67e95a9f8519ae4a556d3269330",
+    "udgamlabs/udgam-evals": "ba86bed99f79da849f910f818bb3b29d49703c78"
+  },
+  "k2_corpus_inventory": [
+    "IFM/TxT360-v2",
+    "IFM/Math-Reasoning",
+    "IFM/Code-Reasoning",
+    "IFM/SFT-Reasoning",
+    "IFM/Pretrain-Behaviors"
+  ],
+  "k2_corpus_revisions": {
+    "IFM/TxT360-v2": "a86bdfb101ebaaf71b445f95fb0f9b9bc2a47511",
+    "IFM/Math-Reasoning": "e249295774c3a66943e1483dbf53e0c811bc41dd",
+    "IFM/Code-Reasoning": "e971bd7801485b24bb217dcde9d46f4bad42ea00",
+    "IFM/SFT-Reasoning": "4d4dbbe65e478a2ca179c4cce43b5e1f051aacd2",
+    "IFM/Pretrain-Behaviors": "3345e13d7f3f6d0ecb5fdd67b37aed289f3191f5"
+  },
+  "k2_card_inference_stack": {
+    "transformers": "5.15.0",
+    "torch": "2.13.0",
+    "safetensors": "0.8.0"
+  }
+}

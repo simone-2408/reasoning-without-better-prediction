@@ -1,0 +1,190 @@
+{
+  "observed_at_utc": "2026-12-01T12:33:38+00:00",
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "eligible_reported_unique_urls": 500,
+  "screen": "Earliest visible mainspace revision and creation-comment screen. Text originality needs separate checks.",
+  "sample_size": 20,
+  "counts": {
+    "first_revision_timestamp_matches": 18,
+    "revision_unavailable": 1,
+    "possible_reused_content": 1
+  },
+  "sample": [
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Battle_of_Saveh",
+      "dataset_reported_date": "2026-10-14T15:39:40Z",
+      "verified_earliest_visible_revision": "2026-10-14T15:39:40Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380232792",
+      "page_id": 84506329,
+      "earliest_revision_id": 1380232792,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Stormy_Weather_(Stella_Parton_song)",
+      "dataset_reported_date": "2026-10-11T22:31:39Z",
+      "verified_earliest_visible_revision": "2026-10-11T22:31:39Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379781085",
+      "page_id": 84475472,
+      "earliest_revision_id": 1379781085,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Bernhard_Greuter",
+      "dataset_reported_date": "2026-10-13T18:55:39Z",
+      "verified_earliest_visible_revision": "2026-10-13T18:55:39Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380091451",
+      "page_id": 84493824,
+      "earliest_revision_id": 1380091451,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Canal_55_El_Líder",
+      "dataset_reported_date": "2026-10-16T22:56:29Z",
+      "verified_earliest_visible_revision": "2026-10-16T22:56:29Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380627863",
+      "page_id": 84531905,
+      "earliest_revision_id": 1380627863,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Tomasz_Kupka",
+      "dataset_reported_date": "2026-10-15T19:09:56Z",
+      "status": "revision_unavailable"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1934–35_Jersey_Reds_season",
+      "dataset_reported_date": "2026-10-09T23:36:11Z",
+      "verified_earliest_visible_revision": "2026-10-09T23:36:11Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379430094",
+      "page_id": 84462013,
+      "earliest_revision_id": 1379430094,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/List_of_government_schools_in_New_South_Wales_(B)",
+      "dataset_reported_date": "2026-10-13T21:04:36Z",
+      "verified_earliest_visible_revision": "2026-10-13T21:04:36Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380109350",
+      "page_id": 84494755,
+      "earliest_revision_id": 1380109350,
+      "status": "possible_reused_content"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/HSwMS_Virgo_(1902)",
+      "dataset_reported_date": "2026-10-07T22:48:13Z",
+      "verified_earliest_visible_revision": "2026-10-07T22:48:13Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379094522",
+      "page_id": 84445988,
+      "earliest_revision_id": 1379094522,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Poseidon_Karpathos_F.C.",
+      "dataset_reported_date": "2026-10-07T18:58:53Z",
+      "verified_earliest_visible_revision": "2026-10-07T18:58:53Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379066412",
+      "page_id": 84444552,
+      "earliest_revision_id": 1379066412,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Kenneth_Senne",
+      "dataset_reported_date": "2026-10-11T23:45:15Z",
+      "verified_earliest_visible_revision": "2026-10-11T23:45:15Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379790426",
+      "page_id": 84475889,
+      "earliest_revision_id": 1379790426,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_Oregon_Ducks_men's_basketball_team",
+      "dataset_reported_date": "2026-10-14T21:47:43Z",
+      "verified_earliest_visible_revision": "2026-10-14T21:47:43Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380287644",
+      "page_id": 84508985,
+      "earliest_revision_id": 1380287644,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Rodolfo_Zimmermann",
+      "dataset_reported_date": "2026-10-13T19:18:11Z",
+      "verified_earliest_visible_revision": "2026-10-13T19:18:11Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380094501",
+      "page_id": 84494045,
+      "earliest_revision_id": 1380094501,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Future_one_China",
+      "dataset_reported_date": "2026-10-14T18:31:25Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:31:25Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380256634",
+      "page_id": 84507742,
+      "earliest_revision_id": 1380256634,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships_–_Men's_singles",
+      "dataset_reported_date": "2026-10-15T23:50:16Z",
+      "verified_earliest_visible_revision": "2026-10-15T23:50:16Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380479922",
+      "page_id": 84524555,
+      "earliest_revision_id": 1380479922,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Chandra_Narayan_Singha",
+      "dataset_reported_date": "2026-10-13T22:32:16Z",
+      "verified_earliest_visible_revision": "2026-10-13T22:32:16Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380119959",
+      "page_id": 84495286,
+      "earliest_revision_id": 1380119959,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1971–72_Tunisian_National_Championship",
+      "dataset_reported_date": "2026-10-14T18:35:45Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:35:45Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380257323",
+      "page_id": 84507791,
+      "earliest_revision_id": 1380257323,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_series",
+      "dataset_reported_date": "2026-10-15T19:55:14Z",
+      "verified_earliest_visible_revision": "2026-10-15T19:55:14Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380451364",
+      "page_id": 84521686,
+      "earliest_revision_id": 1380451364,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_UC_San_Diego_Tritons_men's_basketball_team",
+      "dataset_reported_date": "2026-10-13T22:01:46Z",
+      "verified_earliest_visible_revision": "2026-10-13T22:01:46Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380116460",
+      "page_id": 84495104,
+      "earliest_revision_id": 1380116460,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Gymnocalycium_schickendantzii",
+      "dataset_reported_date": "2026-10-14T18:27:28Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:27:28Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380256088",
+      "page_id": 84507712,
+      "earliest_revision_id": 1380256088,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Coudekerque-Branche",
+      "dataset_reported_date": "2026-10-15T19:33:11Z",
+      "verified_earliest_visible_revision": "2026-10-15T19:33:11Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380447489",
+      "page_id": 84521486,
+      "earliest_revision_id": 1380447489,
+      "status": "first_revision_timestamp_matches"
+    }
+  ]
+}

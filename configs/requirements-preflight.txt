@@ -1,0 +1,7 @@
+# Package releases verified in PyPI. CUDA wheel selection is runtime-specific.
+transformers==5.15.0
+safetensors==0.8.0
+huggingface_hub==1.33.0
+accelerate==1.16.0
+pyarrow==23.0.1
+tokenizers==0.22.2

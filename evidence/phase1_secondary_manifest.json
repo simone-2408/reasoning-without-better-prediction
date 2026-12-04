@@ -1,0 +1,22 @@
+{
+  "corpus_tier": "secondary",
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "dedup_exclusions": {},
+  "documents_sha256": "ab71753509d9efcc444778f85db20c8cec2e65987ae059d73d570a25f4070440",
+  "duplicate_thresholds": {
+    "jaccard": 0.8,
+    "min_shared": 20,
+    "shorter_containment": 0.85,
+    "word_or_lexical_shingles": 5
+  },
+  "eligible_clusters": {
+    "arxiv_cs": 100,
+    "arxiv_math": 100,
+    "arxiv_physics": 100,
+    "github_cpp": 40,
+    "github_javascript": 40,
+    "github_python": 40
+  },
+  "n_documents": 420,
+  "schema": "phase1-corpus-v1"
+}

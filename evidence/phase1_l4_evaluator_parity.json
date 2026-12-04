@@ -1,0 +1,46 @@
+{
+  "kind": "synthetic_phase1_evaluator_validation",
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "observed_at_utc": "2026-12-01T17:00:00+00:00",
+  "checkpoints": {
+    "mid_2_47684": {
+      "revision": "7bf45b3582c2e0348c2cde47d5366588c357e771",
+      "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+      "scored_bytes": 171,
+      "checks": [
+        {
+          "context": 1024,
+          "stride": 512,
+          "scored_tokens": 29,
+          "absolute_nll_sum_difference": 5.7220458984375e-06
+        },
+        {
+          "context": 16,
+          "stride": 8,
+          "scored_tokens": 29,
+          "absolute_nll_sum_difference": 4.76837158203125e-07
+        }
+      ]
+    },
+    "rl_math1": {
+      "revision": "f7c200ee6b26e20123b028b64bd5c95021403395",
+      "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+      "scored_bytes": 171,
+      "checks": [
+        {
+          "context": 1024,
+          "stride": 512,
+          "scored_tokens": 29,
+          "absolute_nll_sum_difference": 4.291534423828125e-06
+        },
+        {
+          "context": 16,
+          "stride": 8,
+          "scored_tokens": 29,
+          "absolute_nll_sum_difference": 0.0
+        }
+      ]
+    }
+  }
+}

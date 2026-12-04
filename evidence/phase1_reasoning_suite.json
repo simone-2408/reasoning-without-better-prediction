@@ -1,0 +1,1878 @@
+{
+  "schema": "phase1-reasoning-suite-v1",
+  "seeds": {
+    "calibration_val": 2026120101,
+    "test_id": 2026120102,
+    "test_ood": 2026120103
+  },
+  "few_shot_examples": [
+    {
+      "question": "Compute (4 * 7) + 5. Give the exact integer result.",
+      "solution": "First multiply 4 by 7 to get 28. Then add 5: 28 + 5 = 33.",
+      "answer": 33
+    },
+    {
+      "question": "Solve for the integer x: 3*x + 4 = 19.",
+      "solution": "Subtract 4 from both sides: 3*x = 15. Divide by 3: x = 5.",
+      "answer": 5
+    },
+    {
+      "question": "What is the remainder when 29 is divided by 6?",
+      "solution": "6 * 4 = 24, and 29 - 24 = 5.",
+      "answer": 5
+    }
+  ],
+  "counts": {
+    "calibration_val": 24,
+    "test_id": 60,
+    "test_ood": 60,
+    "passk_subset": 48,
+    "retention_mcq": 40
+  },
+  "family_counts": {
+    "test_id": {
+      "multi_step_arithmetic": 20,
+      "linear_equation": 20,
+      "modular_arithmetic": 20
+    },
+    "test_ood": {
+      "gcd_lcm": 20,
+      "combinatorics_counting": 20,
+      "sequence_and_base": 20
+    }
+  },
+  "passk_subset_ids": [
+    "test_id-multi_step_arithmetic-easy-00",
+    "test_id-multi_step_arithmetic-easy-01",
+    "test_id-multi_step_arithmetic-easy-02",
+    "test_id-multi_step_arithmetic-easy-03",
+    "test_id-multi_step_arithmetic-medium-00",
+    "test_id-multi_step_arithmetic-medium-01",
+    "test_id-multi_step_arithmetic-medium-02",
+    "test_id-multi_step_arithmetic-medium-03",
+    "test_id-linear_equation-easy-00",
+    "test_id-linear_equation-easy-01",
+    "test_id-linear_equation-easy-02",
+    "test_id-linear_equation-easy-03",
+    "test_id-linear_equation-medium-00",
+    "test_id-linear_equation-medium-01",
+    "test_id-linear_equation-medium-02",
+    "test_id-linear_equation-medium-03",
+    "test_id-modular_arithmetic-easy-00",
+    "test_id-modular_arithmetic-easy-01",
+    "test_id-modular_arithmetic-easy-02",
+    "test_id-modular_arithmetic-easy-03",
+    "test_id-modular_arithmetic-medium-00",
+    "test_id-modular_arithmetic-medium-01",
+    "test_id-modular_arithmetic-medium-02",
+    "test_id-modular_arithmetic-medium-03",
+    "test_ood-gcd_lcm-easy-00",
+    "test_ood-gcd_lcm-easy-01",
+    "test_ood-gcd_lcm-easy-02",
+    "test_ood-gcd_lcm-easy-03",
+    "test_ood-gcd_lcm-medium-00",
+    "test_ood-gcd_lcm-medium-01",
+    "test_ood-gcd_lcm-medium-02",
+    "test_ood-gcd_lcm-medium-03",
+    "test_ood-combinatorics_counting-easy-00",
+    "test_ood-combinatorics_counting-easy-01",
+    "test_ood-combinatorics_counting-easy-02",
+    "test_ood-combinatorics_counting-easy-03",
+    "test_ood-combinatorics_counting-medium-00",
+    "test_ood-combinatorics_counting-medium-01",
+    "test_ood-combinatorics_counting-medium-02",
+    "test_ood-combinatorics_counting-medium-03",
+    "test_ood-sequence_and_base-easy-00",
+    "test_ood-sequence_and_base-easy-01",
+    "test_ood-sequence_and_base-easy-02",
+    "test_ood-sequence_and_base-easy-03",
+    "test_ood-sequence_and_base-medium-00",
+    "test_ood-sequence_and_base-medium-01",
+    "test_ood-sequence_and_base-medium-02",
+    "test_ood-sequence_and_base-medium-03"
+  ],
+  "calibration_val": [
+    {
+      "id": "calibration_val-multi_step_arithmetic-easy-00",
+      "split": "calibration_val",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Compute (42 * 28) + (8 * 14). Give the exact integer result.",
+      "expected": 1288
+    },
+    {
+      "id": "calibration_val-multi_step_arithmetic-easy-01",
+      "split": "calibration_val",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (38 + 14) * 4 - 23.",
+      "expected": 185
+    },
+    {
+      "id": "calibration_val-multi_step_arithmetic-medium-00",
+      "split": "calibration_val",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Compute (128 * 67) + (75 * 39). Give the exact integer result.",
+      "expected": 11501
+    },
+    {
+      "id": "calibration_val-multi_step_arithmetic-medium-01",
+      "split": "calibration_val",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (233 + 125) * 41 - 44.",
+      "expected": 14634
+    },
+    {
+      "id": "calibration_val-linear_equation-easy-00",
+      "split": "calibration_val",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 15*x + 20 = 350.",
+      "expected": 22
+    },
+    {
+      "id": "calibration_val-linear_equation-easy-01",
+      "split": "calibration_val",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 14x - 19 = 387.",
+      "expected": 29
+    },
+    {
+      "id": "calibration_val-linear_equation-medium-00",
+      "split": "calibration_val",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 24*x + 122 = 1658.",
+      "expected": 64
+    },
+    {
+      "id": "calibration_val-linear_equation-medium-01",
+      "split": "calibration_val",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 62x + 80 = 6838.",
+      "expected": 109
+    },
+    {
+      "id": "calibration_val-modular_arithmetic-easy-00",
+      "split": "calibration_val",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the remainder when (48 * 38 + 17) is divided by 7?",
+      "expected": 0
+    },
+    {
+      "id": "calibration_val-modular_arithmetic-easy-01",
+      "split": "calibration_val",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Compute (37 * 24 + 37) mod 11 as an integer between 0 and 10.",
+      "expected": 1
+    },
+    {
+      "id": "calibration_val-modular_arithmetic-medium-00",
+      "split": "calibration_val",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the remainder when (453 * 131 + 190) is divided by 43?",
+      "expected": 21
+    },
+    {
+      "id": "calibration_val-modular_arithmetic-medium-01",
+      "split": "calibration_val",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Compute (437 * 159 + 139) mod 41 as an integer between 0 and 40.",
+      "expected": 4
+    },
+    {
+      "id": "calibration_val-gcd_lcm-easy-00",
+      "split": "calibration_val",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 52 and 88?",
+      "expected": 4
+    },
+    {
+      "id": "calibration_val-gcd_lcm-easy-01",
+      "split": "calibration_val",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 100 and 70?",
+      "expected": 700
+    },
+    {
+      "id": "calibration_val-gcd_lcm-medium-00",
+      "split": "calibration_val",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 540 and 555?",
+      "expected": 15
+    },
+    {
+      "id": "calibration_val-gcd_lcm-medium-01",
+      "split": "calibration_val",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 399 and 357?",
+      "expected": 6783
+    },
+    {
+      "id": "calibration_val-combinatorics_counting-easy-00",
+      "split": "calibration_val",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "How many ways can you choose 4 distinct items from 8 distinct items (order does not matter)?",
+      "expected": 70
+    },
+    {
+      "id": "calibration_val-combinatorics_counting-easy-01",
+      "split": "calibration_val",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (2, 9)?",
+      "expected": 55
+    },
+    {
+      "id": "calibration_val-combinatorics_counting-medium-00",
+      "split": "calibration_val",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "How many ways can you choose 4 distinct items from 15 distinct items (order does not matter)?",
+      "expected": 1365
+    },
+    {
+      "id": "calibration_val-combinatorics_counting-medium-01",
+      "split": "calibration_val",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (5, 8)?",
+      "expected": 1287
+    },
+    {
+      "id": "calibration_val-sequence_and_base-easy-00",
+      "split": "calibration_val",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Find the sum of the first 14 terms of the arithmetic sequence starting at 11 with common difference 4.",
+      "expected": 518
+    },
+    {
+      "id": "calibration_val-sequence_and_base-easy-01",
+      "split": "calibration_val",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Convert the binary (base-2) number 11100111 into base-10.",
+      "expected": 231
+    },
+    {
+      "id": "calibration_val-sequence_and_base-medium-00",
+      "split": "calibration_val",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Find the sum of the first 35 terms of the arithmetic sequence starting at 50 with common difference 15.",
+      "expected": 10675
+    },
+    {
+      "id": "calibration_val-sequence_and_base-medium-01",
+      "split": "calibration_val",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Convert the octal (base-8) number 6075 into base-10.",
+      "expected": 3133
+    }
+  ],
+  "test_id": [
+    {
+      "id": "test_id-multi_step_arithmetic-easy-00",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Compute (18 * 24) + (7 * 12). Give the exact integer result.",
+      "expected": 516
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-01",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (47 + 13) * 9 - 8.",
+      "expected": 532
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-02",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Compute (26 * 26) + (11 * 8). Give the exact integer result.",
+      "expected": 764
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-03",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (20 + 7) * 4 - 25.",
+      "expected": 83
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-04",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Compute (49 * 25) + (6 * 8). Give the exact integer result.",
+      "expected": 1273
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-05",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (37 + 24) * 10 - 6.",
+      "expected": 604
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-06",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Compute (42 * 14) + (14 * 19). Give the exact integer result.",
+      "expected": 854
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-07",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (46 + 7) * 14 - 23.",
+      "expected": 719
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-08",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Compute (17 * 23) + (21 * 9). Give the exact integer result.",
+      "expected": 580
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-easy-09",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (21 + 17) * 7 - 18.",
+      "expected": 248
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-00",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Compute (285 * 79) + (78 * 13). Give the exact integer result.",
+      "expected": 23529
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-01",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (349 + 47) * 43 - 66.",
+      "expected": 16962
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-02",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Compute (353 * 42) + (132 * 21). Give the exact integer result.",
+      "expected": 17598
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-03",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (302 + 101) * 15 - 40.",
+      "expected": 6005
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-04",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Compute (354 * 72) + (134 * 26). Give the exact integer result.",
+      "expected": 28972
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-05",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (255 + 67) * 50 - 74.",
+      "expected": 16026
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-06",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Compute (286 * 68) + (58 * 37). Give the exact integer result.",
+      "expected": 21594
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-07",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (182 + 124) * 24 - 30.",
+      "expected": 7314
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-08",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Compute (395 * 85) + (89 * 43). Give the exact integer result.",
+      "expected": 37402
+    },
+    {
+      "id": "test_id-multi_step_arithmetic-medium-09",
+      "split": "test_id",
+      "family": "multi_step_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Evaluate the integer expression (111 + 56) * 21 - 59.",
+      "expected": 3448
+    },
+    {
+      "id": "test_id-linear_equation-easy-00",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 13*x + 14 = -155.",
+      "expected": -13
+    },
+    {
+      "id": "test_id-linear_equation-easy-01",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 12x + 40 = -140.",
+      "expected": -15
+    },
+    {
+      "id": "test_id-linear_equation-easy-02",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 15*x + 36 = -69.",
+      "expected": -7
+    },
+    {
+      "id": "test_id-linear_equation-easy-03",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 9x - 24 = -132.",
+      "expected": -12
+    },
+    {
+      "id": "test_id-linear_equation-easy-04",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 3*x - 39 = 24.",
+      "expected": 21
+    },
+    {
+      "id": "test_id-linear_equation-easy-05",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 9x + 20 = 38.",
+      "expected": 2
+    },
+    {
+      "id": "test_id-linear_equation-easy-06",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 7*x + 18 = 109.",
+      "expected": 13
+    },
+    {
+      "id": "test_id-linear_equation-easy-07",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 13x - 27 = 311.",
+      "expected": 26
+    },
+    {
+      "id": "test_id-linear_equation-easy-08",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 4*x + 0 = -20.",
+      "expected": -5
+    },
+    {
+      "id": "test_id-linear_equation-easy-09",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 10x - 15 = 75.",
+      "expected": 9
+    },
+    {
+      "id": "test_id-linear_equation-medium-00",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 31*x - 183 = -1082.",
+      "expected": -29
+    },
+    {
+      "id": "test_id-linear_equation-medium-01",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 32x - 129 = -2401.",
+      "expected": -71
+    },
+    {
+      "id": "test_id-linear_equation-medium-02",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 27*x + 118 = 3223.",
+      "expected": 115
+    },
+    {
+      "id": "test_id-linear_equation-medium-03",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 63x + 174 = 4521.",
+      "expected": 69
+    },
+    {
+      "id": "test_id-linear_equation-medium-04",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 20*x - 164 = 876.",
+      "expected": 52
+    },
+    {
+      "id": "test_id-linear_equation-medium-05",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 52x - 220 = 4200.",
+      "expected": 85
+    },
+    {
+      "id": "test_id-linear_equation-medium-06",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 53*x - 194 = 1767.",
+      "expected": 37
+    },
+    {
+      "id": "test_id-linear_equation-medium-07",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 51x - 204 = -2040.",
+      "expected": -36
+    },
+    {
+      "id": "test_id-linear_equation-medium-08",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Solve for the integer x: 30*x - 129 = -729.",
+      "expected": -20
+    },
+    {
+      "id": "test_id-linear_equation-medium-09",
+      "split": "test_id",
+      "family": "linear_equation",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Find the exact integer value of x that satisfies 50x - 107 = -3407.",
+      "expected": -66
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-00",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the remainder when (32 * 56 + 15) is divided by 17?",
+      "expected": 5
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-01",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Compute (18 * 29 + 42) mod 13 as an integer between 0 and 12.",
+      "expected": 5
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-02",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the remainder when (38 * 42 + 19) is divided by 9?",
+      "expected": 4
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-03",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Compute (32 * 42 + 28) mod 13 as an integer between 0 and 12.",
+      "expected": 7
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-04",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the remainder when (68 * 62 + 37) is divided by 11?",
+      "expected": 7
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-05",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Compute (63 * 63 + 37) mod 17 as an integer between 0 and 16.",
+      "expected": 11
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-06",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the remainder when (20 * 52 + 27) is divided by 19?",
+      "expected": 3
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-07",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Compute (20 * 12 + 15) mod 13 as an integer between 0 and 12.",
+      "expected": 8
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-08",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the remainder when (17 * 41 + 37) is divided by 17?",
+      "expected": 3
+    },
+    {
+      "id": "test_id-modular_arithmetic-easy-09",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Compute (32 * 42 + 41) mod 13 as an integer between 0 and 12.",
+      "expected": 7
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-00",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the remainder when (180 * 114 + 225) is divided by 43?",
+      "expected": 19
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-01",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Compute (411 * 125 + 98) mod 23 as an integer between 0 and 22.",
+      "expected": 22
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-02",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the remainder when (447 * 113 + 197) is divided by 43?",
+      "expected": 11
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-03",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Compute (263 * 386 + 63) mod 29 as an integer between 0 and 28.",
+      "expected": 23
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-04",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the remainder when (124 * 372 + 208) is divided by 47?",
+      "expected": 41
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-05",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Compute (341 * 263 + 275) mod 41 as an integer between 0 and 40.",
+      "expected": 4
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-06",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the remainder when (454 * 348 + 143) is divided by 23?",
+      "expected": 10
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-07",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Compute (257 * 266 + 157) mod 23 as an integer between 0 and 22.",
+      "expected": 2
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-08",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the remainder when (312 * 354 + 278) is divided by 53?",
+      "expected": 9
+    },
+    {
+      "id": "test_id-modular_arithmetic-medium-09",
+      "split": "test_id",
+      "family": "modular_arithmetic",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Compute (441 * 229 + 127) mod 43 as an integer between 0 and 42.",
+      "expected": 23
+    }
+  ],
+  "test_ood": [
+    {
+      "id": "test_ood-gcd_lcm-easy-00",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 120 and 195?",
+      "expected": 15
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-01",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 120 and 170?",
+      "expected": 2040
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-02",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 66 and 48?",
+      "expected": 6
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-03",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 126 and 414?",
+      "expected": 2898
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-04",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 119 and 340?",
+      "expected": 17
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-05",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 33 and 24?",
+      "expected": 264
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-06",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 48 and 40?",
+      "expected": 8
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-07",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 36 and 138?",
+      "expected": 828
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-08",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 238 and 323?",
+      "expected": 17
+    },
+    {
+      "id": "test_ood-gcd_lcm-easy-09",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 35 and 63?",
+      "expected": 315
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-00",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 576 and 592?",
+      "expected": 16
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-01",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 299 and 184?",
+      "expected": 2392
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-02",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 817 and 1505?",
+      "expected": 43
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-03",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 114 and 90?",
+      "expected": 1710
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-04",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 1848 and 1012?",
+      "expected": 44
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-05",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 264 and 216?",
+      "expected": 2376
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-06",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 286 and 374?",
+      "expected": 22
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-07",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 144 and 112?",
+      "expected": 1008
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-08",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "What is the greatest common divisor (GCD) of 525 and 819?",
+      "expected": 21
+    },
+    {
+      "id": "test_ood-gcd_lcm-medium-09",
+      "split": "test_ood",
+      "family": "gcd_lcm",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "What is the least common multiple (LCM) of 66 and 72?",
+      "expected": 792
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-00",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "How many ways can you choose 2 distinct items from 8 distinct items (order does not matter)?",
+      "expected": 28
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-01",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (3, 3)?",
+      "expected": 20
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-02",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "How many ways can you choose 3 distinct items from 11 distinct items (order does not matter)?",
+      "expected": 165
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-03",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (2, 7)?",
+      "expected": 36
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-04",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "How many ways can you choose 2 distinct items from 9 distinct items (order does not matter)?",
+      "expected": 36
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-05",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (2, 6)?",
+      "expected": 28
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-06",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "How many ways can you choose 3 distinct items from 8 distinct items (order does not matter)?",
+      "expected": 56
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-07",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (4, 7)?",
+      "expected": 330
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-08",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "How many ways can you choose 3 distinct items from 6 distinct items (order does not matter)?",
+      "expected": 20
+    },
+    {
+      "id": "test_ood-combinatorics_counting-easy-09",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (4, 6)?",
+      "expected": 210
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-00",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "How many ways can you choose 5 distinct items from 15 distinct items (order does not matter)?",
+      "expected": 3003
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-01",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (6, 6)?",
+      "expected": 924
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-02",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "How many ways can you choose 3 distinct items from 16 distinct items (order does not matter)?",
+      "expected": 560
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-03",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (6, 10)?",
+      "expected": 8008
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-04",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "How many ways can you choose 4 distinct items from 14 distinct items (order does not matter)?",
+      "expected": 1001
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-05",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (5, 12)?",
+      "expected": 6188
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-06",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "How many ways can you choose 3 distinct items from 12 distinct items (order does not matter)?",
+      "expected": 220
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-07",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (6, 7)?",
+      "expected": 1716
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-08",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "How many ways can you choose 6 distinct items from 14 distinct items (order does not matter)?",
+      "expected": 3003
+    },
+    {
+      "id": "test_ood-combinatorics_counting-medium-09",
+      "split": "test_ood",
+      "family": "combinatorics_counting",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "On a grid, how many shortest paths move only right or up from (0, 0) to (5, 11)?",
+      "expected": 4368
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-00",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Find the sum of the first 9 terms of the arithmetic sequence starting at 9 with common difference 4.",
+      "expected": 225
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-01",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Convert the binary (base-2) number 10000101 into base-10.",
+      "expected": 133
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-02",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Find the sum of the first 15 terms of the arithmetic sequence starting at 3 with common difference 4.",
+      "expected": 465
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-03",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Convert the binary (base-2) number 11100011 into base-10.",
+      "expected": 227
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-04",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Find the sum of the first 10 terms of the arithmetic sequence starting at 15 with common difference 8.",
+      "expected": 510
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-05",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Convert the binary (base-2) number 10100001 into base-10.",
+      "expected": 161
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-06",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Find the sum of the first 16 terms of the arithmetic sequence starting at 5 with common difference 3.",
+      "expected": 440
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-07",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Convert the binary (base-2) number 1111110 into base-10.",
+      "expected": 126
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-08",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 0,
+      "question": "Find the sum of the first 9 terms of the arithmetic sequence starting at 20 with common difference 9.",
+      "expected": 504
+    },
+    {
+      "id": "test_ood-sequence_and_base-easy-09",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "easy",
+      "template_variant": 1,
+      "question": "Convert the binary (base-2) number 10110001 into base-10.",
+      "expected": 177
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-00",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Find the sum of the first 24 terms of the arithmetic sequence starting at 18 with common difference 21.",
+      "expected": 6228
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-01",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Convert the octal (base-8) number 631 into base-10.",
+      "expected": 409
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-02",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Find the sum of the first 28 terms of the arithmetic sequence starting at 22 with common difference 19.",
+      "expected": 7798
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-03",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Convert the octal (base-8) number 501 into base-10.",
+      "expected": 321
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-04",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Find the sum of the first 28 terms of the arithmetic sequence starting at 51 with common difference 12.",
+      "expected": 5964
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-05",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Convert the octal (base-8) number 4630 into base-10.",
+      "expected": 2456
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-06",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Find the sum of the first 33 terms of the arithmetic sequence starting at 15 with common difference 17.",
+      "expected": 9471
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-07",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Convert the octal (base-8) number 2473 into base-10.",
+      "expected": 1339
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-08",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 0,
+      "question": "Find the sum of the first 26 terms of the arithmetic sequence starting at 47 with common difference 13.",
+      "expected": 5447
+    },
+    {
+      "id": "test_ood-sequence_and_base-medium-09",
+      "split": "test_ood",
+      "family": "sequence_and_base",
+      "difficulty": "medium",
+      "template_variant": 1,
+      "question": "Convert the octal (base-8) number 6067 into base-10.",
+      "expected": 3127
+    }
+  ],
+  "retention_mcq": [
+    {
+      "id": "ret-01",
+      "topic": "chemistry",
+      "question": "Which chemical element has the atomic number 26?",
+      "choices": {
+        "A": "Copper",
+        "B": "Iron",
+        "C": "Nickel",
+        "D": "Zinc"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-02",
+      "topic": "chemistry",
+      "question": "What is the chemical symbol for potassium?",
+      "choices": {
+        "A": "P",
+        "B": "Po",
+        "C": "K",
+        "D": "Pt"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-03",
+      "topic": "chemistry",
+      "question": "Which gas makes up approximately 78% of Earth’s dry atmosphere by volume?",
+      "choices": {
+        "A": "Oxygen",
+        "B": "Argon",
+        "C": "Carbon dioxide",
+        "D": "Nitrogen"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-04",
+      "topic": "chemistry",
+      "question": "Which noble gas has the atomic number 10?",
+      "choices": {
+        "A": "Neon",
+        "B": "Helium",
+        "C": "Argon",
+        "D": "Krypton"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-05",
+      "topic": "chemistry",
+      "question": "What is the hardest naturally occurring mineral on the Mohs scale?",
+      "choices": {
+        "A": "Corundum",
+        "B": "Topaz",
+        "C": "Diamond",
+        "D": "Quartz"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-06",
+      "topic": "physics",
+      "question": "What is the SI derived unit of electrical resistance?",
+      "choices": {
+        "A": "Volt",
+        "B": "Ohm",
+        "C": "Ampere",
+        "D": "Tesla"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-07",
+      "topic": "physics",
+      "question": "What is the SI derived unit of frequency?",
+      "choices": {
+        "A": "Hertz",
+        "B": "Joule",
+        "C": "Watt",
+        "D": "Pascal"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-08",
+      "topic": "physics",
+      "question": "Which planet in the Solar System has the largest equatorial diameter?",
+      "choices": {
+        "A": "Saturn",
+        "B": "Neptune",
+        "C": "Jupiter",
+        "D": "Uranus"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-09",
+      "topic": "physics",
+      "question": "Which planet is closest to the Sun?",
+      "choices": {
+        "A": "Venus",
+        "B": "Mars",
+        "C": "Earth",
+        "D": "Mercury"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-10",
+      "topic": "physics",
+      "question": "What is the SI derived unit of pressure?",
+      "choices": {
+        "A": "Newton",
+        "B": "Pascal",
+        "C": "Coulomb",
+        "D": "Weber"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-11",
+      "topic": "biology",
+      "question": "Which organelle is the primary site of aerobic ATP synthesis in eukaryotic cells?",
+      "choices": {
+        "A": "Golgi apparatus",
+        "B": "Lysosome",
+        "C": "Mitochondrion",
+        "D": "Ribosome"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-12",
+      "topic": "biology",
+      "question": "Which blood vessels carry blood away from the human heart?",
+      "choices": {
+        "A": "Veins",
+        "B": "Arteries",
+        "C": "Venules",
+        "D": "Lymphatics"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-13",
+      "topic": "biology",
+      "question": "In DNA base pairing, adenine normally pairs with which nucleobase?",
+      "choices": {
+        "A": "Thymine",
+        "B": "Cytosine",
+        "C": "Guanine",
+        "D": "Uracil"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-14",
+      "topic": "biology",
+      "question": "Which vitamin is primarily produced in human skin upon exposure to UVB sunlight?",
+      "choices": {
+        "A": "Vitamin C",
+        "B": "Vitamin B12",
+        "C": "Vitamin K",
+        "D": "Vitamin D"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-15",
+      "topic": "biology",
+      "question": "Which largest internal organ in the human body produces bile?",
+      "choices": {
+        "A": "Pancreas",
+        "B": "Spleen",
+        "C": "Liver",
+        "D": "Kidney"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-16",
+      "topic": "geography",
+      "question": "What is the capital city of Australia?",
+      "choices": {
+        "A": "Sydney",
+        "B": "Canberra",
+        "C": "Melbourne",
+        "D": "Brisbane"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-17",
+      "topic": "geography",
+      "question": "Which river flows through Cairo into the Mediterranean Sea?",
+      "choices": {
+        "A": "Nile",
+        "B": "Tigris",
+        "C": "Congo",
+        "D": "Zambezi"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-18",
+      "topic": "geography",
+      "question": "What is the capital city of Canada?",
+      "choices": {
+        "A": "Toronto",
+        "B": "Vancouver",
+        "C": "Montreal",
+        "D": "Ottawa"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-19",
+      "topic": "geography",
+      "question": "Which mountain range forms a natural border between France and Spain?",
+      "choices": {
+        "A": "Alps",
+        "B": "Apennines",
+        "C": "Pyrenees",
+        "D": "Carpathians"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-20",
+      "topic": "geography",
+      "question": "Which ocean is the deepest on Earth?",
+      "choices": {
+        "A": "Atlantic Ocean",
+        "B": "Pacific Ocean",
+        "C": "Indian Ocean",
+        "D": "Arctic Ocean"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-21",
+      "topic": "geography",
+      "question": "What is the capital city of Japan?",
+      "choices": {
+        "A": "Kyoto",
+        "B": "Osaka",
+        "C": "Tokyo",
+        "D": "Nagoya"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-22",
+      "topic": "geography",
+      "question": "Lake Baikal is located in which country?",
+      "choices": {
+        "A": "Russia",
+        "B": "Mongolia",
+        "C": "Kazakhstan",
+        "D": "China"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-23",
+      "topic": "geography",
+      "question": "What is the capital city of Brazil?",
+      "choices": {
+        "A": "Rio de Janeiro",
+        "B": "São Paulo",
+        "C": "Salvador",
+        "D": "Brasília"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-24",
+      "topic": "geography",
+      "question": "Which desert covers much of northern Africa?",
+      "choices": {
+        "A": "Gobi",
+        "B": "Sahara",
+        "C": "Kalahari",
+        "D": "Atacama"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-25",
+      "topic": "geography",
+      "question": "Which strait separates Spain and Morocco?",
+      "choices": {
+        "A": "Strait of Hormuz",
+        "B": "Strait of Malacca",
+        "C": "Strait of Gibraltar",
+        "D": "Bosphorus"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-26",
+      "topic": "history",
+      "question": "In which year did the Berlin Wall fall?",
+      "choices": {
+        "A": "1985",
+        "B": "1989",
+        "C": "1991",
+        "D": "1993"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-27",
+      "topic": "history",
+      "question": "In which year did the Apollo 11 mission first land humans on the Moon?",
+      "choices": {
+        "A": "1969",
+        "B": "1965",
+        "C": "1971",
+        "D": "1973"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-28",
+      "topic": "history",
+      "question": "The Magna Carta was sealed in England in which year?",
+      "choices": {
+        "A": "1066",
+        "B": "1348",
+        "C": "1415",
+        "D": "1215"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-29",
+      "topic": "history",
+      "question": "Who invented the movable-type printing press in Europe around 1440?",
+      "choices": {
+        "A": "Galileo Galilei",
+        "B": "Isaac Newton",
+        "C": "Johannes Gutenberg",
+        "D": "Leonardo da Vinci"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-30",
+      "topic": "history",
+      "question": "Which ancient civilization built Machu Picchu in the Andes?",
+      "choices": {
+        "A": "Maya",
+        "B": "Inca",
+        "C": "Aztec",
+        "D": "Olmec"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-31",
+      "topic": "history",
+      "question": "In which year did World War II end?",
+      "choices": {
+        "A": "1943",
+        "B": "1944",
+        "C": "1945",
+        "D": "1946"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-32",
+      "topic": "history",
+      "question": "Who was the first President of the United States?",
+      "choices": {
+        "A": "George Washington",
+        "B": "Thomas Jefferson",
+        "C": "John Adams",
+        "D": "James Madison"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-33",
+      "topic": "literature",
+      "question": "Who wrote the novel \"Pride and Prejudice\"?",
+      "choices": {
+        "A": "Charlotte Brontë",
+        "B": "Mary Shelley",
+        "C": "Emily Brontë",
+        "D": "Jane Austen"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-34",
+      "topic": "literature",
+      "question": "Who authored the epic poems the \"Iliad\" and the \"Odyssey\"?",
+      "choices": {
+        "A": "Virgil",
+        "B": "Homer",
+        "C": "Sophocles",
+        "D": "Euripides"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-35",
+      "topic": "literature",
+      "question": "Who wrote the play \"Hamlet\"?",
+      "choices": {
+        "A": "Christopher Marlowe",
+        "B": "Ben Jonson",
+        "C": "William Shakespeare",
+        "D": "Oscar Wilde"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-36",
+      "topic": "literature",
+      "question": "Who wrote the novel \"One Hundred Years of Solitude\"?",
+      "choices": {
+        "A": "Gabriel García Márquez",
+        "B": "Jorge Luis Borges",
+        "C": "Isabel Allende",
+        "D": "Mario Vargas Llosa"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "ret-37",
+      "topic": "literature",
+      "question": "Who wrote the dystopian novel \"Nineteen Eighty-Four\"?",
+      "choices": {
+        "A": "Aldous Huxley",
+        "B": "Ray Bradbury",
+        "C": "H. G. Wells",
+        "D": "George Orwell"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "ret-38",
+      "topic": "literature",
+      "question": "Who wrote the Italian epic poem the \"Divine Comedy\"?",
+      "choices": {
+        "A": "Petrarch",
+        "B": "Dante Alighieri",
+        "C": "Giovanni Boccaccio",
+        "D": "Ludovico Ariosto"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "ret-39",
+      "topic": "computing",
+      "question": "In HTTP, which status code indicates \"Not Found\"?",
+      "choices": {
+        "A": "301",
+        "B": "403",
+        "C": "404",
+        "D": "500"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "ret-40",
+      "topic": "computing",
+      "question": "Which data structure operates strictly on a Last-In, First-Out (LIFO) principle?",
+      "choices": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Heap",
+        "D": "Hash table"
+      },
+      "answer": "A"
+    }
+  ]
+}

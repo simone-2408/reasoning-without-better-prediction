@@ -1,0 +1,41 @@
+{
+  "kind": "verified_cpu_phase1_intake",
+  "run_started_utc": "2026-12-01T17:57:55.507754Z",
+  "drive_relative_path": "artifacts/phase1/corpus_intake",
+  "log_file": "20261201T175755.507754Z.log",
+  "exit_status": 0,
+  "status": {
+    "ready_for_04": false,
+    "reason": "awaiting_article_review",
+    "eligible_clusters": {},
+    "minimum_clusters_per_domain": 100,
+    "wikipedia": {
+      "first_revision_timestamp_matches": 54,
+      "revision_unavailable": 3,
+      "possible_reused_content": 2,
+      "not_a_verified_mainspace_creation": 2,
+      "lookup_error": 1,
+      "not_queried": 158
+    },
+    "wikipedia_stop": "source_error",
+    "wikipedia_candidates_for_review": 36,
+    "news": {
+      "at_or_before_cutoff": 1,
+      "review_reuse_cues": 71,
+      "review_origin_and_rights": 64
+    },
+    "news_source": "screened_source_snapshot"
+  },
+  "wikipedia_requests": 11,
+  "wikipedia_retry_after": "43",
+  "news_content_hash_changes": 0,
+  "news_reuse_cue_only_outside_retained_prose": 28,
+  "benchmark_preflight": "The admitted primary corpus is still missing. Complete the source audit before scoring.",
+  "artifact_sha256": {
+    "20261201T175755.507754Z.log": "f64b0f2af38cb652818878d8f5db0171597fc18c37eb7afe6e91ac1392b49adb",
+    "status.json": "b57cb9f56a04482835bad4c986f9e61be9ec1ca0872953f90e41cd30a1353bb3",
+    "wikipedia_progress.json": "750080e4b8190413f935e830b8456ed5209ca69a93b8fdafc569feb81f130a5c",
+    "wikipedia_review_queue.json": "9e91d06430ca6a79fbe497471c2e19ad62dfaa9a945041ce4d3d9c80039680d3",
+    "news_review_queue.json": "b905b24d4da4ec0b7e3cde19f28641fb7bb7eaab1dc3cb94b9a86a1263428c4c"
+  }
+}

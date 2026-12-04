@@ -1,0 +1,1296 @@
+{
+  "kind": "verified_phase1_primary_benchmark",
+  "drive_run_dir": "artifacts/phase1/benchmark/20261201T195246.323465Z",
+  "initial_log": "20261201T195246.323465Z.log",
+  "resume_log": "20261201T201018.512893Z.log",
+  "resume_exit_status": 0,
+  "artifact_sha256": {
+    "summary_progression.json": "0d976c4021a1ba9fddf7ab78aa7f018306e59946db6df02c261fa61526f3e21f",
+    "20261201T195246.323465Z.log": "b32f159664e1d82f413d4b7537097e78825d95b8cff19c3ccc09c7b604f859d7",
+    "20261201T201018.512893Z.log": "25d207d61d391522ee6fc717fd04f91dd3f134dfd3a99d3321024058b9446fb9"
+  },
+  "summary": {
+    "scope": "progression",
+    "documents": 267,
+    "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+    "focal": {
+      "native": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.8864364679624597,
+            "log_ppl_after": 2.6522285623094324,
+            "ppl_before": 17.929303977103118,
+            "ppl_after": 14.185616976496949,
+            "delta_log_ppl": -0.23420790565302727,
+            "ppl_ratio_after_before": 0.7911973044024965,
+            "bpb_before_aligned": 0.855993326966727,
+            "bpb_after_aligned": 0.7865846765578058,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              -0.24288525679855597,
+              -0.22586292852182902
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.558796360859721,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 12.920256626116634,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": -0.18339179421350674,
+            "ppl_ratio_after_before": 0.8324419459002166,
+            "bpb_before_aligned": 0.8976547775803839,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              -0.1989366132350506,
+              -0.16886720620669438
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.8127671997988886,
+          "log_ppl_after": 2.5899852022062992,
+          "ppl_before": 16.655944834191402,
+          "ppl_after": 13.329574353444945,
+          "delta_log_ppl": -0.2227819975925893,
+          "ppl_ratio_after_before": 0.8002892952720361,
+          "bpb_before_aligned": 0.8642373126895325,
+          "bpb_after_aligned": 0.7958324561744194,
+          "delta_log_ppl_ci95": [
+            -0.2301275306506376,
+            -0.2156356456463407
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.208799849933267,
+          "delta_log_ppl_ci95": [
+            -0.21760316529039547,
+            -0.2002119076166779
+          ]
+        },
+        "rope_from": {
+          "before": "mid_2_47684",
+          "after": "rl_math1"
+        }
+      },
+      "fixed_mid_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.8864364679624597,
+            "log_ppl_after": 2.900078032253345,
+            "ppl_before": 17.929303977103118,
+            "ppl_after": 18.17556359429178,
+            "delta_log_ppl": 0.013641564290885795,
+            "ppl_ratio_after_before": 1.0137350349742051,
+            "bpb_before_aligned": 0.855993326966727,
+            "bpb_after_aligned": 0.8600378048297311,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.01290114171573881,
+              0.014389375840972263
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.558796360859721,
+            "log_ppl_after": 2.565303121229863,
+            "ppl_before": 12.920256626116634,
+            "ppl_after": 13.0045997425514,
+            "delta_log_ppl": 0.006506760370142213,
+            "ppl_ratio_after_before": 1.006527975323979,
+            "bpb_before_aligned": 0.8976547775803839,
+            "bpb_after_aligned": 0.8999374228983827,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.005348669622234733,
+              0.0075722066154591105
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.8127671997988886,
+          "log_ppl_after": 2.82480451670999,
+          "ppl_before": 16.655944834191402,
+          "ppl_after": 16.85764927522917,
+          "delta_log_ppl": 0.01203731691110168,
+          "ppl_ratio_after_before": 1.0121100569824002,
+          "bpb_before_aligned": 0.8642373126895325,
+          "bpb_after_aligned": 0.8679331583725943,
+          "delta_log_ppl_ci95": [
+            0.011412663539230108,
+            0.012661892635117408
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.010074162330514004,
+          "delta_log_ppl_ci95": [
+            0.009397790628373627,
+            0.010729284877409208
+          ]
+        },
+        "rope_from": {
+          "before": "mid_2_47684",
+          "after": "mid_2_47684"
+        }
+      },
+      "fixed_rl_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.6532150089371784,
+            "log_ppl_after": 2.6522285623094324,
+            "ppl_before": 14.199617234644352,
+            "ppl_after": 14.185616976496949,
+            "delta_log_ppl": -0.0009864466277460242,
+            "ppl_ratio_after_before": 0.9990140397507867,
+            "bpb_before_aligned": 0.7868772800224146,
+            "bpb_after_aligned": 0.7865846765578058,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              -0.0013906507291489758,
+              -0.0005798333147551284
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.3761622684733132,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 10.763516014172696,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": -0.0007577018270990927,
+            "ppl_ratio_after_before": 0.999242585156443,
+            "bpb_before_aligned": 0.8335846670833401,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              -0.0014277538669702672,
+              -8.211772795486671e-05
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.59092021599144,
+          "log_ppl_after": 2.5899852022062992,
+          "ppl_before": 13.34204351772729,
+          "ppl_after": 13.329574353444945,
+          "delta_log_ppl": -0.0009350137851404722,
+          "ppl_ratio_after_before": 0.9990654232040411,
+          "bpb_before_aligned": 0.7961197578144288,
+          "bpb_after_aligned": 0.7958324561744194,
+          "delta_log_ppl_ci95": [
+            -0.0012862370819779318,
+            -0.0005839760237252624
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.0008720742274225585,
+          "delta_log_ppl_ci95": [
+            -0.0012673112118982274,
+            -0.0004763887469281916
+          ]
+        },
+        "rope_from": {
+          "before": "rl_math1",
+          "after": "rl_math1"
+        }
+      }
+    },
+    "native_trajectory": [
+      {
+        "before": "pretrain_600000",
+        "after": "pretrain_600000",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.5270782558651073,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 12.516881533654699,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7494960039556225,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.2075687892106046,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 9.093581083697018,
+            "delta_log_ppl": 0.0,
+            "ppl_ratio_after_before": 1.0,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.7744401628765958,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.4552371470707275,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 11.649195793996231,
+          "delta_log_ppl": 0.0,
+          "ppl_ratio_after_before": 1.0,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7544319648255133,
+          "delta_log_ppl_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.0,
+          "delta_log_ppl_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "pretrain_600000"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "mid_1_75000",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6018210148977734,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 13.48827803961873,
+            "delta_log_ppl": 0.07474275903266621,
+            "ppl_ratio_after_before": 1.0776069105832946,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7716683882003741,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.07110064541221141,
+              0.07857763393466896
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.3127333401336996,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.101999152319383,
+            "delta_log_ppl": 0.10516455092309468,
+            "ppl_ratio_after_before": 1.1108933938501142,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8113330798012134,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.09859716588173748,
+              0.11245453662595853
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5368201893782665,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 12.639416053825844,
+          "delta_log_ppl": 0.08158304230753878,
+          "ppl_ratio_after_before": 1.085003315021965,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7795172543929885,
+          "delta_log_ppl_ci95": [
+            0.07822679797446534,
+            0.08505818520774584
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.08995365497788044,
+          "delta_log_ppl_ci95": [
+            0.08626777037057892,
+            0.09406747929384635
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "mid_1_75000"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "mid_2_47684",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.8864364679624597,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 17.929303977103118,
+            "delta_log_ppl": 0.3593582120973522,
+            "ppl_ratio_after_before": 1.43240981620668,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.855993326966727,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.3495730686823052,
+              0.36919999201223275
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.558796360859721,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 12.920256626116634,
+            "delta_log_ppl": 0.35122757164911617,
+            "ppl_ratio_after_before": 1.4208106253409984,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8976547775803839,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.33647268528869656,
+              0.3661088823930027
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.8127671997988886,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 16.655944834191402,
+          "delta_log_ppl": 0.35753005272816096,
+          "ppl_ratio_after_before": 1.4297935349988322,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.8642373126895325,
+          "delta_log_ppl_ci95": [
+            0.3492756068523411,
+            0.3657750880694964
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.3552928918732342,
+          "delta_log_ppl_ci95": [
+            0.3465484485429305,
+            0.36421309007625047
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "mid_2_47684"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6522285623094324,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.185616976496949,
+            "delta_log_ppl": 0.12515030644432493,
+            "ppl_ratio_after_before": 1.1333187853824007,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7865846765578058,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12004109678011114,
+              0.13063632860602553
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": 0.16783577743560943,
+            "ppl_ratio_after_before": 1.1827423617145643,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.15781471546616882,
+              0.1789595091676925
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5899852022062992,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.329574353444945,
+          "delta_log_ppl": 0.1347480551355717,
+          "ppl_ratio_after_before": 1.1442484605087289,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7958324561744194,
+          "delta_log_ppl_ci95": [
+            0.12997010557785021,
+            0.13968805931245878
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14649304193996718,
+          "delta_log_ppl_ci95": [
+            0.14088956287982235,
+            0.15276112173337447
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_math1"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_code1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6536262595837714,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.205458037348096,
+            "delta_log_ppl": 0.12654800371866398,
+            "ppl_ratio_after_before": 1.1349039294774217,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7870090512238206,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12152347035652745,
+              0.13195666752949892
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.3761729028778005,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.763630478364323,
+            "delta_log_ppl": 0.1686041136671956,
+            "ppl_ratio_after_before": 1.1836514547235268,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8335883977530176,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.15838958800785125,
+              0.17995956838440638
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5912413888217625,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.34632930780899,
+          "delta_log_ppl": 0.1360042417510349,
+          "ppl_ratio_after_before": 1.1456867533025266,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7962261923004789,
+          "delta_log_ppl_ci95": [
+            0.13128219278640685,
+            0.1409301520769925
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14757605869292978,
+          "delta_log_ppl_ci95": [
+            0.1418969412515302,
+            0.15388291422246664
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_code1"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_math2a",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.653999985377419,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.210767975595871,
+            "delta_log_ppl": 0.1269217295123117,
+            "ppl_ratio_after_before": 1.1353281516156195,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7871171148491035,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12190624736235335,
+              0.13231337738512164
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.375869031379792,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.760360214741969,
+            "delta_log_ppl": 0.16830024216918693,
+            "ppl_ratio_after_before": 1.1832918314252623,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8334817961859174,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.15818900742823633,
+              0.1796046099706887
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5914627581257625,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.349284102477169,
+          "delta_log_ppl": 0.136225611055035,
+          "ppl_ratio_after_before": 1.1459404012556067,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7962917778853883,
+          "delta_log_ppl_ci95": [
+            0.13151675944760147,
+            0.14111203554025986
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14761098584074933,
+          "delta_log_ppl_ci95": [
+            0.1419814006767275,
+            0.15390430549359657
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_math2a"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_math2b",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6531252041968845,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.198342098963792,
+            "delta_log_ppl": 0.12604694833177732,
+            "ppl_ratio_after_before": 1.134335422188672,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7868544139496326,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12096569807201671,
+              0.1314639297930978
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.375810000287018,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.759725037667634,
+            "delta_log_ppl": 0.16824121107641307,
+            "ppl_ratio_after_before": 1.1832219824770331,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8334610874092189,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.1580970495840375,
+              0.17948573622961564
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5907713968339015,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.340058113787876,
+          "delta_log_ppl": 0.13553424976317388,
+          "ppl_ratio_after_before": 1.145148416224842,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7960769624910013,
+          "delta_log_ppl_ci95": [
+            0.130800229091164,
+            0.14047573527915616
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.1471440797040952,
+          "delta_log_ppl_ci95": [
+            0.141471351079636,
+            0.15345022981367
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_math2b"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_code2",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6536372637395895,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.20561435728189,
+            "delta_log_ppl": 0.12655900787448235,
+            "ppl_ratio_after_before": 1.1349164182058142,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7870095191783487,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12152255789800885,
+              0.1319448173748049
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.3757720406553258,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.759316610220022,
+            "delta_log_ppl": 0.1682032514447212,
+            "ppl_ratio_after_before": 1.1831770686588299,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8334477707399971,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.15808033833671428,
+              0.17952843128878224
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5911597855891317,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.345240248629697,
+          "delta_log_ppl": 0.13592263851840403,
+          "ppl_ratio_after_before": 1.145593265374385,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7961987403222899,
+          "delta_log_ppl_ci95": [
+            0.13125509507194968,
+            0.14082822740568338
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14738112965960176,
+          "delta_log_ppl_ci95": [
+            0.1417315648927932,
+            0.15365938336759505
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_code2"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_if",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6528079864805734,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.193838847601073,
+            "delta_log_ppl": 0.12572973061546588,
+            "ppl_ratio_after_before": 1.1339756479629102,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7867690880353163,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12070184657983739,
+              0.13109318532253902
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.3740186458728814,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.740467810135907,
+            "delta_log_ppl": 0.16644985666227669,
+            "ppl_ratio_after_before": 1.181104309873195,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8328326599685729,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.1563381103596808,
+              0.17776188477183466
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5901227222252636,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.331407562811423,
+          "delta_log_ppl": 0.13488557515453586,
+          "ppl_ratio_after_before": 1.1444058283990872,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7958841674136303,
+          "delta_log_ppl_ci95": [
+            0.13024915006439122,
+            0.13979817322712496
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14608979363887128,
+          "delta_log_ppl_ci95": [
+            0.14044257886485034,
+            0.15240330305730834
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_if"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_stem",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6548223562531854,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.222459303946344,
+            "delta_log_ppl": 0.12774410038807796,
+            "ppl_ratio_after_before": 1.136262196434933,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7873720028644741,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12273270803297184,
+              0.1331676946252161
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.3784751294493027,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.788439341311431,
+            "delta_log_ppl": 0.1709063402386979,
+            "ppl_ratio_after_before": 1.1863796277852467,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8343960449392468,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.16077916348252105,
+              0.18228083346472504
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.592686196740545,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.365626126821253,
+          "delta_log_ppl": 0.1374490496698172,
+          "ppl_ratio_after_before": 1.147343246965566,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7966771404864932,
+          "delta_log_ppl_ci95": [
+            0.13272470576601533,
+            0.14241904408084372
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14932522031338794,
+          "delta_log_ppl_ci95": [
+            0.1436799051435598,
+            0.15568914650348464
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_stem"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl_rl-merged",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.6528497136280853,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.194431128365435,
+            "delta_log_ppl": 0.12577145776297796,
+            "ppl_ratio_after_before": 1.1340229665192751,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7867855231438278,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12070984830882968,
+              0.13116237557204868
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.3749229532518292,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.750184887380097,
+            "delta_log_ppl": 0.16735416404122466,
+            "ppl_ratio_after_before": 1.1821728742984479,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8331499012510488,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.1573066925806051,
+              0.17865235826993411
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5903583989320778,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.334549835308696,
+          "delta_log_ppl": 0.13512125186134996,
+          "ppl_ratio_after_before": 1.1446755699806386,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7959601261769106,
+          "delta_log_ppl_ci95": [
+            0.13046226900422647,
+            0.1400819417444568
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14656281090210133,
+          "delta_log_ppl_ci95": [
+            0.14093132801910346,
+            0.15287860319434887
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl_rl-merged"
+        }
+      },
+      {
+        "before": "pretrain_600000",
+        "after": "rl-mopd_249",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 158,
+            "tokens": 233268,
+            "aligned_bytes": 1127963,
+            "aligned_documents": 157,
+            "log_ppl_before": 2.5270782558651073,
+            "log_ppl_after": 2.652955740880849,
+            "ppl_before": 12.516881533654699,
+            "ppl_after": 14.195936204690664,
+            "delta_log_ppl": 0.12587748501574197,
+            "ppl_ratio_after_before": 1.134143210233429,
+            "bpb_before_aligned": 0.7494960039556225,
+            "bpb_after_aligned": 0.7868182580536358,
+            "clusters": 158,
+            "delta_log_ppl_ci95": [
+              0.12084651144462998,
+              0.1312545481976255
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.2075687892106046,
+            "log_ppl_after": 2.374921852489768,
+            "ppl_before": 9.093581083697018,
+            "ppl_after": 10.750173053990936,
+            "delta_log_ppl": 0.1673530632791634,
+            "ppl_ratio_after_before": 1.1821715730081142,
+            "bpb_before_aligned": 0.7744401628765958,
+            "bpb_after_aligned": 0.8331495150912362,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.1572771504671515,
+              0.17863307232430553
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 267,
+          "tokens": 300932,
+          "aligned_bytes": 1406228,
+          "aligned_documents": 266,
+          "log_ppl_before": 2.4552371470707275,
+          "log_ppl_after": 2.5904403386501325,
+          "ppl_before": 11.649195793996231,
+          "ppl_after": 13.335642509328677,
+          "delta_log_ppl": 0.1352031915794047,
+          "ppl_ratio_after_before": 1.1447693682169549,
+          "bpb_before_aligned": 0.7544319648255133,
+          "bpb_after_aligned": 0.7959863070752511,
+          "delta_log_ppl_ci95": [
+            0.13055274240427783,
+            0.14011722989768546
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.14661527414745268,
+          "delta_log_ppl_ci95": [
+            0.14100176215948995,
+            0.15293170933928302
+          ]
+        },
+        "rope_from": {
+          "before": "pretrain_600000",
+          "after": "rl-mopd_249"
+        }
+      }
+    ]
+  }
+}

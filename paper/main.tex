@@ -1,0 +1,416 @@
+\documentclass[10pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{iclr_arxiv}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{placeins}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!55!black]{hyperref}
+
+\graphicspath{{figures/}}
+
+% Compact helpers
+\newcommand{\dlppl}{\Delta\log\mathrm{PPL}}
+\newcommand{\NLL}{\mathrm{NLL}}
+\newcommand{\did}{\mathrm{DiD}}
+\newcommand{\pdoc}{p_{\mathrm{doc}}}
+\newcommand{\pseed}{p_{\mathrm{seed}}}
+\newcommand{\pholm}{p_{\mathrm{Holm}}}
+
+\title{Reasoning Without Better Prediction:\\A Controlled Audit of Reinforcement Learning and Positional Encoding in Language Models}
+
+\author{Simone Suma}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Does reinforcement learning (RL) for reasoning improve a language model's general next-token predictive distribution on unrelated unseen text, or do benchmark gains reflect policy sharpening without better compression? We audit this question on the open \texttt{IFM/K2-Horizon-0.9B} lineage using frozen post-cutoff corpora of contemporary prose (267 Wikipedia and Open News documents; 300,932 tokens) and technical text (420 arXiv and GitHub documents; 295,353 tokens), alongside a calibrated procedural mathematics and factual retention suite. In our pre-specified $2\times 2$ crossed-RoPE sensitivity analysis of the observational transition from mid-training (\texttt{mid\_2\_47684}) to mathematical RL with verifiable rewards (\texttt{rl\_math1}), matching the inference RoPE configuration (\texttt{default}$\to$\texttt{YaRN}) reduces the apparent primary-prose NLL gain from $0.20880$ to $0.00087$ nats/token ($99.6\%$ recovered along the \texttt{mid2(default)}$\to$\texttt{mid2(YaRN)} path). Under matched YaRN RoPE, both primary prose ($-0.00087$ nats) and secondary technical text ($+0.00401$ nats) remain strictly inside our prespecified $\pm 0.01$-nat equivalence band, while across the exact same checkpoint pair held-out mathematics greedy accuracy rises from $66.7\%$ to $81.7\%$ with a few-shot reasoning prompt. Without retraining, sampling inline \texttt{<think>} traces across 1,000 stratified positions worsens predictive NLL by $+1.41$ to $+1.83$ nats against a prompt-matched empty-thought control ($3.1\text{--}3.3\times$ FLOPs). Finally, in 3-seed controlled training matched to $3.0\times 10^{15}$ analytical model FLOPs/arm, binary-reward GRPO increases prose NLL in all three runs with substantial cross-seed uncertainty and degraded OOD reasoning, whereas exploratory verifier-free RLP ($\mathrm{lr}=10^{-6}$), with or without auxiliary document cross-entropy, remains within the prespecified equivalence band on primary prose.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Held-out next-token cross-entropy---equivalently log-perplexity ($\log\mathrm{PPL}$)---provides a continuous, contamination-resistant measure of lossless compression and general language modeling capability \citep{hoffmann2022chinchilla,deletang2024compression,magnusson2024paloma,pachocki2026perplexity}. Simultaneously, reinforcement learning with verifiable rewards (RLVR), notably Group Relative Policy Optimization (GRPO; \citealp{shao2024deepseekmath,deepseek2025r1}), delivers large single-sample reasoning gains directly atop pretrained or mid-trained checkpoints. This juxtaposition motivates our central scientific question:
+
+\begin{quote}
+\vspace{-2pt}
+\emph{\textbf{Research question.} Does reinforcement learning for reasoning improve a language model's general next-token predictive distribution on unrelated unseen text, or do its benchmark gains arise from policy sharpening without better general compression?}
+\vspace{-2pt}
+\end{quote}
+
+Answering this question cleanly is harder than comparing published checkpoints. Cross-stage observational evaluations can silently confound RL weight updates with inference-configuration edits such as rotary positional-encoding extensions \citep{peng2024yarn}, prompt-format changes can confound test-time chain-of-thought (CoT) likelihood evaluations, and controlled training comparisons often conflate document-level sampling variance with training-seed variance or omit exact compute parity.
+
+We conduct a multi-stage audit on \texttt{IFM/K2-Horizon-0.9B} \citep{k2team2026horizon}, whose public release exposes pretraining, mid-training, and branched RLVR checkpoints sharing an identical tokenizer. Guided by a pre-registered local protocol (\texttt{docs/PROTOCOL.md}, commit \texttt{f776661}, 1 December 2026) and explicitly demarcated post-hoc exploratory extensions, our study establishes four bounded empirical findings on this model family:
+
+\begin{enumerate}
+\itemsep2pt
+\item \textbf{Centerpiece---cross-checkpoint RLVR perplexity gains can be RoPE configuration artifacts (Section~\ref{sec:phase1}).} Across 12 released checkpoints on post-cutoff prose, the observational transition \texttt{mid\_2\_47684}$\to$\texttt{rl\_math1} exhibits an apparent $-0.20880$-nat gain. Our pre-specified $2\times 2$ crossed-RoPE sensitivity analysis shows that switching only the inference RoPE config (\texttt{default}$\to$\texttt{YaRN}) on \texttt{mid\_2\_47684} recovers $99.6\%$ of this gap ($-0.20793$ nats). Under matched YaRN RoPE, both primary prose ($-0.00087$ nats) and secondary technical text ($+0.00401$ nats, concordantly positive across 6/6 domains) lie strictly inside our $\pm 0.01$-nat equivalence band, even as out-of-distribution (OOD) greedy reasoning across the exact same checkpoint pair rises from $66.7\%$ to $81.7\%$ ($+15.0\,\mathrm{pp}$) under a few-shot reasoning prompt (reaching $91.7\%$ only at the final merged/distilled \texttt{rl-mopd\_249} stage).
+\item \textbf{Off-the-shelf inline chain-of-thought incurs a large prompt-matched NLL penalty (Section~\ref{sec:cot}).} Across 1,000 stratified positions and 3 inference seeds without retraining, inserting sampled inline \texttt{<think>} traces worsens target-token NLL by $+1.41$ to $+1.83$ nats relative to a prompt-matched empty-thought control ($3.1\text{--}3.3\times$ inference FLOPs). On \texttt{rl\_math1}, absolute \texttt{cot\_128} NLL is essentially unchanged ($+0.0074$ nats, $\pholm = 1.000$), while a $-0.1780$-nat drop in the empty-thought baseline yields a $+0.1854$-nat relative penalty increase ($\pholm = 0.0012$), with the largest domain point estimate on \texttt{github\_cpp} ($+0.548$, $\pholm = 0.126$) and Holm-surviving significance on \texttt{arxiv\_math} ($+0.299$, $\pholm = 0.0048$).
+\item \textbf{Compute-matched binary GRPO shows high seed instability and no demonstrated prose benefit (Section~\ref{sec:phase2_conf}).} At $3.0\times 10^{15}$ analytical model FLOPs/arm across 3 training seeds from \texttt{pretrain\_600000}, continued pretraining (\texttt{M1}) degrades prose ($+0.05683$ nats) and collapses OOD reasoning ($24.4\%$). Pure binary GRPO (\texttt{M2}) worsens prose in all three runs ($+0.04227, +0.01618, +0.00365$; mean $+0.02070$), yet cross-seed variance yields an exact $df{=}2$ 95\% CI of $[-0.02825, +0.06964]$ ($\pseed = 0.210$) spanning relevant effects in both directions, while mean OOD reasoning drops from $63.3\%$ to $33.3\%$ strict ($46.7\%$ relaxed).
+\item \textbf{Exploratory verifier-free RLP eliminates drift, while auxiliary cross-entropy yields a sub-band gain (Section~\ref{sec:phase2_rlp}).} In a post-hoc exploratory extension ($\mathrm{lr}=10^{-6}$ for RLP stability), both pure-RL RLP (\texttt{M5}: $+0.00008$ nats, $\pseed = 0.530$) and RLP with document cross-entropy (\texttt{M6}: $-0.00111$ nats primary, $\pholm = 0.0127$; $-0.00116$ secondary, $\pholm = 0.0079$; $\approx 0.11\%$ perplexity) remain strictly inside the $\pm 0.01$-nat equivalence band while preserving reasoning diversity ($\mathrm{Pass}@16 = 91.7\%\text{--}94.4\%$).
+\end{enumerate}
+
+\section{Experimental Design and Statistical Methodology}
+\label{sec:setup}
+
+\paragraph{Model family and checkpoint audit.}
+All experiments use \texttt{IFM/K2-Horizon-0.9B} \citep{k2team2026horizon}, a 28-layer grouped-query-attention transformer (hidden size $1{,}536$, 32 query / 8 KV heads, vocabulary $64{,}256$, $N = 979{,}501{,}056$ non-embedding matrix-multiplication parameters). Byte-identical \texttt{tokenizer.json} digests (\texttt{7a42bd219df0...}) hold across all 12 audited tags: \texttt{pretrain\_600000}, \texttt{mid\_1\_75000}, \texttt{mid\_2\_47684}, sequential RLVR stages \texttt{rl\_math1} $\to$ \texttt{rl\_code1} $\to$ \texttt{rl\_math2a} $\to$ \texttt{rl\_math2b} $\to$ \texttt{rl\_code2}, parallel specialist branches \texttt{rl\_if} and \texttt{rl\_stem} descending from \texttt{rl\_code2}, multi-parent merge \texttt{rl\_rl-merged}, and distilled \texttt{rl-mopd\_249}. Auditing HuggingFace config metadata exposed a structural discontinuity: \texttt{pretrain\_600000} ($\theta=5\times 10^5$, max position 8,192), \texttt{mid\_1\_75000} ($\theta=10^6$, 40,960), and \texttt{mid\_2\_47684} ($\theta=10^6$, 131,072) ship with \texttt{rope\_type="default"}, whereas every RL checkpoint switches to \texttt{rope\_type="yarn"} (\texttt{factor=16}, \texttt{attention\_factor=1.277}, \texttt{original\_max\_position\_embeddings=8192}).
+
+\paragraph{Post-cutoff predictive benchmarks.}
+Consistent with \texttt{docs/PROTOCOL.md} (commit \texttt{f776661}), we set the common temporal cutoff strictly after \texttt{2026-09-19T00:00:00Z}---one rounded UTC boundary after the documented September weight-artifact availability timestamps for the 12 tagged checkpoints---and verified original creation or first-revision timestamps against that cutoff. Deduplication applied 5-shingle Jaccard ($0.80$) and containment ($0.85$) filters:
+\begin{itemize}
+\itemsep1pt
+\item \textbf{Primary prose (confirmatory):} 267 documents (300,932 scored tokens; 1,406,228 aligned bytes across 266/267 byte-aligned documents) pairing newly created English Wikipedia articles (109 documents; 67,664 tokens) with Open News (158 documents; 233,268 tokens: 87 Global Voices, 71 EFF Deeplinks).
+\item \textbf{Secondary technical domains:} 420 documents (295,353 scored tokens; 420/420 exact byte alignment) spanning arXiv \texttt{CC0-1.0} papers (100 each in \texttt{math}, \texttt{cs}, \texttt{physics}) and permissive non-fork GitHub repositories with verified post-cutoff file commit history (40 each in \texttt{python}, \texttt{cpp}, \texttt{javascript}).
+\end{itemize}
+All teacher-forced evaluations run in BF16 with unpadded sliding windows (context $1{,}024$, stride $512$). Our primary estimand is domain-balanced macro-average $\dlppl$ (nats/token; negative denotes lower perplexity), cross-checked with token-weighted $\log\mathrm{PPL}$ and aligned bits-per-byte (covering 266/267 primary documents). Prior to scoring, our protocol adopted $|\dlppl| \le 0.01$ nats ($\approx 1\%$ relative perplexity) as the practical-equivalence margin.
+
+\paragraph{Calibrated reasoning and factual retention suite.}
+Following procedural benchmark methodology \citep{stojanovski2025reasoninggym}, we froze a deterministic symbolic mathematics suite disjoint from all training data: 60 in-distribution items (\texttt{test\_id}: linear equations, modular arithmetic, multi-step arithmetic), 60 out-of-distribution items (\texttt{test\_ood}: combinatorics/counting, GCD/LCM, sequence/base conversion), a 48-item $\mathrm{Pass}@16$ subset (24 ID, 24 OOD; sampled at temperature $0.6$, top-$p$ $0.95$, 16 draws/item per \texttt{scripts/run\_phase1\_reasoning.py}), and a 40-item factual multiple-choice (MCQ) retention probe scored by choice-letter log-likelihood. Across Phase~I checkpoints we evaluate three prompting modes on the same items: direct answer (\texttt{raw\_direct}), few-shot reasoning (\texttt{raw\_cot}), and native K2 chat-thinking (\texttt{chat\_think}), logging both strict format-checked and relaxed answer extraction.
+
+\paragraph{Analytical model FLOP accounting.}
+For Phase~II training from \texttt{pretrain\_600000} on a frozen synthetic math pool (3,000 train / 60 validation documents disjoint from evaluation), compute parity is defined as the relative spread in analytical model FLOPs tracked by \texttt{FlopLedger} (\texttt{scripts/\allowbreak phase2\_flop\_ledger.py}). The ledger sums dense linear and LM-head projections ($1.959\times 10^9$ FLOPs/token forward), exact causal self-attention ($QK^\top$ and $AV$), KV-cached autoregressive rollout prefill and decoding, gradient-checkpointed training backward/recomputation ($4\times$ forward), and reference or EMA scoring passes. At the $3.0\times 10^{15}$ FLOP target, cross-arm analytical FLOP spread stays within $0.38\%\text{--}0.93\%$ across confirmatory arms \texttt{M1--M4} and $0.81\%\text{--}1.36\%$ across \texttt{M1--M6} ($\le 5\%$ parity gate), peak L4 VRAM stays at $82.5\%\text{--}82.9\%$ ($\le 85\%$), and pure-RL arms (\texttt{M2}, \texttt{M5}) strictly log \texttt{gold\_answer\_bytes = 0}.
+
+\paragraph{Separating document, training-seed, and inference-seed uncertainty.}
+Thousands of scored tokens or hundreds of documents are not independent training runs. We report three distinct uncertainty layers separately:
+\begin{enumerate}
+\itemsep1pt
+\item \textbf{Within-checkpoint document/position bootstrap ($\pdoc$):} 10,000-draw stratified source-cluster bootstrap 95\% CIs and two-sided $p$-values over documents (or clustered positions in Section~\ref{sec:cot}). Conditional on fixed weights, $\pdoc$ quantifies sampling uncertainty over new text for \emph{that trained checkpoint}.
+\item \textbf{Cross-training-seed exact Student-$t$ ($\pseed$):} In Phase~II ($n{=}3$ training seeds: 42, 43, 44), each run's macro-average $\dlppl$ is one observation; we compute exact two-sided Student-$t$ 95\% CIs and $p$-values with $df{=}2$ ($t_{0.975,2}=4.303$), noting that $t$-intervals with $n{=}3$ rely on approximate normality of seed-level effects.
+\item \textbf{Cross-inference-seed SD:} In Section~\ref{sec:cot}, 3 decoding seeds (101, 102, 103) quantify stochastic sampling variance for 1 fixed released realization per checkpoint and are never conflated with training-seed variance.
+\end{enumerate}
+We apply Holm--Bonferroni control \citep{holm1979simple} within each hypothesis family ($\pholm$) and preserve the pre-registered boundary between confirmatory analyses (Phase~I observational focal pair \texttt{O1} and $2\times 2$ RoPE sensitivity; Phase~II \texttt{M0--M4} hypotheses \texttt{H1}/\texttt{H2}) and post-hoc exploratory extensions (Section~\ref{sec:cot} CoT evaluation; Section~\ref{sec:phase2_rlp} RLP arms \texttt{M5--M6}). All 14 archived evidence artifacts passed SHA-256 manifest-binding and exit-zero verification.
+
+\section{Phase I: Crossed-RoPE Confound and Prompt-Dependent Reasoning}
+\label{sec:phase1}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_phase1_rope_dissociation.pdf}
+\caption{\textbf{Phase I observational lineage and $2\times 2$ RoPE sensitivity on \texttt{IFM/K2-Horizon-0.9B}.} (a) Domain-balanced $\dlppl$ vs.\ \texttt{pretrain\_600000} on 267 post-cutoff primary prose documents (shaded bands: 95\% cluster-bootstrap CIs), showing the sequential RLVR chain and parallel \texttt{rl\_if}/\texttt{rl\_stem} branches from \texttt{rl\_code2} into \texttt{rl\_rl-merged}$\to$\texttt{rl-mopd\_249}. Matching \texttt{mid\_2\_47684} to \texttt{rl\_math1}'s YaRN config (orange diamond) recovers $99.6\%$ of the $-0.20880$-nat native drop along \texttt{mid2(default)}$\to$\texttt{mid2(YaRN)} ($\dlppl = -0.00087$ nats). (b) Held-out OOD strict accuracy ($n{=}60$) across all three prompt modes alongside few-shot CoT $\mathrm{Pass}@16$ ($n{=}24$).}
+\label{fig:phase1}
+\end{figure}
+
+\paragraph{Observational drop vs.\ pre-specified $2\times 2$ RoPE sensitivity.}
+Figure~\ref{fig:phase1}(a) plots the observational progression across all 12 released tags on the 267 primary prose documents. Relative to \texttt{pretrain\_600000} (Wikipedia $2.208$, Open News $2.527$ nats), mid-training elevates primary-prose NLL ($+0.090$ at \texttt{mid\_1\_75000}; $+0.355$ at \texttt{mid\_2\_47684}). Under native released configurations (\texttt{O1}, observational), transitioning from \texttt{mid\_2\_47684} to \texttt{rl\_math1} produces a large apparent gain of $-0.20880$ nats (95\% CI $[-0.21760, -0.20021]$) on primary prose and $-0.16423$ nats on the 420 secondary technical documents.
+
+Our pre-specified $2\times 2$ crossed-RoPE sensitivity analysis (\texttt{docs/PROTOCOL.md}, commit \texttt{f776661}) crosses checkpoint weights (\texttt{mid\_2\_47684} vs.\ \texttt{rl\_math1}) with inference RoPE configuration (\texttt{default} vs.\ \texttt{YaRN}; Table~\ref{tab:phase1}, Panel~A). Decomposing the $-0.20880$-nat native gap along the path that switches RoPE first on \texttt{mid\_2\_47684} yields a config component of $-0.20793$ nats followed by a fixed-YaRN weight difference of $-0.00087$ nats ($[-0.00127, -0.00048]$); thus $99.58\%$ ($99.6\%$) of the native gap is recovered along this first path by changing the inference RoPE configuration alone. In the reverse order---updating weights under fixed \texttt{default} RoPE first---the weight shift is $+0.01007$ nats ($[+0.00940, +0.01073]$) and the RoPE shift on \texttt{rl\_math1} is $-0.21887$ nats, with a weight$\times$RoPE interaction of $-0.01095$ nats ($[-0.01156, -0.01030]$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Phase I observational contrast, pre-specified $2\times 2$ RoPE sensitivity (\texttt{mid\_2\_47684} $\to$ \texttt{rl\_math1}), and multi-mode OOD reasoning.} Panel~A reports domain-balanced $\dlppl$ (nats, 95\% doc-cluster CI; negative = lower PPL). Panel~B reports strict accuracy (\%) on \texttt{test\_ood} ($n{=}60$) across all three prompt modes, OOD $\mathrm{Pass}@16$ counts ($n{=}24$, temp.\ $0.6$), and letter-scored factual MCQ ($n{=}40$).}
+\label{tab:phase1}
+\vspace{3pt}
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{Panel A: Native Observational Contrast vs.\ $2\times 2$ RoPE Sensitivity (\texttt{rl\_math1} $-$ \texttt{mid\_2\_47684})}} \\
+\midrule
+Contrast & Scope & $\dlppl$ & 95\% Doc CI & \multicolumn{2}{c}{Interpretation} \\
+\midrule
+Native (\texttt{default}$\to$\texttt{YaRN}) & Primary (267) & $-0.20880$ & $[-0.21760, -0.20021]$ & \multicolumn{2}{c}{Confounded by RoPE} \\
+Fixed \texttt{default} RoPE & Primary (267) & $+0.01007$ & $[+0.00940, +0.01073]$ & \multicolumn{2}{c}{Crosses $+0.01$ bound} \\
+\textbf{Fixed \texttt{YaRN} RoPE} & \textbf{Primary (267)} & $\mathbf{-0.00087}$ & $\mathbf{[-0.00127, -0.00048]}$ & \multicolumn{2}{c}{\textbf{Inside $\pm 0.01$ band}} \\
+Fixed \texttt{YaRN} RoPE & Secondary (420) & $+0.00401$ & $[+0.00342, +0.00460]$ & \multicolumn{2}{c}{Inside $\pm 0.01$ (6/6 $>0$)} \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel B: Held-Out OOD Strict Accuracy Across Prompt Modes, $\mathrm{Pass}@16$, and Retention}} \\
+\midrule
+Checkpoint (RoPE) & Direct & Few-Shot CoT & Chat Think & Pass@16 (CoT / Chat) & MCQ \\
+\midrule
+\texttt{pretrain\_600000} (nat.) & 28.3 & 63.3 (38/60) & --- & 23/24 (95.8\%) / --- & 82.5 \\
+\texttt{mid\_2\_47684} (YaRN) & 23.3 & 66.7 (40/60) & 83.3 (50/60) & 24/24 / 23/24 & 45.0 \\
+\texttt{rl\_math1} (YaRN) & 30.0 & 81.7 (49/60) & 90.0 (54/60) & 24/24 / 24/24 & 50.0 \\
+\texttt{rl\_math2b} (YaRN) & 30.0 & 83.3 (50/60) & 86.7 (52/60) & --- / --- & 50.0 \\
+\texttt{rl-mopd\_249} (YaRN) & 30.0 & 91.7 (55/60) & 88.3 (53/60) & 24/24 / 24/24 & 55.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Equivalence across both corpora and configuration vs.\ mechanism.}
+Applying our pre-specified $\pm 0.01$-nat margin consistently to both corpora, \emph{both} fixed-YaRN 95\% CIs sit entirely inside $[-0.01, +0.01]$: primary prose is $-0.00087$ nats (identical $-0.00099$ nats in Global Voices and EFF Deeplinks individually, ruling out news-source skew), while secondary technical text is $+0.00401$ nats ($[+0.00342, +0.00460]$)---concordantly positive (slight degradation) in all six domains including \texttt{arxiv\_math} ($+0.00339$; Appendix~\ref{app:domains}), yet small by our study's equivalence criterion. Subsequent RLVR stages (\texttt{rl\_code1} through \texttt{rl\_code2}, the parallel \texttt{rl\_if} and \texttt{rl\_stem} branches, \texttt{rl\_rl-merged}, and \texttt{rl-mopd\_249}) stay flat within $[+0.1461, +0.1493]$ nats above \texttt{pretrain\_600000}. Importantly, this $2\times 2$ design identifies the effect of the \emph{entire YaRN inference configuration}, which modifies both rotary frequencies and the attention temperature scale (\texttt{attention\_factor=1.277}; \citealp{peng2024yarn}). Isolating the contribution of \texttt{attention\_factor} alone---while holding rotary frequencies, weights, and context length fixed---remains an instructive mechanistic test.
+
+\paragraph{Prompt-dependent reasoning gains on the exact same transition.}
+Panel~B of Table~\ref{tab:phase1} and Figure~\ref{fig:phase1}(b) align held-out OOD reasoning directly to the same \texttt{mid\_2\_47684} (fixed YaRN) $\to$ \texttt{rl\_math1} transition across all three prompt modes. Under the few-shot reasoning prompt (\texttt{raw\_cot}), OOD greedy accuracy rises $+15.0\,\mathrm{pp}$ from $66.7\%$ (40/60) to $81.7\%$ (49/60), while OOD $\mathrm{Pass}@1$ climbs from $61.2\%$ to $77.3\%$. Under native \texttt{chat\_think}, OOD accuracy starts higher at $83.3\%$ (50/60) and rises $+6.7\,\mathrm{pp}$ to $90.0\%$ (54/60); direct-answer accuracy moves from $23.3\%$ to $30.0\%$. The higher $91.7\%$ (55/60; $+25.0\,\mathrm{pp}$) few-shot CoT accuracy occurs only at \texttt{rl-mopd\_249}, after subsequent RL stages, multi-expert merging, and MOPD distillation (where \texttt{chat\_think} is $88.3\%$). On $\mathrm{Pass}@16$, few-shot CoT is already at $24/24$ ($100.0\%$) at \texttt{mid\_2\_47684}, while \texttt{chat\_think} moves from $23/24$ ($95.8\%$) to $24/24$. Factual MCQ retention drops during mid-training ($82.5\%\to 45.0\%$), not RLVR ($50.0\%\text{--}55.0\%$). These observations are compatible with increased sampling efficiency on reachable traces \citep{yue2025does}, though because $\mathrm{Pass}@16$ saturates at $24/24$ on this suite, sharply separating sharpening from new capacity acquisition requires harder items where the starting checkpoint leaves headroom at $k{=}16$.
+
+\FloatBarrier
+\section{Phase I Exploratory Extension: CoT-Assisted Predictive Evaluation}
+\label{sec:cot}
+
+A natural counter-hypothesis is that RLVR improves next-token prediction \emph{when allowed to generate chain-of-thought} before predicting the target token, akin to thought-conditioned perplexity in Quiet-STaR \citep{zelikman2024quietstar} and RLP \citep{hatamizadeh2026rlp}. We test this in a post-hoc exploratory, zero-retraining evaluation on four public checkpoints sharing identical tokenizer hashes and fixed-YaRN RoPE: \texttt{mid\_2\_47684}, \texttt{rl\_math1}, \texttt{rl\_rl-merged}, and \texttt{rl-mopd\_249}.
+
+\paragraph{Protocol and prompt disclosure.}
+We sample 1,000 stratified target positions at clean BPE word boundaries across all 8 frozen post-cutoff domains (200 each from Wikipedia, Open News, and \texttt{arxiv\_math}; 140 each from \texttt{arxiv\_cs} and \texttt{arxiv\_physics}; 40 each from GitHub Python, C++, and JavaScript). In Pilot~v1 ($n{=}40$), K2's native \texttt{<ifm|think\_faster>} channel triggered verbose assistant-style completions ($1\%\text{--}2\%$ closure within 128 tokens; $+5.45$-nat format shift); we therefore adopted plain-text inline \texttt{<think>...</think>} tags wrapped in a 2-shot continuation-and-reasoning prompt (published verbatim in Appendix~\ref{app:cot_prompt}). Each position is scored under four conditions: (i) \texttt{no\_cot}: raw document prefix $x_{<t}$ only; (ii) \texttt{empty\_thought}: the 2-shot instruction prompt plus $x_{<t}\texttt{<think></think>}$; and (iii--iv) \texttt{cot\_64} / \texttt{cot\_128}: identical 2-shot prompt with sampled thoughts up to 64 or 128 tokens (temperature $0.7$, top-$p$ $0.95$, stopped at \texttt{</think>}), averaged across 3 inference seeds ($101, 102, 103$). Left-padding batching passed $100\%$ greedy parity against unbatched scoring.
+
+Crucially, because \texttt{empty\_thought} adds an instruction, two demonstrations, and \texttt{<think></think>} tags relative to raw \texttt{no\_cot}, the gap $\NLL_{\mathrm{empty}} - \NLL_{\mathrm{no\_cot}}$ ($+2.18$ to $+2.63$ nats) bundles all three context edits. In contrast, \textbf{comparing \texttt{cot\_64}/\texttt{cot\_128} against \texttt{empty\_thought} holds the prompt identical} and isolates the incremental penalty of inserting a generated thought in this format. To track how that relative penalty shifts across checkpoints, we compute $\did_B = (\NLL_{\mathrm{cot}_B} - \NLL_{\mathrm{empty}})_{\mathrm{RL}} - (\NLL_{\mathrm{cot}_B} - \NLL_{\mathrm{empty}})_{\mathrm{mid2}}$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_cot_predictive_eval.pdf}
+\caption{\textbf{Exploratory CoT-assisted next-token prediction ($n{=}1{,}000$ positions, 3 inference seeds).} (a) Target-token NLL for direct prefix (\texttt{no\_cot}), prompt-plus-empty-thought control, \texttt{cot\_64}, and \texttt{cot\_128} (whiskers: inference-seed SD; legend lists mean inference FLOP multipliers vs.\ direct prefix). At identical prompt framing, sampled thoughts add $+1.41$ to $+1.83$ nats above \texttt{empty\_thought}. (b) Per-domain $\did_{\mathrm{cot128}}$ vs.\ \texttt{mid\_2\_47684} (95\% cluster-bootstrap CIs; asterisks mark 24-test $\pholm < 0.01$).}
+\label{fig:cot}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{CoT-assisted predictive NLL across four public checkpoints ($n{=}1{,}000$, 3 inference seeds, fixed YaRN).} Absolute \texttt{cot\_128} NLL reports mean $\pm$ inference-seed SD (decoding variance for 1 fixed training realization per checkpoint). Cross-checkpoint contrasts vs.\ \texttt{mid\_2\_47684} report cluster-bootstrap $\Delta$ (nats) and 6-test $\pholm$ within the absolute-CoT and $\did$ families.}
+\label{tab:cot}
+\vspace{3pt}
+\footnotesize
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+& Direct & Empty & \texttt{cot\_128} & Closed / & $\Delta\texttt{cot\_128}$ & $\did_{\mathrm{cot128}}$ \\
+Checkpoint & (\texttt{no\_cot}) & (prompt) & ($\pm$ inf.\ SD) & Tok & ($\pholm$) & ($\pholm$) \\
+\midrule
+\texttt{mid\_2\_47684} & 2.948 & 5.306 & $6.951 \pm 0.084$ & 76.8\% / 42.8 & --- & --- \\
+\texttt{rl\_math1} & 2.947 & 5.128 & $6.959 \pm 0.052$ & 74.1\% / 45.1 & $+0.007$ ($1.000$) & $+0.185$ ($0.0012$) \\
+\texttt{rl\_rl-merged} & 2.941 & 5.573 & $7.035 \pm 0.054$ & 82.2\% / 35.1 & $+0.084$ ($0.219$) & $-0.183$ ($0.0012$) \\
+\texttt{rl-mopd\_249} & 2.943 & 5.548 & $7.054 \pm 0.049$ & 81.4\% / 35.9 & $+0.103$ ($0.076$) & $-0.140$ ($0.0014$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Results and methodological caveats.}
+Table~\ref{tab:cot} and Figure~\ref{fig:cot} summarize the outcomes. First, raw \texttt{no\_cot} replicates the Phase~I null ($2.941\text{--}2.948$ nats; all pairwise $\pdoc \ge 0.18$). Second, holding the 2-shot prompt fixed, generating actual thoughts degrades NLL by \textbf{$+1.41$ to $+1.83$ nats above \texttt{empty\_thought}} across all four checkpoints despite $69.1\%\text{--}82.2\%$ thought closure, short traces ($24\text{--}45$ tokens), low inference-seed SD ($0.018\text{--}0.084$), and $3.13\text{--}3.29\times$ inference FLOPs. Third, no RL checkpoint improves absolute \texttt{cot\_128} NLL over \texttt{mid\_2\_47684}: \texttt{rl\_math1} is virtually identical ($+0.0074$, $\pholm = 1.000$), while nominal degradations for \texttt{rl\_rl-merged} ($+0.0844$, raw $p=0.044 \to \pholm = 0.219$) and \texttt{rl-mopd\_249} ($+0.1031$, raw $p=0.013 \to \pholm = 0.076$) do not survive 6-test Holm correction.
+
+Fourth, every $\did$ shift must be read explicitly relative to \texttt{empty\_thought}. From \texttt{mid\_2\_47684} to \texttt{rl\_math1}, absolute \texttt{cot\_128} NLL moves by only $+0.0074$ nats while \texttt{empty\_thought} NLL \emph{drops} by $-0.1780$ nats ($5.3055\to 5.1275$), producing $\did_{\mathrm{cot128}} = +0.1854$ nats ($\pholm = 0.0012$)---an increased penalty relative to the empty-thought control. Across domains (Figure~\ref{fig:cot}(b); Appendix~\ref{app:domains}), \texttt{github\_cpp} exhibits the largest point estimate ($+0.548$, $\pholm = 0.126$), while \texttt{arxiv\_math} ($+0.299$) remains significant after 24-test Holm correction ($\pholm = 0.0048$). Conversely, the negative $\did$ for \texttt{rl\_rl-merged} ($-0.1834$) and \texttt{rl-mopd\_249} ($-0.1395$) reflects degraded \texttt{empty\_thought} baselines ($+0.268$ and $+0.243$ nats) and shorter thoughts ($35\text{--}36$ vs.\ $43$ tokens), not lower absolute CoT NLL.
+
+Two implementation caveats in \texttt{scripts/run\_phase1\_cot\_eval.py} warrant disclosure: (i) averaging per-seed NLL ($\frac{1}{S}\sum_s -\log p_s$) evaluates a single sampled trace per prediction rather than a multi-trace marginal predictor ($-\log \frac{1}{S}\sum_s p_s$); and (ii) inserting a trailing space after \texttt{</think>} depended on whether the target token began with a leading space. Follow-up evaluations should add a 2-shot prompt-without-\texttt{<think>} control and prefix-only spacing rules.
+
+\FloatBarrier
+\section{Phase II: Compute-Matched Controlled Training (\texttt{M0--M6})}
+\label{sec:phase2}
+
+To remove the data, compute, and recipe confounds of public Phase~I releases, we train controlled arms from exact \texttt{pretrain\_600000} weights (\texttt{M0}) on the frozen 3,000-document synthetic math pool under a shared $3.0\times 10^{15}$ analytical model FLOP budget across 3 independent training seeds (42, 43, 44).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_phase2_arms_m0_m6.pdf}
+\caption{\textbf{Phase II compute-matched interventions ($3.0\times 10^{15}$ analytical model FLOPs/arm, 3 seeds).} (a) Primary prose (filled circles) and secondary technical text (open squares) $\dlppl$ vs.\ \texttt{M0} (individual seeds + mean $\pm$ SD; green band: $\pm 0.01$-nat equivalence; inset zooms \texttt{M5}/\texttt{M6} in millinats). (b) Primary $\dlppl$ vs.\ few-shot OOD greedy reasoning accuracy across seeds (dotted path shows \texttt{M2}'s severe cross-seed instability).}
+\label{fig:phase2}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Phase II controlled results (\texttt{M0--M6}, $3.0\times 10^{15}$ analytical FLOPs/arm, $n{=}3$ seeds).} Predictive columns report cross-seed mean $\pm$ SD of domain-balanced $\dlppl$ vs.\ \texttt{M0} (nats; 5-decimal audit and exact $df{=}2$ CIs in Table~\ref{tab:audit}) and two-sided $\pseed$. Reasoning columns report strict accuracy (\%) under the few-shot CoT prompt (\texttt{test\_id}, \texttt{test\_ood}, OOD $\mathrm{Pass}@16$ at temp.\ $0.6$) and letter-scored MCQ ($n{=}40$).}
+\label{tab:phase2}
+\vspace{3pt}
+\footnotesize
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+& Primary & Seed & Secondary & ID & OOD & Pass@16 & MCQ \\
+Arm (Objective) & $\dlppl$ & $\pseed$ & $\dlppl$ & (\%) & (\%) & (\%) & (\%) \\
+\midrule
+\texttt{M0}: Base (\texttt{pre600k}) & $0.0000$ & --- & $0.0000$ & $75.0$ & $63.3$ & $95.8$ & $82.5$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Confirmatory arms ($\mathrm{lr}=5\times 10^{-6}$, 84--1,031 optimizer steps)}} \\
+\texttt{M1}: CPT (full doc) & $+0.0568 \pm .0010$ & $.0001$ & $+0.0649 \pm .0018$ & $35.6 \pm 4.2$ & $24.4 \pm 1.0$ & $37.5 \pm 0.0$ & $80.8 \pm 1.4$ \\
+\texttt{M2}: Binary GRPO & $+0.0207 \pm .0197$ & $.210$ & $+0.0234 \pm .0229$ & $43.9 \pm 38.1$ & $33.3 \pm 33.3$ & $51.4 \pm 40.5$ & $85.8 \pm 3.8$ \\
+\texttt{M3}: Hybrid CPT$\to$RL & $+0.0237 \pm .0005$ & $.0002$ & $+0.0315 \pm .0014$ & $31.1 \pm 15.5$ & $27.8 \pm 1.9$ & $61.1 \pm 10.5$ & $84.2 \pm 1.4$ \\
+\texttt{M4}: Prompt-mask SFT & $+0.0061 \pm .0007$ & $.0045$ & $+0.0114 \pm .0010$ & $37.8 \pm 14.9$ & $33.9 \pm 5.9$ & $61.1 \pm 12.0$ & $82.5 \pm 4.3$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Post-hoc exploratory RLP arms ($\mathrm{lr}=10^{-6}$, 34--37 optimizer steps, 4 prompts/step)}} \\
+\texttt{M5}: Pure-RL RLP & $+0.0001 \pm .0002$ & $.530$ & $+0.0007 \pm .0003$ & $78.9 \pm 3.5$ & $60.6 \pm 2.5$ & $94.4 \pm 2.4$ & $81.7 \pm 1.4$ \\
+\texttt{M6}: RLP + Doc-CE & $-0.0011 \pm .0001$ & $.0042$ & $-0.0012 \pm .0001$ & $79.4 \pm 1.0$ & $71.1 \pm 3.8$ & $91.7 \pm 4.2$ & $86.7 \pm 1.4$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Confirmatory Controlled Study (\texttt{M0--M4})}
+\label{sec:phase2_conf}
+
+Four confirmatory arms share $\mathrm{lr}=5\times 10^{-6}$ (\texttt{scripts/phase2\_trainer.py}): \texttt{M1} (continued pretraining over full synthetic math documents, 4-example gradient accumulation, 1,030--1,031 steps), \texttt{M2} (pure binary-reward GRPO with group size $G{=}8$, KL $\beta{=}0.04$, zero gold-answer token exposure; each mixed-reward group of 8 completions for a single prompt generates one optimizer update while zero-advantage groups skip backward yet retain rollout FLOPs in the ledger, yielding 84--96 updates), \texttt{M3} (50/50 FLOP hybrid CPT$\to$GRPO using 4-example accumulation in its CPT half and per-mixed-prompt updates in its GRPO half; 551--561 steps), and \texttt{M4} (\emph{prompt-masked SFT} applying shifted CE to solution and answer tokens while masking prompt tokens, 4-example accumulation, 391--392 steps). Confirmatory hypotheses test absolute prose improvement (\texttt{H1}: $\texttt{M2}-\texttt{M0} < 0$) and comparative improvement over CPT (\texttt{H2}: $\texttt{M2}-\texttt{M1} < 0$).
+
+\paragraph{Supervised drift vs.\ unstable binary GRPO.}
+Table~\ref{tab:phase2} and Figure~\ref{fig:phase2} show two main results:
+\begin{itemize}
+\itemsep1pt
+\item \textbf{\texttt{M1} (CPT) degrades both prediction and reasoning:} Primary prose degrades by $+0.05683 \pm 0.00096$ nats ($df{=}2$ CI $[+0.05445, +0.05922]$, $\pseed = 0.0001$) and secondary text by $+0.06491 \pm 0.00178$ nats; narrow synthetic exposure ($\sim 381\mathrm{k}$ tokens) collapses OOD greedy accuracy ($63.3\%\to 24.4\%$) and $\mathrm{Pass}@16$ ($95.8\%\to 37.5\%$). Hybrid \texttt{M3} ($+0.02365 \pm 0.00050$, $\pseed = 0.0002$) tracks half-budget CPT drift, while prompt-masked SFT \texttt{M4} ($+0.00609 \pm 0.00071$, $\pseed = 0.0045$; $+0.01136$ secondary) reduces prose drift roughly ninefold relative to \texttt{M1} \citep{chu2025sft}.
+\item \textbf{\texttt{H1} and \texttt{H2} (\texttt{M2} binary GRPO)---no benefit demonstrated in these runs and high training instability:} Pure binary GRPO increases prose NLL in all three seeds ($+0.04227$, $+0.01618$, $+0.00365$; mean $+0.02070 \pm 0.01970$, secondary $+0.02337 \pm 0.02293$), with within-seed document $\pdoc = 0.0002$ ($\pholm = 0.0004$) describing each trained checkpoint. Across training seeds, however, high rollout variance ($\mathrm{SD}=0.0197$, $20\times$ \texttt{M1}) yields an exact $df{=}2$ 95\% CI of $[-0.02825, +0.06964]$ ($\pseed = 0.210$) that admits relevant effects in both directions under the 3-seed normality assumption. Similarly, \texttt{H2} ($\texttt{M2}-\texttt{M1} = -0.03613 \pm 0.01920$) is negative on 3/3 seeds ($\pdoc = 0.0002$ each) yet crosses zero across seeds ($[-0.08383, +0.01157]$, $\pseed = 0.083$, $\pholm = 0.165$). Critically, there is also a substantive transfer-test limitation: mean OOD accuracy under the few-shot reasoning prompt \emph{dropped} from $63.3\%$ to $33.3\%$ strict ($46.7\%$ relaxed; seed~43 suffered complete strict-format drift at $0.0\%$ vs.\ $50.0\%$ relaxed ID, while only seed~44 lifted OOD to $66.7\%$ strict / $71.7\%$ relaxed). These runs therefore document GRPO training instability; testing whether \emph{reproducible} reasoning improvement transfers to next-token prediction requires first validating a stable recipe that reliably improves reasoning on held-out validation items and then evaluating more seeds under that locked recipe.
+\end{itemize}
+
+\subsection{Post-Hoc Exploratory Extension: Verifier-Free RLP (\texttt{M5} and \texttt{M6})}
+\label{sec:phase2_rlp}
+
+To test whether verifier-free likelihood-gain rewards \citep{hatamizadeh2026rlp,kwiatkowski2026likelihood} avoid \texttt{M2}'s drift at the same $3.0\times 10^{15}$ analytical FLOP budget and 3 seeds, we added two post-hoc exploratory arms:
+\begin{itemize}
+\itemsep1pt
+\item \textbf{\texttt{M5} (Pure-RL RLP, Algorithm~1):} Zero supervised CE (\texttt{gold\_answer\_bytes = 0}); samples $G{=}8$ inline thoughts $c_t^{(i)}$ (up to 128 tokens, $T{=}0.7$, top-$p$ $0.95$) rewarded by $r_i = \log p_\theta(x_t \mid x_{<t}, c_t^{(i)}) - \log p_{\mathrm{EMA}}(x_t \mid x_{<t})$ ($\tau{=}0.999$, $\beta{=}0$) with inclusive-mean advantage $\hat{A}_i = \frac{G}{G-1}(r_i - \bar{r})$ updating only thought tokens.
+\item \textbf{\texttt{M6} (RLP + Document CE):} Identical RLP recipe and hyperparameters plus shifted document CE ($\mathcal{L}_{\mathrm{RLP}} + \mathcal{L}_{\mathrm{doc\text{-}CE}}$) over the matched batch.
+\end{itemize}
+
+\paragraph{Hyperparameter and pilot disclosure.}
+Pre-run L4 pilots showed that RLP at confirmatory $\mathrm{lr}=5\times 10^{-6}$ with single-prompt batches collapsed to empty thoughts in 6 steps (despite a verified $+9.62$-nat single-item information gain). Adopting Appendix~10 of \citet{hatamizadeh2026rlp} ($\mathrm{lr}=10^{-6}$, 4-prompt accumulation; 36--37 optimizer steps / 144--148 processed documents for \texttt{M5}, 34--35 steps / 136--140 documents for \texttt{M6}) passed Pilot~v3 ($95\%\text{--}98\%$ closed thoughts, $13\%\text{--}17\%$ positive-advantage rate, zero collapse). Consequently, \texttt{M6} vs.\ \texttt{M5} estimates the effect of adding document CE to the RLP recipe at fixed FLOPs and identical hyperparameters, whereas attributing any advantage specifically to the RL component would require a separate CE-only control arm at $\mathrm{lr}=10^{-6}$ on the exact same 136--140 documents, order, and 34--35 optimizer steps (unlike \texttt{M1} at $\mathrm{lr}=5\times 10^{-6}$ and $>1{,}000$ steps).
+
+\paragraph{Results.}
+Table~\ref{tab:phase2} and Figure~\ref{fig:phase2} (inset) show that \emph{both} \texttt{M5} and \texttt{M6} 95\% CIs lie strictly inside our $\pm 0.01$-nat equivalence band on both corpora:
+\begin{itemize}
+\itemsep1pt
+\item \textbf{Pure-RL RLP (\texttt{M5}) is drift-neutral:} $\texttt{M5}-\texttt{M0}$ is $+0.00008 \pm 0.00018$ nats on primary prose ($\pdoc = 0.19\text{--}0.35$; $df{=}2$ CI $[-0.00038, +0.00054]$, $\pseed = 0.530$) and $+0.00069 \pm 0.00028$ nats on secondary text ($[-0.000004$, $+0.00138]$, $\pseed = 0.0506$), while preserving reasoning diversity ($\mathrm{Pass}@16 = 94.4\%$, ID $78.9\%$, OOD $60.6\%$, MCQ $81.7\%$).
+\item \textbf{RLP + Doc-CE (\texttt{M6}) yields a consistent sub-band reduction:} $\texttt{M6}-\texttt{M0}$ is $-0.00111 \pm 0.00013$ nats on primary prose ($df{=}2$ CI $[-0.00143, -0.00080]$, $\pseed = 0.0042$, $\pholm = 0.0127$; $\approx 0.11\%$ perplexity) and $-0.00116 \pm 0.00010$ nats on secondary text ($[-0.00142, -0.00090]$, $\pseed = 0.0026$, $\pholm = 0.0079$), outperforming matched \texttt{M5} directly ($\texttt{M6}-\texttt{M5} = -0.00120$ primary, $\pholm = 0.0242$; $-0.00185$ secondary, $\pholm = 0.0079$). All 24 domain$\times$seed cells share negative sign (reusing the same 3 trained checkpoints across 8 domains; Appendix~\ref{app:domains}), yet remain an order of magnitude inside $\pm 0.01$ nats.
+\item \textbf{Reasoning and retention caveats for \texttt{M6}:} Few-shot CoT accuracy rises on ID to $79.4 \pm 1.0\%$ ($+4.4\,\mathrm{pp}$, $\pseed = 0.015$) and shows a non-significant upward OOD trend ($71.1 \pm 3.8\%$, $+7.8\,\mathrm{pp}$, $df{=}2$ CI $[-1.8, +17.3]$, $\pseed = 0.073$). Crucially, this OOD shift is tied to the few-shot reasoning prompt: under \texttt{raw\_direct}, \texttt{M0} and all three \texttt{M6} seeds score identically at $28.3\%$. Similarly, letter-scored factual MCQ rises $+4.2\,\mathrm{pp}$ ($\pseed = 0.038$), which corresponds to moving from $33/40$ (\texttt{M0}) to $34, 35, 35 / 40$ across the same 40 items---small absolute count changes where finite-item uncertainty ($n{=}40$) must be distinguished from cross-seed variance ($n{=}3$). Finally, comparing RLP on its native thought-conditioned endpoint \citep[Table~S.8]{hatamizadeh2026rlp} would require evaluating \texttt{M0}, \texttt{M5}, and \texttt{M6} with sampled thoughts on Section~\ref{sec:cot}'s positions.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Perplexity, compression, and configuration confounds.}
+Held-out cross-entropy anchors compute-optimal scaling laws \citep{hoffmann2022chinchilla}, lossless compression perspectives on language modeling \citep{deletang2024compression}, fine-grained multi-domain fit evaluation \citep{magnusson2024paloma}, and proposals to monitor general capability via continuous log-perplexity rather than threshold-sensitive benchmarks \citep{schaeffer2023mirage,pachocki2026perplexity}. While rotary positional-encoding extensions such as YaRN \citep{peng2024yarn} are designed to preserve perplexity at long context windows via frequency interpolation and attention scaling, our $2\times 2$ audit shows that an undocumented \texttt{default}$\to$\texttt{YaRN} switch across released checkpoints also produces a $>0.20$-nat shift even at standard 1,024-token windows, creating a severe observational confound if left unmatched.
+
+\paragraph{RLVR, policy sharpening, and supervised baselines.}
+Outcome-verified RL via GRPO can substantially raise reasoning accuracy from base or mid-trained checkpoints \citep{shao2024deepseekmath,deepseek2025r1}, and procedural generators enable controlled ID/OOD verification \citep{stojanovski2025reasoninggym}. However, \citet{yue2025does} show that RLVR lifts low-budget $\mathrm{Pass}@1$ while base models frequently match or surpass RL checkpoints at large $\mathrm{Pass}@k$, pointing toward sampling-distribution sharpening rather than expanded latent capacity. Comparative post-training studies further highlight that SFT can memorize templates while RL can generalize across task variants \citep{chu2025sft}. Our audit complements these benchmark-centric studies by pairing held-out procedural reasoning curves with unprompted, post-cutoff next-token NLL under explicit analytical FLOP parity and separate document vs.\ training-seed inference.
+
+\paragraph{Thought-conditioned prediction and likelihood-based RL rewards.}
+Quiet-STaR \citep{zelikman2024quietstar} and RLP \citep{hatamizadeh2026rlp} explicitly train language models to generate internal rationales rewarded by next-token likelihood improvement, reporting lower thought-conditioned perplexity on text benchmarks \citep[Table~S.8]{hatamizadeh2026rlp}. In parallel, \citet{kwiatkowski2026likelihood} show that log-likelihood rewards avoid answer-perplexity degradation caused by binary correctness rewards. Our Section~\ref{sec:cot} evaluation complements Quiet-STaR by probing \emph{off-the-shelf} RLVR checkpoints without thought-prediction retraining, while our exploratory \texttt{M5}/\texttt{M6} extension tests RLP directly on \emph{unprompted} post-cutoff text against compute-matched binary GRPO and supervised baselines.
+
+\section{Discussion, Limitations, and Conclusion}
+\label{sec:discussion}
+
+\paragraph{Limitations and targeted follow-ups.}
+Our design on one 0.9B family (\texttt{K2-Horizon-0.9B}), $3.0\times 10^{15}$ analytical FLOPs/arm, and $n{=}3$ training seeds ($df{=}2$) leaves open scaling across larger models and compute budgets. Four concrete follow-ups would sharpen mechanism and attribution: (1) varying YaRN's \texttt{attention\_factor} ($1.277$) alone at fixed rotary frequencies, weights, and context to isolate the RoPE mechanism; (2) re-evaluating Section~\ref{sec:cot} with a 2-shot prompt-without-\texttt{<think>} control, prefix-only spacing, and multi-trace probability marginalization ($-\log \frac{1}{S}\sum_s p_s$), alongside thought-conditioned scoring of \texttt{M0}/\texttt{M5}/\texttt{M6}; (3) adding a matched $\mathrm{lr}=10^{-6}$, 34--35-step CE-only control over \texttt{M6}'s exact 136--140 documents (reporting its compute separately) to isolate RL's marginal contribution inside \texttt{M6}; and (4) validating a stable GRPO recipe that reliably lifts OOD reasoning before testing transfer across more seeds and harder non-saturating $\mathrm{Pass}@k$ suites.
+
+\paragraph{Conclusion.}
+On \texttt{K2-Horizon-0.9B}, matching RoPE collapses $99.6\%$ of the apparent $-0.20880$-nat RLVR prose gain to $-0.00087$ nats along \texttt{mid2(default)} $\to$ \texttt{mid2(YaRN)}, keeping primary prose and secondary technical text within our $\pm 0.01$-nat equivalence margin while few-shot OOD reasoning rises $+15.0\,\mathrm{pp}$ on the same weights. Off-the-shelf inline CoT adds $+1.41\text{--}1.83$ nats against a prompt-matched empty-thought control; compute-matched binary GRPO increases prose NLL in all three runs with wide cross-seed uncertainty and degraded reasoning; and exploratory verifier-free RLP, with or without auxiliary document CE, stays within the prespecified equivalence band. Credible post-training audits therefore require matched positional-encoding configs, prompt- and FLOP-matched controls, and explicit separation of document sampling uncertainty from training-seed variance.
+
+\paragraph{Reproducibility.}
+The frozen protocol (\texttt{docs/PROTOCOL.md}, commit \texttt{f776661}, 1 December 2026), corpus manifests (primary SHA-256 \texttt{859bd901...}, secondary \texttt{734f6073...}, reasoning suite \texttt{c33c2bd7...}, Phase~II pool \texttt{f7a6b0b4...}), training and evaluation scripts, 35 passing unit tests, archived JSON evidence, and figure-generation code are publicly available at \url{https://github.com/simone-2408/reasoning-without-better-prediction}.
+
+\paragraph{AI-Assistance Disclosure.}
+AI coding and research agents assisted in implementing the data-preparation, training, evaluation, statistical audit, and figure-generation scripts, supporting cloud notebook execution, and drafting and editing LaTeX prose and tables. The author (Simone Suma) directed the research questions and experimental choices, reviewed intermediate artifacts and critical revisions, verified the reported empirical findings against archived logs, and takes full scientific responsibility for the paper.
+
+\clearpage
+{\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+}
+
+\clearpage
+\appendix
+\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{table}{0}
+
+\section{Compute Ledger and Hyperparameter Disclosure}
+\label{app:ledger}
+
+Table~\ref{tab:ledger} documents exact analytical model FLOPs (\texttt{scripts/\allowbreak phase2\_flop\_ledger.py}, summing linear projections, causal self-attention, KV-cached rollout decode, backward/recomputation, and reference/EMA passes), optimizer steps, processed document counts, token counts, gold-answer byte exposure, and peak L4 VRAM across seeds 42, 43, and 44. Within every seed, FLOP spread is $0.38\%\text{--}0.93\%$ across confirmatory arms \texttt{M1--M4} and $0.81\%\text{--}1.36\%$ across \texttt{M1--M6}.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Phase II analytical FLOP ledger across seeds 42, 43, 44 (mean [min--max]).} Target budget: $3.000\times 10^{15}$ analytical model FLOPs/arm. Pure-RL arms (\texttt{M2}, \texttt{M5}) strictly have zero gold-answer byte exposure.}
+\label{tab:ledger}
+\vspace{2pt}
+\scriptsize
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Arm & LR / Accum & FLOPs ($\times 10^{15}$) & Opt.\ Steps & Train / Gen Tok (k) & Gold Bytes & Peak VRAM \\
+\midrule
+\texttt{M1} (CPT) & $5\times 10^{-6}$, 4 ex. & $3.002$ $[3.000, 3.003]$ & 1,030--1,031 & 381.0 / 0.0 & 561,109 & 82.6\% \\
+\texttt{M2} (GRPO) & $5\times 10^{-6}$, 1p mixed & $3.019$ $[3.002, 3.029]$ & 84--96 & 218.0 / 146.7 & \textbf{0} & 82.9\% \\
+\texttt{M3} (Hybrid) & $5\times 10^{-6}$, 4 ex./1p & $3.008$ $[3.003, 3.011]$ & 551--561 & 266.8 / 109.5 & 280,759 & 82.9\% \\
+\texttt{M4} (SFT) & $5\times 10^{-6}$, 4 ex. & $3.003$ $[3.000, 3.008]$ & 391--392 & 377.9 / 0.0 & 213,009 & 82.8\% \\
+\midrule
+\texttt{M5} (RLP) & $10^{-6}$, 4p (144--148 doc) & $3.021$ $[3.009, 3.042]$ & 36--37 & 254.3 / 18.2 & \textbf{0} & 82.7\% \\
+\texttt{M6} (RLP+CE) & $10^{-6}$, 4p (136--140 doc) & $3.020$ $[3.015, 3.027]$ & 34--35 & 259.7 / 17.3 & 18,953 & 82.8\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Complete Statistical Audit: Document vs.\ Cross-Seed Uncertainty}
+\label{app:audit}
+
+Table~\ref{tab:audit} contrasts within-seed document bootstrap $\pdoc$ (conditional on fixed weights) with exact $df{=}2$ cross-training-seed Student-$t$ $\pseed$ ($t_{0.975,2}=4.303$) and Holm-adjusted $\pholm$.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Phase II statistical audit: within-seed document bootstrap ($\pdoc$) vs.\ exact $df{=}2$ cross-seed Student-$t$ ($\pseed$) and $\pholm$.} Family sizes: $m{=}2$ for confirmatory \texttt{H1}/\texttt{H2}; $m{=}3$ for exploratory core RLP contrasts (\texttt{M5}$-$\texttt{M0}, \texttt{M6}$-$\texttt{M0}, \texttt{M6}$-$\texttt{M5}).}
+\label{tab:audit}
+\vspace{2pt}
+\scriptsize
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Contrast & Scope & Mean $\pm$ SD (nats) & Exact $df{=}2$ 95\% CI & $\pdoc$ (3 seeds) & $\pseed$ & $\pholm$ \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Confirmatory primary family ($m{=}2$) and secondary reference}} \\
+\texttt{H1}: \texttt{M2}$-$\texttt{M0} & Primary & $+0.02070 \pm 0.01970$ & $[-0.02825, +0.06964]$ & .0002 / .0002 / .0002 & .210 & .210 \\
+\texttt{H2}: \texttt{M2}$-$\texttt{M1} & Primary & $-0.03613 \pm 0.01920$ & $[-0.08383, +0.01157]$ & .0002 / .0002 / .0002 & .083 & .165 \\
+\texttt{H1}: \texttt{M2}$-$\texttt{M0} & Secondary & $+0.02337 \pm 0.02293$ & $[-0.03359, +0.08033]$ & .0002 / .0002 / .0002 & .220 & --- \\
+\texttt{H2}: \texttt{M2}$-$\texttt{M1} & Secondary & $-0.04154 \pm 0.02451$ & $[-0.10243, +0.01935]$ & .0002 / .0002 / .0002 & .099 & --- \\
+\texttt{M2}$-$\texttt{M4} & Primary & $+0.01461 \pm 0.01992$ & $[-0.03487, +0.06409]$ & .0002 / .0002 / .0002 & .332 & --- \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Exploratory RLP core family ($m{=}3$ per scope; hyperparameter-matched \texttt{M6}$-$\texttt{M5})}} \\
+\texttt{M5}$-$\texttt{M0} & Primary & $+0.00008 \pm 0.00018$ & $[-0.00038, +0.00054]$ & .206 / .348 / .194 & .530 & .530 \\
+\texttt{M6}$-$\texttt{M0} & Primary & $-0.00111 \pm 0.00013$ & $[-0.00143, -0.00080]$ & .0002 / .0002 / .0002 & .0042 & .0127 \\
+\texttt{M6}$-$\texttt{M5} & Primary & $-0.00120 \pm 0.00023$ & $[-0.00177, -0.00062]$ & .0002 / .0002 / .0002 & .0121 & .0242 \\
+\texttt{M5}$-$\texttt{M0} & Secondary & $+0.00069 \pm 0.00028$ & $[-0.000004, +0.00138]$ & .0002 / .0022 / .0002 & .0506 & .0506 \\
+\texttt{M6}$-$\texttt{M0} & Secondary & $-0.00116 \pm 0.00010$ & $[-0.00142, -0.00090]$ & .0002 / .0002 / .0002 & .0026 & .0079 \\
+\texttt{M6}$-$\texttt{M5} & Secondary & $-0.00185 \pm 0.00019$ & $[-0.00232, -0.00138]$ & .0002 / .0002 / .0002 & .0035 & .0079 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Per-Domain Breakdown Across All Eight Post-Cutoff Domains}
+\label{app:domains}
+
+Table~\ref{tab:domains} consolidates domain-level estimates across Phase~I fixed-YaRN \texttt{rl\_math1}$-$\texttt{mid\_2\_47684}, Section~\ref{sec:cot} $\did_{\mathrm{cot128}}$ for \texttt{rl\_math1} (24-test $\pholm$), and Phase~II exploratory \texttt{M6}$-$\texttt{M0} across seeds 42, 43, and 44 (all 24 domain$\times$seed cells negative, reusing the same 3 trained models across the 8 domains).
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Per-domain breakdown across all 8 frozen post-cutoff domains.} Phase~I fixed-YaRN reports cluster-bootstrap $\dlppl$ (95\% CI); CoT $\did_{\mathrm{cot128}}$ reports \texttt{rl\_math1} vs.\ \texttt{mid\_2\_47684} (24-test $\pholm$); Phase~II \texttt{M6}$-$\texttt{M0} reports mean and [min, max] across seeds 42, 43, 44.}
+\label{tab:domains}
+\vspace{2pt}
+\scriptsize
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Domain (Docs) & Phase~I Fixed-YaRN & \texttt{rl\_math1} $\did_{\mathrm{cot128}}$ & 24-test $\pholm$ & Phase~II \texttt{M6}$-$\texttt{M0} (3 seeds) \\
+\midrule
+Wikipedia (109) & $-0.00076$ $[-0.00143, -0.00008]$ & $+0.089$ & $1.000$ & $-0.00169$ $[-0.00193, -0.00148]$ \\
+Open News (158) & $-0.00099$ $[-0.00139, -0.00058]$ & $+0.162$ & $0.266$ & $-0.00054$ $[-0.00073, -0.00032]$ \\
+\midrule
+arXiv Math (100) & $+0.00339$ $[+0.00145, +0.00534]$ & $+0.299$ & $\mathbf{0.0048}$ & $-0.00225$ $[-0.00273, -0.00196]$ \\
+arXiv CS (100) & $+0.00466$ $[+0.00317, +0.00615]$ & $+0.153$ & $1.000$ & $-0.00228$ $[-0.00241, -0.00214]$ \\
+arXiv Physics (100) & $+0.00303$ $[+0.00143, +0.00465]$ & $+0.045$ & $1.000$ & $-0.00027$ $[-0.00038, -0.00020]$ \\
+GitHub C++ (40) & $+0.00291$ $[+0.00180, +0.00405]$ & $+0.548$ & $0.126$ & $-0.00071$ $[-0.00075, -0.00067]$ \\
+GitHub JS (40) & $+0.00414$ $[+0.00300, +0.00532]$ & $+0.376$ & $1.000$ & $-0.00083$ $[-0.00093, -0.00073]$ \\
+GitHub Python (40) & $+0.00594$ $[+0.00469, +0.00728]$ & $+0.264$ & $1.000$ & $-0.00062$ $[-0.00066, -0.00058]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Section~\ref{sec:cot} CoT Prompt Template and Pilot~v1 Diagnostics}
+\label{app:cot_prompt}
+
+In Pilot~v1 ($n{=}40$), conditioning K2-Horizon checkpoints on K2's native single-token thinking delimiter (\texttt{<ifm|think\_faster>}, token ID 64052) triggered multi-hundred-token chat-assistant mode, yielding only $1\%\text{--}2\%$ tag closure within 128 tokens and a $+5.45$-nat format shift. For Pilot~v2 and the full $n{=}1{,}000$ run (\texttt{scripts/run\_phase1\_cot\_eval.py}, lines 49--56), we therefore used plain-text \texttt{<think>...</think>} tags with the following verbatim 2-shot continuation prefix (strictly disjoint from all frozen corpora) appended before \texttt{\{prefix\_text\}<think>}:
+
+\begin{quote}
+\scriptsize\ttfamily\raggedright
+Insert a brief <think>...</think> note before continuing the exact next token of the text.\par\smallskip
+Text: In 1969, the Apollo 11 spacecraft landed on the\allowbreak<think>Apollo 11 landed on the Moon; the next word is " Moon".\allowbreak</think> Moon on July 20.\par\smallskip
+Text: Let f(x) = 3x + 2. Evaluating at x = 4 gives f(4) = \allowbreak<think>3 * 4 + 2 = 14, so the next number is 14.\allowbreak</think> 14.\par\smallskip
+Text: \{prefix\_text\}<think>
+\end{quote}
+
+Because \texttt{no\_cot} omits this 2-shot wrapper and scores \texttt{\{prefix\_text\}} directly, only the contrast between \texttt{cot\_64}/\texttt{cot\_128} and \texttt{empty\_thought} (which share the exact prefix above) holds prompt framing constant.
+
+\end{document}

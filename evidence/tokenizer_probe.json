@@ -1,0 +1,46 @@
+{
+  "tokenizers_version": "0.22.2",
+  "ordinary_probes": 9,
+  "snapshots": {
+    "pretrain_600000": {
+      "core_vocabulary_ids_match": true,
+      "full_vocabulary_ids_match": false,
+      "ordinary_probe_id_matches": 9,
+      "ordinary_probe_exact_roundtrips": 8,
+      "roundtrip_failures": [
+        "mixed_scripts"
+      ],
+      "added_token_count": 258
+    },
+    "mid_1_75000": {
+      "core_vocabulary_ids_match": true,
+      "full_vocabulary_ids_match": false,
+      "ordinary_probe_id_matches": 9,
+      "ordinary_probe_exact_roundtrips": 8,
+      "roundtrip_failures": [
+        "mixed_scripts"
+      ],
+      "added_token_count": 258
+    },
+    "mid_2_47684": {
+      "core_vocabulary_ids_match": true,
+      "full_vocabulary_ids_match": true,
+      "ordinary_probe_id_matches": 9,
+      "ordinary_probe_exact_roundtrips": 8,
+      "roundtrip_failures": [
+        "mixed_scripts"
+      ],
+      "added_token_count": 258
+    },
+    "rl_math1": {
+      "core_vocabulary_ids_match": true,
+      "full_vocabulary_ids_match": true,
+      "ordinary_probe_id_matches": 9,
+      "ordinary_probe_exact_roundtrips": 8,
+      "roundtrip_failures": [
+        "mixed_scripts"
+      ],
+      "added_token_count": 258
+    }
+  }
+}

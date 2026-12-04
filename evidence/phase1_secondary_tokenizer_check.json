@@ -1,0 +1,69 @@
+{
+  "kind": "phase1_secondary_tokenizer_check",
+  "tokenizers_version": "0.22.2",
+  "manifest_sha256": "734f60733b073cc48a670a3ce08c54b039fd010c11d6ddf510fd0860e918a205",
+  "documents_sha256": "ab71753509d9efcc444778f85db20c8cec2e65987ae059d73d570a25f4070440",
+  "n_documents": 420,
+  "exact_id_parity_across_four_stages": {
+    "pretrain_600000": 419,
+    "mid_1_75000": 419,
+    "mid_2_47684": 420,
+    "rl_math1": 420
+  },
+  "id_mismatch_doc_ids": {
+    "pretrain_600000": [
+      "github_javascript-cb4a363d3750"
+    ],
+    "mid_1_75000": [
+      "github_javascript-cb4a363d3750"
+    ],
+    "mid_2_47684": [],
+    "rl_math1": []
+  },
+  "added_token_collisions": {},
+  "domains": {
+    "arxiv_cs": {
+      "documents": 100,
+      "scored_tokens": 31075,
+      "aligned_documents": 100,
+      "aligned_bytes": 149856,
+      "unaligned_ids": []
+    },
+    "arxiv_math": {
+      "documents": 100,
+      "scored_tokens": 25967,
+      "aligned_documents": 100,
+      "aligned_bytes": 108312,
+      "unaligned_ids": []
+    },
+    "arxiv_physics": {
+      "documents": 100,
+      "scored_tokens": 30285,
+      "aligned_documents": 100,
+      "aligned_bytes": 142769,
+      "unaligned_ids": []
+    },
+    "github_cpp": {
+      "documents": 40,
+      "scored_tokens": 67362,
+      "aligned_documents": 40,
+      "aligned_bytes": 220986,
+      "unaligned_ids": []
+    },
+    "github_javascript": {
+      "documents": 40,
+      "scored_tokens": 73573,
+      "aligned_documents": 40,
+      "aligned_bytes": 236731,
+      "unaligned_ids": []
+    },
+    "github_python": {
+      "documents": 40,
+      "scored_tokens": 67091,
+      "aligned_documents": 40,
+      "aligned_bytes": 238880,
+      "unaligned_ids": []
+    }
+  },
+  "total_scored_tokens": 295353
+}

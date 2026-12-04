@@ -1,0 +1,35 @@
+{
+  "kind": "validation_only_text_tokenization_check",
+  "input": "evidence/wikipedia_origin_sample.json",
+  "dataset_view": "content",
+  "tokenizers_version": "0.22.2",
+  "documents": 18,
+  "canonical_checkpoint": "mid_2_47684",
+  "documents_with_canonical_ids_by_checkpoint": {
+    "pretrain_600000": 18,
+    "mid_1_75000": 18,
+    "mid_2_47684": 18,
+    "rl_math1": 18
+  },
+  "documents_with_exact_scored_byte_alignment": 18,
+  "excluded_url_sha256": [
+    "321fa379bf297798e8406472d32c811836d418c7b26dcc9f21b1ec8c7d39f679",
+    "3bb5cc879243a43f107fae6b2c3ce0d381ffb1b23446ae73e10d267cad3652bd",
+    "4b565b1c3c4a1abde9254b2ab7b95cfb5c098609de0a989adc5a6b64f8493c67",
+    "5bac8aeffa7c6118d00ace9b930807c6fe1af5c8642cdf16e9b60b85fe57811c",
+    "6956c85669d3e88c2a3319783ddbdc8b46fd3b6466dbf5bfd5c6b615c371d7fb",
+    "6aece4186a129ada218195fe18c22e363de35f9f15eb36a9cb092d100294e835",
+    "7d44127f43eea165e9a54464cd98294adc8b742c190857a0c857f535bbaa8707",
+    "b411ea005381e38584eebdedd7f3dca75b2662fcb4c7e4874ed04147ae9802b2",
+    "b70bf073929d39b266da3dd9cd1f6e746ec4075c6f5d576764082c062f748b2a",
+    "bb4a1d71eabc5f39bba73a21ee3e0d67ee60976c7de92ba17b5b93ac31787930",
+    "bf5f34f2e8a8e9592b687680f1f64dcff38c1ada45b3c8451397ba428fc7e515",
+    "c276dd324224e433aca6d339a7721bfdf01cedff35ed50bb51b57586c3f14a59",
+    "c3c0bca7d63286e728070afce22992f0f18fe8bb010629708656d0e039ece3bd",
+    "c5b3254b124c4a0b04da94ac061732a5b26806778bc7e6e3ab57053541a422de",
+    "d00f3119dbc0ed97d9093b5fd87d0d3ca2944f242d6412da542cc39cef90d621",
+    "e48ad5a58072502c46caf18e10104db911f68029cb23d69b923537eaafa49010",
+    "f508c2c423514de3fd33e5edb0376e90b971d68df0bf1c046a1b244f5995a87f",
+    "f7a97e0347971e63ce6f7022bb17c679ec7f72f6c49dbf00de7bd9d93492a9ca"
+  ]
+}

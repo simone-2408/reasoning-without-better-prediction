@@ -1,0 +1,1317 @@
+{
+  "kind": "phase1_primary_decomposition",
+  "observed_at_utc": "2026-12-01T20:26:19+00:00",
+  "input_sha256": {
+    "mid_2_47684__rope_mid_2_47684.jsonl": "93c09bda8035a2544908990ba7c9a32af5c5feba20161ed8e7b533b545bace85",
+    "mid_2_47684__rope_rl_math1.jsonl": "427ce6d6cb9942865f79f0d529ce69278c30ee48daa706f150398820c9a86e91",
+    "rl_math1__rope_mid_2_47684.jsonl": "0b82420e5198a8af6555d469db6f132a771f7e34d2c4102d6749f02cee5cc59b",
+    "rl_math1__rope_rl_math1.jsonl": "c6a8fab2d5ee1232d06015838ffc10c7ef5adea784e4ec24d5d4f7cb88056d9e"
+  },
+  "crossed_2x2": {
+    "native_rl_minus_mid": {
+      "before": "mid_2_47684",
+      "after": "rl_math1",
+      "protocol": {
+        "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+        "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+        "context": 1024,
+        "stride": 512,
+        "precision": "bfloat16"
+      },
+      "bootstrap": {
+        "draws": 10000,
+        "seed": 42,
+        "resampling_unit": "source_cluster_within_domain"
+      },
+      "domains": {
+        "open_news": {
+          "documents": 158,
+          "tokens": 233268,
+          "aligned_bytes": 1127963,
+          "aligned_documents": 157,
+          "log_ppl_before": 2.8864364679624597,
+          "log_ppl_after": 2.6522285623094324,
+          "ppl_before": 17.929303977103118,
+          "ppl_after": 14.185616976496949,
+          "delta_log_ppl": -0.23420790565302727,
+          "ppl_ratio_after_before": 0.7911973044024965,
+          "bpb_before_aligned": 0.855993326966727,
+          "bpb_after_aligned": 0.7865846765578058,
+          "clusters": 158,
+          "delta_log_ppl_ci95": [
+            -0.24288525679855597,
+            -0.22586292852182902
+          ]
+        },
+        "wikipedia_english": {
+          "documents": 109,
+          "tokens": 67664,
+          "aligned_bytes": 278265,
+          "aligned_documents": 109,
+          "log_ppl_before": 2.558796360859721,
+          "log_ppl_after": 2.375404566646214,
+          "ppl_before": 12.920256626116634,
+          "ppl_after": 10.755363567374697,
+          "delta_log_ppl": -0.18339179421350674,
+          "ppl_ratio_after_before": 0.8324419459002166,
+          "bpb_before_aligned": 0.8976547775803839,
+          "bpb_after_aligned": 0.8333188566908131,
+          "clusters": 109,
+          "delta_log_ppl_ci95": [
+            -0.1989366132350506,
+            -0.16886720620669438
+          ]
+        }
+      },
+      "token_weighted": {
+        "documents": 267,
+        "tokens": 300932,
+        "aligned_bytes": 1406228,
+        "aligned_documents": 266,
+        "log_ppl_before": 2.8127671997988886,
+        "log_ppl_after": 2.5899852022062992,
+        "ppl_before": 16.655944834191402,
+        "ppl_after": 13.329574353444945,
+        "delta_log_ppl": -0.2227819975925893,
+        "ppl_ratio_after_before": 0.8002892952720361,
+        "bpb_before_aligned": 0.8642373126895325,
+        "bpb_after_aligned": 0.7958324561744194,
+        "delta_log_ppl_ci95": [
+          -0.2301275306506376,
+          -0.2156356456463407
+        ]
+      },
+      "domain_balanced": {
+        "delta_log_ppl": -0.208799849933267,
+        "delta_log_ppl_ci95": [
+          -0.21760316529039547,
+          -0.2002119076166779
+        ]
+      }
+    },
+    "within_rope_default_rl_minus_mid": {
+      "before": "mid_2_47684",
+      "after": "rl_math1",
+      "protocol": {
+        "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+        "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+        "context": 1024,
+        "stride": 512,
+        "precision": "bfloat16"
+      },
+      "bootstrap": {
+        "draws": 10000,
+        "seed": 42,
+        "resampling_unit": "source_cluster_within_domain"
+      },
+      "domains": {
+        "open_news": {
+          "documents": 158,
+          "tokens": 233268,
+          "aligned_bytes": 1127963,
+          "aligned_documents": 157,
+          "log_ppl_before": 2.8864364679624597,
+          "log_ppl_after": 2.900078032253345,
+          "ppl_before": 17.929303977103118,
+          "ppl_after": 18.17556359429178,
+          "delta_log_ppl": 0.013641564290885795,
+          "ppl_ratio_after_before": 1.0137350349742051,
+          "bpb_before_aligned": 0.855993326966727,
+          "bpb_after_aligned": 0.8600378048297311,
+          "clusters": 158,
+          "delta_log_ppl_ci95": [
+            0.01290114171573881,
+            0.014389375840972263
+          ]
+        },
+        "wikipedia_english": {
+          "documents": 109,
+          "tokens": 67664,
+          "aligned_bytes": 278265,
+          "aligned_documents": 109,
+          "log_ppl_before": 2.558796360859721,
+          "log_ppl_after": 2.565303121229863,
+          "ppl_before": 12.920256626116634,
+          "ppl_after": 13.0045997425514,
+          "delta_log_ppl": 0.006506760370142213,
+          "ppl_ratio_after_before": 1.006527975323979,
+          "bpb_before_aligned": 0.8976547775803839,
+          "bpb_after_aligned": 0.8999374228983827,
+          "clusters": 109,
+          "delta_log_ppl_ci95": [
+            0.005348669622234733,
+            0.0075722066154591105
+          ]
+        }
+      },
+      "token_weighted": {
+        "documents": 267,
+        "tokens": 300932,
+        "aligned_bytes": 1406228,
+        "aligned_documents": 266,
+        "log_ppl_before": 2.8127671997988886,
+        "log_ppl_after": 2.82480451670999,
+        "ppl_before": 16.655944834191402,
+        "ppl_after": 16.85764927522917,
+        "delta_log_ppl": 0.01203731691110168,
+        "ppl_ratio_after_before": 1.0121100569824002,
+        "bpb_before_aligned": 0.8642373126895325,
+        "bpb_after_aligned": 0.8679331583725943,
+        "delta_log_ppl_ci95": [
+          0.011412663539230108,
+          0.012661892635117408
+        ]
+      },
+      "domain_balanced": {
+        "delta_log_ppl": 0.010074162330514004,
+        "delta_log_ppl_ci95": [
+          0.009397790628373627,
+          0.010729284877409208
+        ]
+      }
+    },
+    "within_rope_yarn_rl_minus_mid": {
+      "before": "mid_2_47684",
+      "after": "rl_math1",
+      "protocol": {
+        "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+        "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+        "context": 1024,
+        "stride": 512,
+        "precision": "bfloat16"
+      },
+      "bootstrap": {
+        "draws": 10000,
+        "seed": 42,
+        "resampling_unit": "source_cluster_within_domain"
+      },
+      "domains": {
+        "open_news": {
+          "documents": 158,
+          "tokens": 233268,
+          "aligned_bytes": 1127963,
+          "aligned_documents": 157,
+          "log_ppl_before": 2.6532150089371784,
+          "log_ppl_after": 2.6522285623094324,
+          "ppl_before": 14.199617234644352,
+          "ppl_after": 14.185616976496949,
+          "delta_log_ppl": -0.0009864466277460242,
+          "ppl_ratio_after_before": 0.9990140397507867,
+          "bpb_before_aligned": 0.7868772800224146,
+          "bpb_after_aligned": 0.7865846765578058,
+          "clusters": 158,
+          "delta_log_ppl_ci95": [
+            -0.0013906507291489758,
+            -0.0005798333147551284
+          ]
+        },
+        "wikipedia_english": {
+          "documents": 109,
+          "tokens": 67664,
+          "aligned_bytes": 278265,
+          "aligned_documents": 109,
+          "log_ppl_before": 2.3761622684733132,
+          "log_ppl_after": 2.375404566646214,
+          "ppl_before": 10.763516014172696,
+          "ppl_after": 10.755363567374697,
+          "delta_log_ppl": -0.0007577018270990927,
+          "ppl_ratio_after_before": 0.999242585156443,
+          "bpb_before_aligned": 0.8335846670833401,
+          "bpb_after_aligned": 0.8333188566908131,
+          "clusters": 109,
+          "delta_log_ppl_ci95": [
+            -0.0014277538669702672,
+            -8.211772795486671e-05
+          ]
+        }
+      },
+      "token_weighted": {
+        "documents": 267,
+        "tokens": 300932,
+        "aligned_bytes": 1406228,
+        "aligned_documents": 266,
+        "log_ppl_before": 2.59092021599144,
+        "log_ppl_after": 2.5899852022062992,
+        "ppl_before": 13.34204351772729,
+        "ppl_after": 13.329574353444945,
+        "delta_log_ppl": -0.0009350137851404722,
+        "ppl_ratio_after_before": 0.9990654232040411,
+        "bpb_before_aligned": 0.7961197578144288,
+        "bpb_after_aligned": 0.7958324561744194,
+        "delta_log_ppl_ci95": [
+          -0.0012862370819779318,
+          -0.0005839760237252624
+        ]
+      },
+      "domain_balanced": {
+        "delta_log_ppl": -0.0008720742274225585,
+        "delta_log_ppl_ci95": [
+          -0.0012673112118982274,
+          -0.0004763887469281916
+        ]
+      }
+    },
+    "within_weight_mid_yarn_minus_default": {
+      "before": "mid_2_47684",
+      "after": "mid_2_47684",
+      "protocol": {
+        "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+        "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+        "context": 1024,
+        "stride": 512,
+        "precision": "bfloat16"
+      },
+      "bootstrap": {
+        "draws": 10000,
+        "seed": 42,
+        "resampling_unit": "source_cluster_within_domain"
+      },
+      "domains": {
+        "open_news": {
+          "documents": 158,
+          "tokens": 233268,
+          "aligned_bytes": 1127963,
+          "aligned_documents": 157,
+          "log_ppl_before": 2.8864364679624597,
+          "log_ppl_after": 2.6532150089371784,
+          "ppl_before": 17.929303977103118,
+          "ppl_after": 14.199617234644352,
+          "delta_log_ppl": -0.23322145902528124,
+          "ppl_ratio_after_before": 0.7919781633898438,
+          "bpb_before_aligned": 0.855993326966727,
+          "bpb_after_aligned": 0.7868772800224146,
+          "clusters": 158,
+          "delta_log_ppl_ci95": [
+            -0.24200271871972245,
+            -0.224769915587919
+          ]
+        },
+        "wikipedia_english": {
+          "documents": 109,
+          "tokens": 67664,
+          "aligned_bytes": 278265,
+          "aligned_documents": 109,
+          "log_ppl_before": 2.558796360859721,
+          "log_ppl_after": 2.3761622684733132,
+          "ppl_before": 12.920256626116634,
+          "ppl_after": 10.763516014172696,
+          "delta_log_ppl": -0.18263409238640765,
+          "ppl_ratio_after_before": 0.833072927701423,
+          "bpb_before_aligned": 0.8976547775803839,
+          "bpb_after_aligned": 0.8335846670833401,
+          "clusters": 109,
+          "delta_log_ppl_ci95": [
+            -0.19847651716830342,
+            -0.16800818641886917
+          ]
+        }
+      },
+      "token_weighted": {
+        "documents": 267,
+        "tokens": 300932,
+        "aligned_bytes": 1406228,
+        "aligned_documents": 266,
+        "log_ppl_before": 2.8127671997988886,
+        "log_ppl_after": 2.59092021599144,
+        "ppl_before": 16.655944834191402,
+        "ppl_after": 13.34204351772729,
+        "delta_log_ppl": -0.22184698380744883,
+        "ppl_ratio_after_before": 0.8010379267310419,
+        "bpb_before_aligned": 0.8642373126895325,
+        "bpb_after_aligned": 0.7961197578144288,
+        "delta_log_ppl_ci95": [
+          -0.22928980838640745,
+          -0.21460178673626087
+        ]
+      },
+      "domain_balanced": {
+        "delta_log_ppl": -0.20792777570584445,
+        "delta_log_ppl_ci95": [
+          -0.21682020906562866,
+          -0.19926279372048167
+        ]
+      }
+    },
+    "within_weight_rl_yarn_minus_default": {
+      "before": "rl_math1",
+      "after": "rl_math1",
+      "protocol": {
+        "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+        "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+        "context": 1024,
+        "stride": 512,
+        "precision": "bfloat16"
+      },
+      "bootstrap": {
+        "draws": 10000,
+        "seed": 42,
+        "resampling_unit": "source_cluster_within_domain"
+      },
+      "domains": {
+        "open_news": {
+          "documents": 158,
+          "tokens": 233268,
+          "aligned_bytes": 1127963,
+          "aligned_documents": 157,
+          "log_ppl_before": 2.900078032253345,
+          "log_ppl_after": 2.6522285623094324,
+          "ppl_before": 18.17556359429178,
+          "ppl_after": 14.185616976496949,
+          "delta_log_ppl": -0.24784946994391305,
+          "ppl_ratio_after_before": 0.7804774197457117,
+          "bpb_before_aligned": 0.8600378048297311,
+          "bpb_after_aligned": 0.7865846765578058,
+          "clusters": 158,
+          "delta_log_ppl_ci95": [
+            -0.25694111672844877,
+            -0.23912244205726715
+          ]
+        },
+        "wikipedia_english": {
+          "documents": 109,
+          "tokens": 67664,
+          "aligned_bytes": 278265,
+          "aligned_documents": 109,
+          "log_ppl_before": 2.565303121229863,
+          "log_ppl_after": 2.375404566646214,
+          "ppl_before": 13.0045997425514,
+          "ppl_after": 10.755363567374697,
+          "delta_log_ppl": -0.18989855458364896,
+          "ppl_ratio_after_before": 0.827043029412344,
+          "bpb_before_aligned": 0.8999374228983827,
+          "bpb_after_aligned": 0.8333188566908131,
+          "clusters": 109,
+          "delta_log_ppl_ci95": [
+            -0.20630796707329516,
+            -0.1745943632579985
+          ]
+        }
+      },
+      "token_weighted": {
+        "documents": 267,
+        "tokens": 300932,
+        "aligned_bytes": 1406228,
+        "aligned_documents": 266,
+        "log_ppl_before": 2.82480451670999,
+        "log_ppl_after": 2.5899852022062992,
+        "ppl_before": 16.85764927522917,
+        "ppl_after": 13.329574353444945,
+        "delta_log_ppl": -0.23481931450369098,
+        "ppl_ratio_after_before": 0.790713707220827,
+        "bpb_before_aligned": 0.8679331583725943,
+        "bpb_after_aligned": 0.7958324561744194,
+        "delta_log_ppl_ci95": [
+          -0.24252728734928197,
+          -0.22734433159812883
+        ]
+      },
+      "domain_balanced": {
+        "delta_log_ppl": -0.218874012263781,
+        "delta_log_ppl_ci95": [
+          -0.22801555602582713,
+          -0.2098265863470699
+        ]
+      }
+    },
+    "interaction_rl_yarn_minus_default": {
+      "domain_balanced": {
+        "interaction_delta_log_ppl": -0.010946236557936563,
+        "ci95": [
+          -0.011562420439455332,
+          -0.010302084198200986
+        ]
+      },
+      "token_weighted": {
+        "interaction_delta_log_ppl": -0.012972330696242151,
+        "ci95": [
+          -0.013583727827740493,
+          -0.012342677978508377
+        ]
+      },
+      "domains": {
+        "wikipedia_english": {
+          "interaction_delta_log_ppl": -0.007264462197241306,
+          "ci95": [
+            -0.008284604778339937,
+            -0.006193216297457221
+          ]
+        },
+        "open_news": {
+          "interaction_delta_log_ppl": -0.014628010918631819,
+          "ci95": [
+            -0.015345790839036965,
+            -0.013905985130642475
+          ]
+        }
+      }
+    }
+  },
+  "open_news_subgroup_sensitivity": {
+    "global_voices_only": {
+      "native": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 87,
+            "tokens": 156015,
+            "aligned_bytes": 740204,
+            "aligned_documents": 86,
+            "log_ppl_before": 2.888063657506515,
+            "log_ppl_after": 2.645777814432516,
+            "ppl_before": 17.958502102066237,
+            "ppl_after": 14.094403651283358,
+            "delta_log_ppl": -0.24228584307399892,
+            "ppl_ratio_after_before": 0.7848318067497239,
+            "bpb_before_aligned": 0.8702931004082973,
+            "bpb_after_aligned": 0.7973327717638601,
+            "clusters": 87,
+            "delta_log_ppl_ci95": [
+              -0.25356482177593503,
+              -0.23114293315687276
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 87,
+          "tokens": 156015,
+          "aligned_bytes": 740204,
+          "aligned_documents": 86,
+          "log_ppl_before": 2.888063657506515,
+          "log_ppl_after": 2.645777814432516,
+          "ppl_before": 17.958502102066237,
+          "ppl_after": 14.094403651283358,
+          "delta_log_ppl": -0.24228584307399892,
+          "ppl_ratio_after_before": 0.7848318067497239,
+          "bpb_before_aligned": 0.8702931004082973,
+          "bpb_after_aligned": 0.7973327717638601,
+          "delta_log_ppl_ci95": [
+            -0.25356482177593503,
+            -0.23114293315687276
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.24228584307399892,
+          "delta_log_ppl_ci95": [
+            -0.25356482177593503,
+            -0.23114293315687276
+          ]
+        }
+      },
+      "fixed_rl_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 87,
+            "tokens": 156015,
+            "aligned_bytes": 740204,
+            "aligned_documents": 86,
+            "log_ppl_before": 2.6467639558900493,
+            "log_ppl_after": 2.645777814432516,
+            "ppl_before": 14.10830958252382,
+            "ppl_after": 14.094403651283358,
+            "delta_log_ppl": -0.0009861414575333802,
+            "ppl_ratio_after_before": 0.9990143446201601,
+            "bpb_before_aligned": 0.7976300347223237,
+            "bpb_after_aligned": 0.7973327717638601,
+            "clusters": 87,
+            "delta_log_ppl_ci95": [
+              -0.0015174237894874459,
+              -0.0004471808776117014
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 87,
+          "tokens": 156015,
+          "aligned_bytes": 740204,
+          "aligned_documents": 86,
+          "log_ppl_before": 2.6467639558900493,
+          "log_ppl_after": 2.645777814432516,
+          "ppl_before": 14.10830958252382,
+          "ppl_after": 14.094403651283358,
+          "delta_log_ppl": -0.0009861414575333802,
+          "ppl_ratio_after_before": 0.9990143446201601,
+          "bpb_before_aligned": 0.7976300347223237,
+          "bpb_after_aligned": 0.7973327717638601,
+          "delta_log_ppl_ci95": [
+            -0.0015174237894874459,
+            -0.0004471808776117014
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.0009861414575333802,
+          "delta_log_ppl_ci95": [
+            -0.0015174237894874459,
+            -0.0004471808776117014
+          ]
+        }
+      },
+      "fixed_mid_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 87,
+            "tokens": 156015,
+            "aligned_bytes": 740204,
+            "aligned_documents": 86,
+            "log_ppl_before": 2.888063657506515,
+            "log_ppl_after": 2.9021739817535184,
+            "ppl_before": 17.958502102066237,
+            "ppl_after": 18.213698608293768,
+            "delta_log_ppl": 0.01411032424700343,
+            "ppl_ratio_after_before": 1.014210344759108,
+            "bpb_before_aligned": 0.8702931004082973,
+            "bpb_after_aligned": 0.8745448257795048,
+            "clusters": 87,
+            "delta_log_ppl_ci95": [
+              0.013210964353036836,
+              0.014998727501990076
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 87,
+          "tokens": 156015,
+          "aligned_bytes": 740204,
+          "aligned_documents": 86,
+          "log_ppl_before": 2.888063657506515,
+          "log_ppl_after": 2.9021739817535184,
+          "ppl_before": 17.958502102066237,
+          "ppl_after": 18.213698608293768,
+          "delta_log_ppl": 0.01411032424700343,
+          "ppl_ratio_after_before": 1.014210344759108,
+          "bpb_before_aligned": 0.8702931004082973,
+          "bpb_after_aligned": 0.8745448257795048,
+          "delta_log_ppl_ci95": [
+            0.013210964353036836,
+            0.014998727501990076
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.01411032424700343,
+          "delta_log_ppl_ci95": [
+            0.013210964353036836,
+            0.014998727501990076
+          ]
+        }
+      }
+    },
+    "eff_deeplinks_only": {
+      "native": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 71,
+            "tokens": 77253,
+            "aligned_bytes": 387759,
+            "aligned_documents": 71,
+            "log_ppl_before": 2.883150304619731,
+            "log_ppl_after": 2.6652560619536803,
+            "ppl_before": 17.870482057764637,
+            "ppl_after": 14.371629102304961,
+            "delta_log_ppl": -0.21789424266605076,
+            "ppl_ratio_after_before": 0.8042104883265058,
+            "bpb_before_aligned": 0.828696089505974,
+            "bpb_after_aligned": 0.7660673370146821,
+            "clusters": 71,
+            "delta_log_ppl_ci95": [
+              -0.22920504348461607,
+              -0.2072535766915996
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 71,
+          "tokens": 77253,
+          "aligned_bytes": 387759,
+          "aligned_documents": 71,
+          "log_ppl_before": 2.883150304619731,
+          "log_ppl_after": 2.6652560619536803,
+          "ppl_before": 17.870482057764637,
+          "ppl_after": 14.371629102304961,
+          "delta_log_ppl": -0.21789424266605076,
+          "ppl_ratio_after_before": 0.8042104883265058,
+          "bpb_before_aligned": 0.828696089505974,
+          "bpb_after_aligned": 0.7660673370146821,
+          "delta_log_ppl_ci95": [
+            -0.22920504348461607,
+            -0.2072535766915996
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.21789424266605076,
+          "delta_log_ppl_ci95": [
+            -0.22920504348461607,
+            -0.2072535766915996
+          ]
+        }
+      },
+      "fixed_rl_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 71,
+            "tokens": 77253,
+            "aligned_bytes": 387759,
+            "aligned_documents": 71,
+            "log_ppl_before": 2.666243124882809,
+            "log_ppl_after": 2.6652560619536803,
+            "ppl_before": 14.385821808017552,
+            "ppl_after": 14.371629102304961,
+            "delta_log_ppl": -0.0009870629291288267,
+            "ppl_ratio_after_before": 0.9990134240572422,
+            "bpb_before_aligned": 0.7663510458411539,
+            "bpb_after_aligned": 0.7660673370146821,
+            "clusters": 71,
+            "delta_log_ppl_ci95": [
+              -0.00159979659654849,
+              -0.00037208728019174654
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 71,
+          "tokens": 77253,
+          "aligned_bytes": 387759,
+          "aligned_documents": 71,
+          "log_ppl_before": 2.666243124882809,
+          "log_ppl_after": 2.6652560619536803,
+          "ppl_before": 14.385821808017552,
+          "ppl_after": 14.371629102304961,
+          "delta_log_ppl": -0.0009870629291288267,
+          "ppl_ratio_after_before": 0.9990134240572422,
+          "bpb_before_aligned": 0.7663510458411539,
+          "bpb_after_aligned": 0.7660673370146821,
+          "delta_log_ppl_ci95": [
+            -0.00159979659654849,
+            -0.00037208728019174654
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.0009870629291288267,
+          "delta_log_ppl_ci95": [
+            -0.00159979659654849,
+            -0.00037208728019174654
+          ]
+        }
+      },
+      "fixed_mid_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 71,
+            "tokens": 77253,
+            "aligned_bytes": 387759,
+            "aligned_documents": 71,
+            "log_ppl_before": 2.883150304619731,
+            "log_ppl_after": 2.895845192606089,
+            "ppl_before": 17.870482057764637,
+            "ppl_after": 18.098791943767697,
+            "delta_log_ppl": 0.012694887986357907,
+            "ppl_ratio_after_before": 1.0127758101468705,
+            "bpb_before_aligned": 0.828696089505974,
+            "bpb_after_aligned": 0.8323449468042405,
+            "clusters": 71,
+            "delta_log_ppl_ci95": [
+              0.011374270167164828,
+              0.0140162814862058
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 71,
+          "tokens": 77253,
+          "aligned_bytes": 387759,
+          "aligned_documents": 71,
+          "log_ppl_before": 2.883150304619731,
+          "log_ppl_after": 2.895845192606089,
+          "ppl_before": 17.870482057764637,
+          "ppl_after": 18.098791943767697,
+          "delta_log_ppl": 0.012694887986357907,
+          "ppl_ratio_after_before": 1.0127758101468705,
+          "bpb_before_aligned": 0.828696089505974,
+          "bpb_after_aligned": 0.8323449468042405,
+          "delta_log_ppl_ci95": [
+            0.011374270167164828,
+            0.0140162814862058
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.012694887986357907,
+          "delta_log_ppl_ci95": [
+            0.011374270167164828,
+            0.0140162814862058
+          ]
+        }
+      }
+    },
+    "wiki_plus_global_voices": {
+      "native": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 87,
+            "tokens": 156015,
+            "aligned_bytes": 740204,
+            "aligned_documents": 86,
+            "log_ppl_before": 2.888063657506515,
+            "log_ppl_after": 2.645777814432516,
+            "ppl_before": 17.958502102066237,
+            "ppl_after": 14.094403651283358,
+            "delta_log_ppl": -0.24228584307399892,
+            "ppl_ratio_after_before": 0.7848318067497239,
+            "bpb_before_aligned": 0.8702931004082973,
+            "bpb_after_aligned": 0.7973327717638601,
+            "clusters": 87,
+            "delta_log_ppl_ci95": [
+              -0.2537012589052901,
+              -0.23125724603688158
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.558796360859721,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 12.920256626116634,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": -0.18339179421350674,
+            "ppl_ratio_after_before": 0.8324419459002166,
+            "bpb_before_aligned": 0.8976547775803839,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              -0.19922583599177104,
+              -0.16883736550483977
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 196,
+          "tokens": 223679,
+          "aligned_bytes": 1018469,
+          "aligned_documents": 195,
+          "log_ppl_before": 2.7884586773326556,
+          "log_ppl_after": 2.563988574324091,
+          "ppl_before": 16.255944826198746,
+          "ppl_after": 12.987515817469587,
+          "delta_log_ppl": -0.22447010300856432,
+          "ppl_ratio_after_before": 0.7989394622291273,
+          "bpb_before_aligned": 0.877768828288371,
+          "bpb_after_aligned": 0.8071648510143808,
+          "delta_log_ppl_ci95": [
+            -0.23336150079442528,
+            -0.21591393607891712
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.21283881864375281,
+          "delta_log_ppl_ci95": [
+            -0.22235085554830514,
+            -0.20364321807931168
+          ]
+        }
+      },
+      "fixed_rl_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 87,
+            "tokens": 156015,
+            "aligned_bytes": 740204,
+            "aligned_documents": 86,
+            "log_ppl_before": 2.6467639558900493,
+            "log_ppl_after": 2.645777814432516,
+            "ppl_before": 14.10830958252382,
+            "ppl_after": 14.094403651283358,
+            "delta_log_ppl": -0.0009861414575333802,
+            "ppl_ratio_after_before": 0.9990143446201601,
+            "bpb_before_aligned": 0.7976300347223237,
+            "bpb_after_aligned": 0.7973327717638601,
+            "clusters": 87,
+            "delta_log_ppl_ci95": [
+              -0.0015246757712908184,
+              -0.000446109744370686
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.3761622684733132,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 10.763516014172696,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": -0.0007577018270990927,
+            "ppl_ratio_after_before": 0.999242585156443,
+            "bpb_before_aligned": 0.8335846670833401,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              -0.0014261178077887855,
+              -8.977006687410885e-05
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 196,
+          "tokens": 223679,
+          "aligned_bytes": 1018469,
+          "aligned_documents": 195,
+          "log_ppl_before": 2.5649056116674536,
+          "log_ppl_after": 2.563988574324091,
+          "ppl_before": 12.999431317115752,
+          "ppl_after": 12.987515817469587,
+          "delta_log_ppl": -0.0009170373433621544,
+          "ppl_ratio_after_before": 0.9990833830068803,
+          "bpb_before_aligned": 0.8074535205367552,
+          "bpb_after_aligned": 0.8071648510143808,
+          "delta_log_ppl_ci95": [
+            -0.001346199180439887,
+            -0.0004799886364183143
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.0008719216423162364,
+          "delta_log_ppl_ci95": [
+            -0.0013083377844404101,
+            -0.00044100215488617275
+          ]
+        }
+      },
+      "fixed_mid_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 87,
+            "tokens": 156015,
+            "aligned_bytes": 740204,
+            "aligned_documents": 86,
+            "log_ppl_before": 2.888063657506515,
+            "log_ppl_after": 2.9021739817535184,
+            "ppl_before": 17.958502102066237,
+            "ppl_after": 18.213698608293768,
+            "delta_log_ppl": 0.01411032424700343,
+            "ppl_ratio_after_before": 1.014210344759108,
+            "bpb_before_aligned": 0.8702931004082973,
+            "bpb_after_aligned": 0.8745448257795048,
+            "clusters": 87,
+            "delta_log_ppl_ci95": [
+              0.013211178487548037,
+              0.015014391246313027
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.558796360859721,
+            "log_ppl_after": 2.565303121229863,
+            "ppl_before": 12.920256626116634,
+            "ppl_after": 13.0045997425514,
+            "delta_log_ppl": 0.006506760370142213,
+            "ppl_ratio_after_before": 1.006527975323979,
+            "bpb_before_aligned": 0.8976547775803839,
+            "bpb_after_aligned": 0.8999374228983827,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.005380652047417014,
+              0.00758788819107429
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 196,
+          "tokens": 223679,
+          "aligned_bytes": 1018469,
+          "aligned_documents": 195,
+          "log_ppl_before": 2.7884586773326556,
+          "log_ppl_after": 2.8002688860294107,
+          "ppl_before": 16.255944826198746,
+          "ppl_after": 16.449069101397164,
+          "delta_log_ppl": 0.011810208696755364,
+          "ppl_ratio_after_before": 1.0118802245740388,
+          "bpb_before_aligned": 0.877768828288371,
+          "bpb_after_aligned": 0.8814825637344986,
+          "delta_log_ppl_ci95": [
+            0.01110201023140771,
+            0.01251065646893579
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.010308542308572822,
+          "delta_log_ppl_ci95": [
+            0.009594887616447705,
+            0.011010686133928794
+          ]
+        }
+      }
+    },
+    "wiki_plus_eff_deeplinks": {
+      "native": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 71,
+            "tokens": 77253,
+            "aligned_bytes": 387759,
+            "aligned_documents": 71,
+            "log_ppl_before": 2.883150304619731,
+            "log_ppl_after": 2.6652560619536803,
+            "ppl_before": 17.870482057764637,
+            "ppl_after": 14.371629102304961,
+            "delta_log_ppl": -0.21789424266605076,
+            "ppl_ratio_after_before": 0.8042104883265058,
+            "bpb_before_aligned": 0.828696089505974,
+            "bpb_after_aligned": 0.7660673370146821,
+            "clusters": 71,
+            "delta_log_ppl_ci95": [
+              -0.2290931922460632,
+              -0.20714045001667727
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.558796360859721,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 12.920256626116634,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": -0.18339179421350674,
+            "ppl_ratio_after_before": 0.8324419459002166,
+            "bpb_before_aligned": 0.8976547775803839,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              -0.19890580791100615,
+              -0.16898407526262166
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 180,
+          "tokens": 144917,
+          "aligned_bytes": 666024,
+          "aligned_documents": 180,
+          "log_ppl_before": 2.7317044062739377,
+          "log_ppl_after": 2.529919893122664,
+          "ppl_before": 15.359042772423976,
+          "ppl_after": 12.552500554769553,
+          "delta_log_ppl": -0.20178451315127377,
+          "ppl_ratio_after_before": 0.8172710201254625,
+          "bpb_before_aligned": 0.8575070472748018,
+          "bpb_after_aligned": 0.7941650393837839,
+          "delta_log_ppl_ci95": [
+            -0.2108993495304619,
+            -0.19275480499539416
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.20064301843977875,
+          "delta_log_ppl_ci95": [
+            -0.2102849481764168,
+            -0.19121443268078617
+          ]
+        }
+      },
+      "fixed_rl_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 71,
+            "tokens": 77253,
+            "aligned_bytes": 387759,
+            "aligned_documents": 71,
+            "log_ppl_before": 2.666243124882809,
+            "log_ppl_after": 2.6652560619536803,
+            "ppl_before": 14.385821808017552,
+            "ppl_after": 14.371629102304961,
+            "delta_log_ppl": -0.0009870629291288267,
+            "ppl_ratio_after_before": 0.9990134240572422,
+            "bpb_before_aligned": 0.7663510458411539,
+            "bpb_after_aligned": 0.7660673370146821,
+            "clusters": 71,
+            "delta_log_ppl_ci95": [
+              -0.0015913515239618918,
+              -0.00037017507911624766
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.3761622684733132,
+            "log_ppl_after": 2.375404566646214,
+            "ppl_before": 10.763516014172696,
+            "ppl_after": 10.755363567374697,
+            "delta_log_ppl": -0.0007577018270990927,
+            "ppl_ratio_after_before": 0.999242585156443,
+            "bpb_before_aligned": 0.8335846670833401,
+            "bpb_after_aligned": 0.8333188566908131,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              -0.0014517104488503778,
+              -8.642312560564323e-05
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 180,
+          "tokens": 144917,
+          "aligned_bytes": 666024,
+          "aligned_documents": 180,
+          "log_ppl_before": 2.530799863787892,
+          "log_ppl_after": 2.529919893122664,
+          "ppl_before": 12.563551248463058,
+          "ppl_after": 12.552500554769553,
+          "delta_log_ppl": -0.0008799706652278357,
+          "ppl_ratio_after_before": 0.9991204163954157,
+          "bpb_before_aligned": 0.7944412702399097,
+          "bpb_after_aligned": 0.7941650393837839,
+          "delta_log_ppl_ci95": [
+            -0.0013410051769502688,
+            -0.0004254516042707122
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": -0.0008723823781139597,
+          "delta_log_ppl_ci95": [
+            -0.0013384482751050782,
+            -0.00042096795016680945
+          ]
+        }
+      },
+      "fixed_mid_rope": {
+        "before": "mid_2_47684",
+        "after": "rl_math1",
+        "protocol": {
+          "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+          "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+          "context": 1024,
+          "stride": 512,
+          "precision": "bfloat16"
+        },
+        "bootstrap": {
+          "draws": 10000,
+          "seed": 42,
+          "resampling_unit": "source_cluster_within_domain"
+        },
+        "domains": {
+          "open_news": {
+            "documents": 71,
+            "tokens": 77253,
+            "aligned_bytes": 387759,
+            "aligned_documents": 71,
+            "log_ppl_before": 2.883150304619731,
+            "log_ppl_after": 2.895845192606089,
+            "ppl_before": 17.870482057764637,
+            "ppl_after": 18.098791943767697,
+            "delta_log_ppl": 0.012694887986357907,
+            "ppl_ratio_after_before": 1.0127758101468705,
+            "bpb_before_aligned": 0.828696089505974,
+            "bpb_after_aligned": 0.8323449468042405,
+            "clusters": 71,
+            "delta_log_ppl_ci95": [
+              0.01137239334041199,
+              0.014022036828151042
+            ]
+          },
+          "wikipedia_english": {
+            "documents": 109,
+            "tokens": 67664,
+            "aligned_bytes": 278265,
+            "aligned_documents": 109,
+            "log_ppl_before": 2.558796360859721,
+            "log_ppl_after": 2.565303121229863,
+            "ppl_before": 12.920256626116634,
+            "ppl_after": 13.0045997425514,
+            "delta_log_ppl": 0.006506760370142213,
+            "ppl_ratio_after_before": 1.006527975323979,
+            "bpb_before_aligned": 0.8976547775803839,
+            "bpb_after_aligned": 0.8999374228983827,
+            "clusters": 109,
+            "delta_log_ppl_ci95": [
+              0.005376295626347142,
+              0.0075961055625790785
+            ]
+          }
+        },
+        "token_weighted": {
+          "documents": 180,
+          "tokens": 144917,
+          "aligned_bytes": 666024,
+          "aligned_documents": 180,
+          "log_ppl_before": 2.7317044062739377,
+          "log_ppl_after": 2.741509961283325,
+          "ppl_before": 15.359042772423976,
+          "ppl_after": 15.510387508152302,
+          "delta_log_ppl": 0.009805555009387512,
+          "ppl_ratio_after_before": 1.0098537869820936,
+          "bpb_before_aligned": 0.8575070472748018,
+          "bpb_after_aligned": 0.8605851008532487,
+          "delta_log_ppl_ci95": [
+            0.008894531292752132,
+            0.01067228627258988
+          ]
+        },
+        "domain_balanced": {
+          "delta_log_ppl": 0.00960082417825006,
+          "delta_log_ppl_ci95": [
+            0.00871209816935379,
+            0.010462097857152856
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "kind": "verified_synthetic_phase1_session",
+  "drive_relative_path": "artifacts/phase1/sessions/20261201T173317.812950Z",
+  "completed_exit_status": 0,
+  "session": {
+    "gpu": "NVIDIA L4",
+    "torch": "2.14.1+cu130",
+    "precision": "bfloat16",
+    "primary_status": "awaiting_frozen_corpus",
+    "validated_configurations": 4,
+    "reasoning_pilot_problems_per_checkpoint": 16,
+    "reasoning_pilot_prompt_modes": [
+      "direct",
+      "brief_reasoning"
+    ]
+  },
+  "reasoning_seed": 681940,
+  "raw_artifact_sha256": {
+    "complete.json": "5104464a86e4c47dfd31ffb8a0d0dd85215588d945c547060b001b3aa2e5de4f",
+    "mid_2_47684__rope_mid_2_47684/reasoning_pilot.json": "4cf8e63707db13b6f0750415a006ba59acc1b6e804e9d55dc71773b49ecf5f38",
+    "mid_2_47684__rope_mid_2_47684/resources.json": "3d3a6248cb8cd7874e637cc3644ffd66d4283f83bdb7a0ff0728c44ea8fb27df",
+    "mid_2_47684__rope_mid_2_47684/window_validation.json": "129e8c2804cf590b4f2fc58121b7ee8f58fbb3eaa57469dd876717991430e4ce",
+    "mid_2_47684__rope_rl_math1/resources.json": "3d944adea73f6efed53ab61e1c6b927cacbf4e598e6b757363cd88b0d3cd77b6",
+    "mid_2_47684__rope_rl_math1/window_validation.json": "03aecf9663dded8dd60af4b27fa2e8b321ff67ac2b671261ba1220896e54fff4",
+    "reasoning_problems.json": "03f53d91b036134ee822ecf12c4377a0a77056ad16c1bb1cb624e2bfbf79a93c",
+    "rl_math1__rope_mid_2_47684/resources.json": "5beb6ed804a8d46de89f5dbb1acdfb1e03f3383f26ee3be37f41d0052c1e6b38",
+    "rl_math1__rope_mid_2_47684/window_validation.json": "0423dad50bc544dc3dc971e04b2e8b7c78d85960e7197199b0812e00481d4c9d",
+    "rl_math1__rope_rl_math1/reasoning_pilot.json": "9964eea611ecee32af470034e4a008eccee17b1051db36b232b8e3ae34bd01a4",
+    "rl_math1__rope_rl_math1/resources.json": "0766bdf53e646c5df1f5f7cb96a26b32f8f7d232acc9f0f5b1b66ef7fe696490",
+    "rl_math1__rope_rl_math1/window_validation.json": "9598d4d775a511795f3879bf85b4d8d7c496c71c6d75198c72f6e501b5a4041d"
+  },
+  "log_sha256": "a48900742a79b955ed36289d8fa4546238fd3dca049bd39f8fa1ccd64e8aafb4",
+  "configurations": [
+    {
+      "checkpoint": "mid_2_47684",
+      "revision": "7bf45b3582c2e0348c2cde47d5366588c357e771",
+      "rope_from": "mid_2_47684",
+      "rope_parameters": {
+        "rope_theta": 1000000.0,
+        "rope_type": "default"
+      },
+      "rotary_frequencies_sha256": "6d1e10125bd0468a7cf91c6175a3af31c1bffca24592cf5630f0f8402a8746e3",
+      "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+      "synthetic_text_sha256": "86db309476079b2435005adea70f1c8392fbc167edfdfe9e0170df1f8cf34420",
+      "checks": [
+        {
+          "context": 512,
+          "stride": 256,
+          "scored_tokens": 1399,
+          "nll_sum": 109.62599448487163,
+          "native_nll_sum": 109.62599643715657,
+          "absolute_difference": 1.952284947037697e-06
+        },
+        {
+          "context": 1024,
+          "stride": 512,
+          "scored_tokens": 1399,
+          "nll_sum": 109.43517976999283,
+          "native_nll_sum": 109.43517635099124,
+          "absolute_difference": 3.4190015867352486e-06
+        }
+      ],
+      "reasoning_pilot": {
+        "direct": {
+          "completions": 16,
+          "valid_format": 0,
+          "exact_answers": 0,
+          "reached_token_cap": 16
+        },
+        "brief_reasoning": {
+          "completions": 16,
+          "valid_format": 0,
+          "exact_answers": 0,
+          "reached_token_cap": 16
+        }
+      },
+      "resources": {
+        "elapsed_seconds_including_loading": 143.404780004,
+        "cuda_peak_allocated_bytes": 2960988160,
+        "cuda_peak_reserved_bytes": 3202351104
+      }
+    },
+    {
+      "checkpoint": "mid_2_47684",
+      "revision": "7bf45b3582c2e0348c2cde47d5366588c357e771",
+      "rope_from": "rl_math1",
+      "rope_parameters": {
+        "attention_factor": 1.2772588722239782,
+        "beta_fast": 128.0,
+        "beta_slow": 4.0,
+        "factor": 16.0,
+        "original_max_position_embeddings": 8192,
+        "rope_theta": 1000000.0,
+        "rope_type": "yarn",
+        "truncate": true
+      },
+      "rotary_frequencies_sha256": "33b38e9fa7577cf12790b16739db391a80043bf51d15e14785863f66657b781e",
+      "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+      "synthetic_text_sha256": "86db309476079b2435005adea70f1c8392fbc167edfdfe9e0170df1f8cf34420",
+      "checks": [
+        {
+          "context": 512,
+          "stride": 256,
+          "scored_tokens": 1399,
+          "nll_sum": 116.49369966983795,
+          "native_nll_sum": 116.49370211735368,
+          "absolute_difference": 2.4475157260894775e-06
+        },
+        {
+          "context": 1024,
+          "stride": 512,
+          "scored_tokens": 1399,
+          "nll_sum": 114.6448940038681,
+          "native_nll_sum": 114.64489542786032,
+          "absolute_difference": 1.4239922165870667e-06
+        }
+      ],
+      "resources": {
+        "elapsed_seconds_including_loading": 7.647195021000016,
+        "cuda_peak_allocated_bytes": 2960988160,
+        "cuda_peak_reserved_bytes": 3208642560
+      }
+    },
+    {
+      "checkpoint": "rl_math1",
+      "revision": "f7c200ee6b26e20123b028b64bd5c95021403395",
+      "rope_from": "mid_2_47684",
+      "rope_parameters": {
+        "rope_theta": 1000000.0,
+        "rope_type": "default"
+      },
+      "rotary_frequencies_sha256": "6d1e10125bd0468a7cf91c6175a3af31c1bffca24592cf5630f0f8402a8746e3",
+      "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+      "synthetic_text_sha256": "86db309476079b2435005adea70f1c8392fbc167edfdfe9e0170df1f8cf34420",
+      "checks": [
+        {
+          "context": 512,
+          "stride": 256,
+          "scored_tokens": 1399,
+          "nll_sum": 109.04260148853064,
+          "native_nll_sum": 109.0426019935403,
+          "absolute_difference": 5.050096660852432e-07
+        },
+        {
+          "context": 1024,
+          "stride": 512,
+          "scored_tokens": 1399,
+          "nll_sum": 109.03762296587229,
+          "native_nll_sum": 109.03762519452721,
+          "absolute_difference": 2.22865492105484e-06
+        }
+      ],
+      "resources": {
+        "elapsed_seconds_including_loading": 7.710547406999979,
+        "cuda_peak_allocated_bytes": 2960988160,
+        "cuda_peak_reserved_bytes": 3208642560
+      }
+    },
+    {
+      "checkpoint": "rl_math1",
+      "revision": "f7c200ee6b26e20123b028b64bd5c95021403395",
+      "rope_from": "rl_math1",
+      "rope_parameters": {
+        "attention_factor": 1.2772588722239782,
+        "beta_fast": 128.0,
+        "beta_slow": 4.0,
+        "factor": 16.0,
+        "original_max_position_embeddings": 8192,
+        "rope_theta": 1000000.0,
+        "rope_type": "yarn",
+        "truncate": true
+      },
+      "rotary_frequencies_sha256": "33b38e9fa7577cf12790b16739db391a80043bf51d15e14785863f66657b781e",
+      "tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+      "synthetic_text_sha256": "86db309476079b2435005adea70f1c8392fbc167edfdfe9e0170df1f8cf34420",
+      "checks": [
+        {
+          "context": 512,
+          "stride": 256,
+          "scored_tokens": 1399,
+          "nll_sum": 114.54441428184509,
+          "native_nll_sum": 114.54441179707646,
+          "absolute_difference": 2.4847686290740967e-06
+        },
+        {
+          "context": 1024,
+          "stride": 512,
+          "scored_tokens": 1399,
+          "nll_sum": 113.14073765277863,
+          "native_nll_sum": 113.1407370744273,
+          "absolute_difference": 5.783513188362122e-07
+        }
+      ],
+      "reasoning_pilot": {
+        "direct": {
+          "completions": 16,
+          "valid_format": 0,
+          "exact_answers": 0,
+          "reached_token_cap": 16
+        },
+        "brief_reasoning": {
+          "completions": 16,
+          "valid_format": 0,
+          "exact_answers": 0,
+          "reached_token_cap": 16
+        }
+      },
+      "resources": {
+        "elapsed_seconds_including_loading": 115.70385327900004,
+        "cuda_peak_allocated_bytes": 2960988160,
+        "cuda_peak_reserved_bytes": 3210739712
+      }
+    }
+  ]
+}

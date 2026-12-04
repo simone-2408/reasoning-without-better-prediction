@@ -1,0 +1,911 @@
+{
+  "observed_at_utc": "2026-12-01T17:41:34+00:00",
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "eligible_reported_unique_urls": 500,
+  "screen": "Earliest visible mainspace revision and creation-comment screen. Text originality needs separate checks.",
+  "sample_size": 140,
+  "counts": {
+    "first_revision_timestamp_matches": 44,
+    "revision_unavailable": 3,
+    "possible_reused_content": 2,
+    "not_a_verified_mainspace_creation": 2,
+    "lookup_error": 1,
+    "not_queried": 88
+  },
+  "sample": [
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Battle_of_Saveh",
+      "dataset_reported_date": "2026-10-14T15:39:40Z",
+      "verified_earliest_visible_revision": "2026-10-14T15:39:40Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380232792",
+      "page_id": 84506329,
+      "earliest_revision_id": 1380232792,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Stormy_Weather_(Stella_Parton_song)",
+      "dataset_reported_date": "2026-10-11T22:31:39Z",
+      "verified_earliest_visible_revision": "2026-10-11T22:31:39Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379781085",
+      "page_id": 84475472,
+      "earliest_revision_id": 1379781085,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Bernhard_Greuter",
+      "dataset_reported_date": "2026-10-13T18:55:39Z",
+      "verified_earliest_visible_revision": "2026-10-13T18:55:39Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380091451",
+      "page_id": 84493824,
+      "earliest_revision_id": 1380091451,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Canal_55_El_Líder",
+      "dataset_reported_date": "2026-10-16T22:56:29Z",
+      "verified_earliest_visible_revision": "2026-10-16T22:56:29Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380627863",
+      "page_id": 84531905,
+      "earliest_revision_id": 1380627863,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Tomasz_Kupka",
+      "dataset_reported_date": "2026-10-15T19:09:56Z",
+      "status": "revision_unavailable"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1934–35_Jersey_Reds_season",
+      "dataset_reported_date": "2026-10-09T23:36:11Z",
+      "verified_earliest_visible_revision": "2026-10-09T23:36:11Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379430094",
+      "page_id": 84462013,
+      "earliest_revision_id": 1379430094,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/List_of_government_schools_in_New_South_Wales_(B)",
+      "dataset_reported_date": "2026-10-13T21:04:36Z",
+      "verified_earliest_visible_revision": "2026-10-13T21:04:36Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380109350",
+      "page_id": 84494755,
+      "earliest_revision_id": 1380109350,
+      "status": "possible_reused_content"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/HSwMS_Virgo_(1902)",
+      "dataset_reported_date": "2026-10-07T22:48:13Z",
+      "verified_earliest_visible_revision": "2026-10-07T22:48:13Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379094522",
+      "page_id": 84445988,
+      "earliest_revision_id": 1379094522,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Poseidon_Karpathos_F.C.",
+      "dataset_reported_date": "2026-10-07T18:58:53Z",
+      "verified_earliest_visible_revision": "2026-10-07T18:58:53Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379066412",
+      "page_id": 84444552,
+      "earliest_revision_id": 1379066412,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Kenneth_Senne",
+      "dataset_reported_date": "2026-10-11T23:45:15Z",
+      "verified_earliest_visible_revision": "2026-10-11T23:45:15Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379790426",
+      "page_id": 84475889,
+      "earliest_revision_id": 1379790426,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_Oregon_Ducks_men's_basketball_team",
+      "dataset_reported_date": "2026-10-14T21:47:43Z",
+      "verified_earliest_visible_revision": "2026-10-14T21:47:43Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380287644",
+      "page_id": 84508985,
+      "earliest_revision_id": 1380287644,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Rodolfo_Zimmermann",
+      "dataset_reported_date": "2026-10-13T19:18:11Z",
+      "verified_earliest_visible_revision": "2026-10-13T19:18:11Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380094501",
+      "page_id": 84494045,
+      "earliest_revision_id": 1380094501,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Future_one_China",
+      "dataset_reported_date": "2026-10-14T18:31:25Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:31:25Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380256634",
+      "page_id": 84507742,
+      "earliest_revision_id": 1380256634,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships_–_Men's_singles",
+      "dataset_reported_date": "2026-10-15T23:50:16Z",
+      "verified_earliest_visible_revision": "2026-10-15T23:50:16Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380479922",
+      "page_id": 84524555,
+      "earliest_revision_id": 1380479922,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Chandra_Narayan_Singha",
+      "dataset_reported_date": "2026-10-13T22:32:16Z",
+      "verified_earliest_visible_revision": "2026-10-13T22:32:16Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380119959",
+      "page_id": 84495286,
+      "earliest_revision_id": 1380119959,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1971–72_Tunisian_National_Championship",
+      "dataset_reported_date": "2026-10-14T18:35:45Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:35:45Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380257323",
+      "page_id": 84507791,
+      "earliest_revision_id": 1380257323,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_series",
+      "dataset_reported_date": "2026-10-15T19:55:14Z",
+      "verified_earliest_visible_revision": "2026-10-15T19:55:14Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380451364",
+      "page_id": 84521686,
+      "earliest_revision_id": 1380451364,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_UC_San_Diego_Tritons_men's_basketball_team",
+      "dataset_reported_date": "2026-10-13T22:01:46Z",
+      "verified_earliest_visible_revision": "2026-10-13T22:01:46Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380116460",
+      "page_id": 84495104,
+      "earliest_revision_id": 1380116460,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Gymnocalycium_schickendantzii",
+      "dataset_reported_date": "2026-10-14T18:27:28Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:27:28Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380256088",
+      "page_id": 84507712,
+      "earliest_revision_id": 1380256088,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Coudekerque-Branche",
+      "dataset_reported_date": "2026-10-15T19:33:11Z",
+      "verified_earliest_visible_revision": "2026-10-15T19:33:11Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380447489",
+      "page_id": 84521486,
+      "earliest_revision_id": 1380447489,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Baazəm_language",
+      "dataset_reported_date": "2026-10-16T19:27:55Z",
+      "status": "revision_unavailable"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/List_of_Ples_sa_zvijezdama_episodes",
+      "dataset_reported_date": "2026-10-16T20:57:02Z",
+      "verified_earliest_visible_revision": "2026-10-16T20:57:02Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380613162",
+      "page_id": 84530677,
+      "earliest_revision_id": 1380613162,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Yoelkis_Guibert",
+      "dataset_reported_date": "2026-10-15T23:34:41Z",
+      "verified_earliest_visible_revision": "2026-10-15T23:34:41Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380478727",
+      "page_id": 84524494,
+      "earliest_revision_id": 1380478727,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Max_20",
+      "dataset_reported_date": "2026-10-13T21:34:24Z",
+      "verified_earliest_visible_revision": "2026-10-13T21:34:24Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380113316",
+      "page_id": 84494950,
+      "earliest_revision_id": 1380113316,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Killing_of_Christian_Zedig",
+      "dataset_reported_date": "2026-10-09T21:04:01Z",
+      "verified_earliest_visible_revision": "2026-10-09T21:04:01Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379409712",
+      "page_id": 84461086,
+      "earliest_revision_id": 1379409712,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Crookedwood_GAA",
+      "dataset_reported_date": "2026-10-14T18:38:31Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:38:31Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380257744",
+      "page_id": 84507814,
+      "earliest_revision_id": 1380257744,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Muse_Knoxville",
+      "dataset_reported_date": "2026-10-14T18:24:05Z",
+      "verified_earliest_visible_revision": "2026-10-14T18:24:05Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380255615",
+      "page_id": 84507690,
+      "earliest_revision_id": 1380255615,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Stella_Grace_Fitzgerald",
+      "dataset_reported_date": "2026-10-14T19:47:37Z",
+      "verified_earliest_visible_revision": "2026-10-14T19:47:37Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380268806",
+      "page_id": 84508284,
+      "earliest_revision_id": 1380268806,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Capture_of_American_Fishing_Boats_(1994)",
+      "dataset_reported_date": "2026-10-07T22:23:19Z",
+      "status": "revision_unavailable"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Wahala_(series)",
+      "dataset_reported_date": "2026-10-17T22:32:06Z",
+      "verified_earliest_visible_revision": "2026-11-19T19:35:02Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1386655421",
+      "page_id": 84849093,
+      "earliest_revision_id": 1386655421,
+      "status": "not_a_verified_mainspace_creation"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Young-Kyoon_Kim_(urologist)",
+      "dataset_reported_date": "2026-10-16T22:10:48Z",
+      "verified_earliest_visible_revision": "2026-10-16T22:10:48Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380622703",
+      "page_id": 84531394,
+      "earliest_revision_id": 1380622703,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Patricia_Radelet-de_Grave",
+      "dataset_reported_date": "2026-10-14T21:31:20Z",
+      "verified_earliest_visible_revision": "2026-10-14T21:31:20Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380285535",
+      "page_id": 84508921,
+      "earliest_revision_id": 1380285535,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Counter-Attack_(1960s_British_TV_series)",
+      "dataset_reported_date": "2026-10-14T22:48:24Z",
+      "verified_earliest_visible_revision": "2026-10-26T14:38:10Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1382086544",
+      "page_id": 84623488,
+      "earliest_revision_id": 1382086544,
+      "status": "not_a_verified_mainspace_creation"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/UK–US_Exchange_of_Notes_on_the_British_Indian_Ocean_Territory",
+      "dataset_reported_date": "2026-10-15T18:41:17Z",
+      "verified_earliest_visible_revision": "2026-10-15T18:41:17Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380438814",
+      "page_id": 84521142,
+      "earliest_revision_id": 1380438814,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Abu_Zayyan_IV",
+      "dataset_reported_date": "2026-10-15T20:19:35Z",
+      "verified_earliest_visible_revision": "2026-10-15T20:19:35Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380455026",
+      "page_id": 84521852,
+      "earliest_revision_id": 1380455026,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Battle_of_Amzacea",
+      "dataset_reported_date": "2026-10-01T20:42:28Z",
+      "verified_earliest_visible_revision": "2026-10-01T20:42:28Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1377896779",
+      "page_id": 84386347,
+      "earliest_revision_id": 1377896779,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Agnes_Hutapea",
+      "dataset_reported_date": "2026-10-14T16:33:00Z",
+      "verified_earliest_visible_revision": "2026-10-14T16:33:00Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380239528",
+      "page_id": 84506836,
+      "earliest_revision_id": 1380239528,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Mary_Wiedman",
+      "dataset_reported_date": "2026-10-13T23:57:27Z",
+      "verified_earliest_visible_revision": "2026-10-13T23:57:27Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380130685",
+      "page_id": 84495743,
+      "earliest_revision_id": 1380130685,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Sumner_Township,_Sumner_County,_Kansas",
+      "dataset_reported_date": "2026-10-14T23:40:00Z",
+      "verified_earliest_visible_revision": "2026-10-14T23:40:00Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380302432",
+      "page_id": 84510560,
+      "earliest_revision_id": 1380302432,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/EV10_Baltic_Sea_Cycle_Route",
+      "dataset_reported_date": "2026-10-15T21:06:26Z",
+      "verified_earliest_visible_revision": "2026-10-15T21:06:26Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380461857",
+      "page_id": 84522130,
+      "earliest_revision_id": 1380461857,
+      "status": "possible_reused_content"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/AL_Deville-Maromme",
+      "dataset_reported_date": "2026-10-13T22:23:25Z",
+      "verified_earliest_visible_revision": "2026-10-13T22:23:25Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380118888",
+      "page_id": 84495230,
+      "earliest_revision_id": 1380118888,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/L'appel_(Belgian_magazine)",
+      "dataset_reported_date": "2026-10-13T19:17:36Z",
+      "verified_earliest_visible_revision": "2026-10-13T19:17:36Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380094437",
+      "page_id": 84494040,
+      "earliest_revision_id": 1380094437,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/A._D._Sui",
+      "dataset_reported_date": "2026-10-07T19:19:45Z",
+      "verified_earliest_visible_revision": "2026-10-07T19:19:45Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379068877",
+      "page_id": 84444721,
+      "earliest_revision_id": 1379068877,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Villaranon",
+      "dataset_reported_date": "2026-10-13T18:57:47Z",
+      "verified_earliest_visible_revision": "2026-10-13T18:57:47Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380091735",
+      "page_id": 84493850,
+      "earliest_revision_id": 1380091735,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Lordship_of_Rothenburg",
+      "dataset_reported_date": "2026-10-13T18:55:52Z",
+      "verified_earliest_visible_revision": "2026-10-13T18:55:52Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380091474",
+      "page_id": 84493826,
+      "earliest_revision_id": 1380091474,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026_Cali_Open",
+      "dataset_reported_date": "2026-10-16T23:35:51Z",
+      "verified_earliest_visible_revision": "2026-10-16T23:35:51Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380632201",
+      "page_id": 84532120,
+      "earliest_revision_id": 1380632201,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Anton_von_Wiplinger",
+      "dataset_reported_date": "2026-10-16T19:33:17Z",
+      "verified_earliest_visible_revision": "2026-10-16T19:33:17Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380603265",
+      "page_id": 84530249,
+      "earliest_revision_id": 1380603265,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026_Central_Oklahoma_Bronchos_football_team",
+      "dataset_reported_date": "2026-10-07T20:31:05Z",
+      "verified_earliest_visible_revision": "2026-10-07T20:31:05Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379078331",
+      "page_id": 84445230,
+      "earliest_revision_id": 1379078331,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2000_All-Big_East_Conference_football_team",
+      "dataset_reported_date": "2026-10-14T21:52:40Z",
+      "verified_earliest_visible_revision": "2026-10-14T21:52:40Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380288303",
+      "page_id": 84509006,
+      "earliest_revision_id": 1380288303,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/REO_Royale",
+      "dataset_reported_date": "2026-10-15T19:57:08Z",
+      "verified_earliest_visible_revision": "2026-10-15T19:57:08Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1380451643",
+      "page_id": 84521706,
+      "earliest_revision_id": 1380451643,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Steven_Lawrence_(documentary_filmmaker)",
+      "dataset_reported_date": "2026-10-07T22:21:42Z",
+      "verified_earliest_visible_revision": "2026-10-07T22:21:42Z",
+      "evidence_url": "https://en.wikipedia.org/w/index.php?oldid=1379091955",
+      "page_id": 84445866,
+      "earliest_revision_id": 1379091955,
+      "status": "first_revision_timestamp_matches"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2001_ITU_Long_Distance_Triathlon_World_Championships",
+      "dataset_reported_date": "2026-10-15T21:05:22Z",
+      "status": "lookup_error",
+      "http_status": 429,
+      "retry_after": "26"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/HSwMS_Orkan",
+      "dataset_reported_date": "2026-10-07T19:41:48Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Emerita_Quito",
+      "dataset_reported_date": "2026-10-13T21:37:47Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Dorothy_Hutton_(politician)",
+      "dataset_reported_date": "2026-10-09T23:30:32Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Statue_of_László_Kubala",
+      "dataset_reported_date": "2026-10-14T20:23:17Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/FF_(song)",
+      "dataset_reported_date": "2026-10-16T22:08:56Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/George_E._Skinner",
+      "dataset_reported_date": "2026-10-01T20:53:39Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/All_Saints'_Church,_Market_Weighton",
+      "dataset_reported_date": "2026-10-01T22:59:09Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/John_of_Troyes",
+      "dataset_reported_date": "2026-10-07T20:58:27Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Neu-Halbstadt",
+      "dataset_reported_date": "2026-10-16T18:08:00Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Johann_von_Planta_(died_1615)",
+      "dataset_reported_date": "2026-10-07T18:55:46Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Waser_family",
+      "dataset_reported_date": "2026-10-07T18:58:15Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Ectochondral_ossification",
+      "dataset_reported_date": "2026-10-13T22:05:02Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Tavibo",
+      "dataset_reported_date": "2026-10-07T21:52:51Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Maigret_in_Vichy",
+      "dataset_reported_date": "2026-10-01T23:28:41Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_Florida_Gators_men's_basketball_team",
+      "dataset_reported_date": "2026-10-17T23:39:54Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Rudolf_Salis",
+      "dataset_reported_date": "2026-10-07T18:56:34Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Athie_Sale_Davis",
+      "dataset_reported_date": "2026-10-15T19:26:33Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Cass_Lake,_Michigan",
+      "dataset_reported_date": "2026-10-16T22:47:46Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Tahirou_Sarr",
+      "dataset_reported_date": "2026-10-16T23:35:42Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/The_Flying_Lugaw",
+      "dataset_reported_date": "2026-10-17T23:50:34Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Slow_Your_Roll_(album)",
+      "dataset_reported_date": "2026-10-17T23:41:38Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Kebbi_United",
+      "dataset_reported_date": "2026-10-14T21:41:01Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Stafford_Township,_Kansas",
+      "dataset_reported_date": "2026-10-09T21:22:28Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/City_Manager_of_Dallas",
+      "dataset_reported_date": "2026-10-13T19:14:56Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Fernanda_Abra",
+      "dataset_reported_date": "2026-10-09T23:52:57Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/American_Cathedral_in_Paris_during_World_War_II",
+      "dataset_reported_date": "2026-10-15T19:46:39Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/St_Augustines_Soccer_Club",
+      "dataset_reported_date": "2026-10-14T23:56:28Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/All_Saints'_Church,_Nafferton",
+      "dataset_reported_date": "2026-10-17T23:23:03Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Anzali_Free_Trade-Industrial_Zone",
+      "dataset_reported_date": "2026-10-14T19:09:20Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Sacred_Creatures",
+      "dataset_reported_date": "2026-10-14T16:36:44Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Antonio_Mizzi",
+      "dataset_reported_date": "2026-10-16T19:33:53Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1968–69_Tunisian_National_Championship",
+      "dataset_reported_date": "2026-10-14T17:57:04Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Wasquehal",
+      "dataset_reported_date": "2026-10-16T19:18:10Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Georges_Sizaire",
+      "dataset_reported_date": "2026-10-16T18:32:27Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Assefa_Abraha_Hagos",
+      "dataset_reported_date": "2026-10-16T18:08:07Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Wisconsin's_Iowa–Richland_2nd_Assembly_district",
+      "dataset_reported_date": "2026-10-14T16:26:18Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/This_Suspicious_Figure",
+      "dataset_reported_date": "2026-10-14T22:04:55Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Ebenezer_Bray",
+      "dataset_reported_date": "2026-10-07T20:41:08Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Carl_Bennett_(statistician)",
+      "dataset_reported_date": "2026-10-09T23:31:56Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Jonaki_Bose",
+      "dataset_reported_date": "2026-10-07T23:44:34Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Statue_of_Felipe_Calderón",
+      "dataset_reported_date": "2026-10-01T20:53:58Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships_–_Men's_doubles",
+      "dataset_reported_date": "2026-10-11T22:07:00Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Novig",
+      "dataset_reported_date": "2026-10-16T20:29:34Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/West_Cooper_Township,_Kansas",
+      "dataset_reported_date": "2026-10-09T22:06:28Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Jackson_Township,_Sumner_County,_Kansas",
+      "dataset_reported_date": "2026-10-13T20:29:12Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Arseni_Khachaturan",
+      "dataset_reported_date": "2026-10-07T22:47:04Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Gilbert_Beket",
+      "dataset_reported_date": "2026-10-07T21:40:12Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Echinopsis_rojasii",
+      "dataset_reported_date": "2026-10-15T19:52:56Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Ibrahim_Afa",
+      "dataset_reported_date": "2026-10-17T23:27:47Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Kirisun",
+      "dataset_reported_date": "2026-10-15T19:23:46Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Awake_Tonight",
+      "dataset_reported_date": "2026-10-16T21:36:11Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Balbino_Fuenmayor",
+      "dataset_reported_date": "2026-10-11T22:59:05Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Jevgēnijs_Kosuškins",
+      "dataset_reported_date": "2026-10-15T23:20:56Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/HMS_Revenge_(1859)",
+      "dataset_reported_date": "2026-10-13T19:49:51Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_Israeli_Basketball_National_League",
+      "dataset_reported_date": "2026-10-09T23:23:55Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Cenarth_Mill",
+      "dataset_reported_date": "2026-10-14T19:18:44Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Euphorbia_leandriana",
+      "dataset_reported_date": "2026-10-13T23:39:37Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Chico_Pedro's_raids",
+      "dataset_reported_date": "2026-10-16T23:11:58Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2000_ITU_Long_Distance_Triathlon_World_Championships",
+      "dataset_reported_date": "2026-10-14T20:27:56Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1975–76_Tunisian_National_Championship",
+      "dataset_reported_date": "2026-10-14T19:39:10Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Louise_Barton_Freeman",
+      "dataset_reported_date": "2026-10-09T23:31:51Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/R.I.P.T.",
+      "dataset_reported_date": "2026-10-07T22:41:38Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/PEU_Resavica",
+      "dataset_reported_date": "2026-10-07T23:08:47Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Mozambique–Netherlands_relations",
+      "dataset_reported_date": "2026-10-09T20:56:26Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Morgan_Township,_Kansas",
+      "dataset_reported_date": "2026-10-15T18:32:43Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Alex_Berwick",
+      "dataset_reported_date": "2026-10-07T23:46:31Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Gastrotheca_elicioi",
+      "dataset_reported_date": "2026-10-09T22:02:46Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Chang_Shr-lun",
+      "dataset_reported_date": "2026-10-07T19:37:02Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Heal_My_Faith",
+      "dataset_reported_date": "2026-10-17T22:35:37Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Sled_tow",
+      "dataset_reported_date": "2026-10-14T20:42:36Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1999_All-Big_East_Conference_football_team",
+      "dataset_reported_date": "2026-10-14T21:14:23Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2018_WPT_Andorra_Open",
+      "dataset_reported_date": "2026-10-13T19:29:06Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Ivane_Kupradze",
+      "dataset_reported_date": "2026-10-15T21:25:44Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Volendam_Colony",
+      "dataset_reported_date": "2026-10-14T20:05:48Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Melany_Letelier",
+      "dataset_reported_date": "2026-10-14T21:26:08Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_European_Aquatics_Champions_League",
+      "dataset_reported_date": "2026-10-15T19:43:38Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/1935–36_New_York_Jewels_season",
+      "dataset_reported_date": "2026-10-09T23:29:20Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Ulrome",
+      "dataset_reported_date": "2026-10-07T23:35:07Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Freies_Fernsehen_Gesellschaft",
+      "dataset_reported_date": "2026-10-13T20:47:16Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Vermamoeba_vermiformis",
+      "dataset_reported_date": "2026-10-11T23:24:01Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/George_H._Keith",
+      "dataset_reported_date": "2026-10-14T20:42:49Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026–27_East_Carolina_Pirates_women's_basketball_team",
+      "dataset_reported_date": "2026-10-16T23:00:25Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Costanza_Costantino",
+      "dataset_reported_date": "2026-10-09T20:44:13Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Edvaldo_Brito",
+      "dataset_reported_date": "2026-10-15T22:18:48Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships_–_Women's_doubles",
+      "dataset_reported_date": "2026-10-11T22:22:13Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Al_Hassan_ibn_Abu_Muhammad_II",
+      "dataset_reported_date": "2026-10-14T21:29:29Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Alexander_Donelson_Coffee",
+      "dataset_reported_date": "2026-10-07T22:15:10Z",
+      "status": "not_queried"
+    },
+    {
+      "dataset_url": "https://en.wikipedia.org/wiki/Wannakorn_Reungrat",
+      "dataset_reported_date": "2026-10-01T21:46:55Z",
+      "status": "not_queried"
+    }
+  ]
+}

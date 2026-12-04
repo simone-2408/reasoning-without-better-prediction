@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Raw third-party evaluation corpora and local training checkpoints
+artifacts/phase0/
+artifacts/phase1/
+artifacts/phase2/pilot/
+artifacts/phase2/runs/
+artifacts/phase2/rlp_extension/
+data/
+*.pt
+*.safetensors
+
+# Transient LaTeX build files
+paper/*.aux
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk

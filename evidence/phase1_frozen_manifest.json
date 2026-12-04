@@ -1,0 +1,21 @@
+{
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "documents_sha256": "f41f05405fc3bf4ed83532c042c1713d6b3421e537a6ce496031e547a1e7cd11",
+  "duplicate_thresholds": {
+    "jaccard": 0.8,
+    "min_shared": 20,
+    "shorter_containment": 0.85,
+    "word_shingles": 5
+  },
+  "eligible_clusters": {
+    "open_news": 158,
+    "wikipedia_english": 109
+  },
+  "exclusions": {
+    "provenance_pending": 174
+  },
+  "n_documents": 267,
+  "reviewed_sha256": "740cf3d21a5c2c2dcfaf079a958681c975599804e59012e6be2177482396656d",
+  "schema": "phase1-corpus-v1",
+  "validation_sources_sha256": "e70bf47fc3f6a534d0cf27ec4732a48baf1e86cfc4e770a15649c43b1bde2a69"
+}

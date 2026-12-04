@@ -1,0 +1,141 @@
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chu et~al.(2025)Chu, Zhai, Yang, Tong, Xie, Schuurmans, Le, Levine,
+  and Ma]{chu2025sft}
+Tianzhe Chu, Yuexiang Zhai, Jihan Yang, Shengbang Tong, Saining Xie, Dale
+  Schuurmans, Quoc~V. Le, Sergey Levine, and Yi~Ma.
+\newblock {SFT} memorizes, {RL} generalizes: A comparative study of foundation
+  model post-training.
+\newblock \emph{arXiv preprint arXiv:2501.17161}, 2025.
+
+\bibitem[{DeepSeek-AI} et~al.(2025){DeepSeek-AI}, Guo, Yang, Zhang, Song,
+  Zhang, Xu, Zhu, Ma, Wang, Bi, Zhang, Yu, Wu, Wu, Gou, Shao, Li, and
+  Gao]{deepseek2025r1}
+{DeepSeek-AI}, Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Ruoyu Zhang,
+  Runxin Xu, Qihao Zhu, Shirong Ma, Peiyi Wang, Xiao Bi, Xiaokang Zhang,
+  Xingkai Yu, Yu~Wu, Z.~F. Wu, Zhibin Gou, Zhihong Shao, Zhuoshu Li, and Ziyi
+  Gao.
+\newblock {DeepSeek-R1}: Incentivizing reasoning capability in {LLMs} via
+  reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2501.12948}, 2025.
+
+\bibitem[Del{\'e}tang et~al.(2024)Del{\'e}tang, Ruoss, Duquenne, Catt,
+  Genewein, Mattern, Grau-Moya, Wenliang, Aitchison, Orseau, Hutter, and
+  Veness]{deletang2024compression}
+Gr{\'e}goire Del{\'e}tang, Anian Ruoss, Paul-Ambroise Duquenne, Elliot Catt,
+  Tim Genewein, Christopher Mattern, Jordi Grau-Moya, Li~Kevin Wenliang,
+  Matthew Aitchison, Laurent Orseau, Marcus Hutter, and Joel Veness.
+\newblock Language modeling is compression.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2024.
+
+\bibitem[Hatamizadeh et~al.(2026)Hatamizadeh, Akter, Prabhumoye, Kautz,
+  Patwary, Shoeybi, Catanzaro, and Choi]{hatamizadeh2026rlp}
+Ali Hatamizadeh, Syeda~Nahida Akter, Shrimai Prabhumoye, Jan Kautz, Mostofa
+  Patwary, Mohammad Shoeybi, Bryan Catanzaro, and Yejin Choi.
+\newblock {RLP}: Reinforcement as a pretraining objective.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2026.
+\newblock arXiv:2510.01265.
+
+\bibitem[Hoffmann et~al.(2022)Hoffmann, Borgeaud, Mensch, Buchatskaya, Cai,
+  Rutherford, de~Las~Casas, Hendricks, Welbl, Clark, Hennigan, Noland,
+  Millican, van~den Driessche, Damoc, Guy, Osindero, Simonyan, Elsen, Rae,
+  Vinyals, and Sifre]{hoffmann2022chinchilla}
+Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor
+  Cai, Eliza Rutherford, Diego de~Las~Casas, Lisa~Anne Hendricks, Johannes
+  Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van~den
+  Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich
+  Elsen, Jack~W. Rae, Oriol Vinyals, and Laurent Sifre.
+\newblock Training compute-optimal large language models.
+\newblock \emph{arXiv preprint arXiv:2203.15556}, 2022.
+
+\bibitem[Holm(1979)]{holm1979simple}
+Sture Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+
+\bibitem[{K2 Team} et~al.(2026){K2 Team}, Liu, Li, Ma, Moreno, Sahoo,
+  Srivastava, Yurochkin, and Xing]{k2team2026horizon}
+{K2 Team}, Zhengzhong Liu, Haonan Li, Xuezhe Ma, Alexander Moreno,
+  Subham~Sekhar Sahoo, Rupesh~Kumar Srivastava, Mikhail Yurochkin, and Eric~P.
+  Xing.
+\newblock {K2-Horizon}: A frontier fleet of open source language models.
+\newblock \emph{arXiv preprint arXiv:2611.21003}, 2026.
+
+\bibitem[Kwiatkowski et~al.(2026)Kwiatkowski, Butt, Labiad, Kempe, and
+  Ollivier]{kwiatkowski2026likelihood}
+Ariel Kwiatkowski, Natasha Butt, Ismail Labiad, Julia Kempe, and Yann Ollivier.
+\newblock Likelihood-based reward designs for general {LLM} reasoning.
+\newblock \emph{arXiv preprint arXiv:2602.03979}, 2026.
+
+\bibitem[Magnusson et~al.(2024)Magnusson, Bhagia, Hofmann, Soldaini, Jha,
+  Tafjord, Schwenk, Walsh, Elazar, Lo, Groeneveld, Beltagy, Hajishirzi, Smith,
+  Richardson, and Dodge]{magnusson2024paloma}
+Ian Magnusson, Akshita Bhagia, Valentin Hofmann, Luca Soldaini, Ananya~Harsh
+  Jha, Oyvind Tafjord, Dustin Schwenk, Evan~Pete Walsh, Yanai Elazar, Kyle Lo,
+  Dirk Groeneveld, Iz~Beltagy, Hannaneh Hajishirzi, Noah~A. Smith, Kyle
+  Richardson, and Jesse Dodge.
+\newblock Paloma: A benchmark for evaluating language model fit.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2024.
+
+\bibitem[Pachocki(2026)]{pachocki2026perplexity}
+Jakub Pachocki.
+\newblock Perplexity and intelligence.
+\newblock OpenAI Technical Essay,
+  \url{https://openai.com/index/perplexity-and-intelligence/}, November 2026.
+
+\bibitem[Peng et~al.(2024)Peng, Quesnelle, Fan, and Shippole]{peng2024yarn}
+Bowen Peng, Jeffrey Quesnelle, Honglu Fan, and Enrico Shippole.
+\newblock {YaRN}: Efficient context window extension of large language models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2024.
+
+\bibitem[Schaeffer et~al.(2023)Schaeffer, Miranda, and
+  Koyejo]{schaeffer2023mirage}
+Rylan Schaeffer, Brando Miranda, and Sanmi Koyejo.
+\newblock Are emergent abilities of large language models a mirage?
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2023.
+
+\bibitem[Shao et~al.(2024)Shao, Wang, Zhu, Xu, Song, Bi, Zhang, Zhang, Li, Wu,
+  and Guo]{shao2024deepseekmath}
+Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei
+  Zhang, Mingchuan Zhang, Y.~K. Li, Y.~Wu, and Daya Guo.
+\newblock {DeepSeekMath}: Pushing the limits of mathematical reasoning in open
+  language models.
+\newblock \emph{arXiv preprint arXiv:2402.03300}, 2024.
+
+\bibitem[Stojanovski et~al.(2025)Stojanovski, Stanley, Sharratt, Jones,
+  Adefioye, Kaddour, and K{\"o}pf]{stojanovski2025reasoninggym}
+Zafir Stojanovski, Oliver Stanley, Joe Sharratt, Richard Jones, Abdulhakeem
+  Adefioye, Jean Kaddour, and Andreas K{\"o}pf.
+\newblock Reasoning gym: Reasoning environments for reinforcement learning with
+  verifiable rewards.
+\newblock \emph{arXiv preprint arXiv:2505.24760}, 2025.
+
+\bibitem[Yue et~al.(2025)Yue, Chen, Lu, Zhao, Wang, Song, and
+  Huang]{yue2025does}
+Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Shiji Song, and Gao
+  Huang.
+\newblock Does reinforcement learning really incentivize reasoning capacity in
+  {LLMs} beyond the base model?
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2025.
+
+\bibitem[Zelikman et~al.(2024)Zelikman, Harik, Shao, Jayasiri, Haber, and
+  Goodman]{zelikman2024quietstar}
+Eric Zelikman, Georges Harik, Yijia Shao, Varuna Jayasiri, Nick Haber, and
+  Noah~D. Goodman.
+\newblock {Quiet-STaR}: Language models can teach themselves to think before
+  speaking.
+\newblock \emph{arXiv preprint arXiv:2403.09629}, 2024.
+
+\end{thebibliography}

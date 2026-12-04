@@ -1,0 +1,41 @@
+{
+  "kind": "phase1_frozen_tokenizer_check",
+  "tokenizers_version": "0.22.2",
+  "manifest_sha256": "859bd9015746dd7826a61b4b8f1f5da3c96d65fbd9ea7ace11368a75ccad4442",
+  "documents_sha256": "f41f05405fc3bf4ed83532c042c1713d6b3421e537a6ce496031e547a1e7cd11",
+  "n_documents": 267,
+  "canonical_tokenizer": "mid_2_47684",
+  "canonical_tokenizer_sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+  "exact_id_parity_across_four_stages": {
+    "pretrain_600000": 267,
+    "mid_1_75000": 267,
+    "mid_2_47684": 267,
+    "rl_math1": 267
+  },
+  "id_mismatch_doc_ids": {
+    "pretrain_600000": [],
+    "mid_1_75000": [],
+    "mid_2_47684": [],
+    "rl_math1": []
+  },
+  "added_token_collisions": {},
+  "domains": {
+    "wikipedia_english": {
+      "documents": 109,
+      "scored_tokens": 67664,
+      "aligned_documents": 109,
+      "aligned_bytes": 278265,
+      "unaligned_ids": []
+    },
+    "open_news": {
+      "documents": 158,
+      "scored_tokens": 233268,
+      "aligned_documents": 157,
+      "aligned_bytes": 1127963,
+      "unaligned_ids": [
+        "gv-858623"
+      ]
+    }
+  },
+  "total_scored_tokens": 300932
+}

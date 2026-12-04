@@ -1,0 +1,68 @@
+{
+  "kind": "synthetic_compatibility_probe",
+  "observed_at_utc": "2026-12-01T12:47:36+00:00",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "transformers": "5.15.0",
+  "huggingface_hub": "1.33.0",
+  "dtype": "bfloat16",
+  "gpu_native_bfloat16": true,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_capacity_bytes": 85094825984,
+  "checkpoints": {
+    "mid_2_47684": {
+      "revision": "7bf45b3582c2e0348c2cde47d5366588c357e771",
+      "input_ids": [
+        34,
+        31165,
+        4018,
+        2698,
+        8003,
+        265,
+        3852,
+        20979,
+        325,
+        22859,
+        294,
+        2911,
+        2785,
+        4430,
+        4374,
+        15
+      ],
+      "parameters": 1078285824,
+      "scored_positions": 15,
+      "shifted_loss_matches": true,
+      "forward_seconds_including_first_call_overhead": 6.855332329000021,
+      "cuda_peak_allocated_bytes": 2175424512,
+      "cuda_peak_reserved_bytes": 2181038080
+    },
+    "rl_math1": {
+      "revision": "f7c200ee6b26e20123b028b64bd5c95021403395",
+      "input_ids": [
+        34,
+        31165,
+        4018,
+        2698,
+        8003,
+        265,
+        3852,
+        20979,
+        325,
+        22859,
+        294,
+        2911,
+        2785,
+        4430,
+        4374,
+        15
+      ],
+      "parameters": 1078285824,
+      "scored_positions": 15,
+      "shifted_loss_matches": true,
+      "forward_seconds_including_first_call_overhead": 0.03229179499999191,
+      "cuda_peak_allocated_bytes": 2175424512,
+      "cuda_peak_reserved_bytes": 2189426688
+    }
+  }
+}

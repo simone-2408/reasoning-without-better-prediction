@@ -1,0 +1,159 @@
+{
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "date_basis": "Dataset-reported dates. Eligibility requires independent source verification.",
+  "uncheatable": {
+    "parquet_sha256": "bf8a59a3b4a248bfcb1af454594e83a39eee129340e049a11784a2536840748f",
+    "schema": [
+      "content",
+      "untruncated_content",
+      "category",
+      "date",
+      "url",
+      "metadata"
+    ],
+    "groups": {
+      "ao3_english": {
+        "rows": 500,
+        "min_reported_date": "2026-10-02T00:00:00+00:00",
+        "max_reported_date": "2026-10-30T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 4332964
+      },
+      "ao3_nonenglish": {
+        "rows": 500,
+        "min_reported_date": "2026-10-08T00:00:00+00:00",
+        "max_reported_date": "2026-10-30T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 2700937
+      },
+      "arxiv_cs": {
+        "rows": 500,
+        "min_reported_date": "2026-10-16T00:00:00+00:00",
+        "max_reported_date": "2026-10-22T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 5741996
+      },
+      "arxiv_math": {
+        "rows": 500,
+        "min_reported_date": "2026-10-08T00:00:00+00:00",
+        "max_reported_date": "2026-10-22T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 4179284
+      },
+      "arxiv_other": {
+        "rows": 500,
+        "min_reported_date": "2026-10-08T00:00:00+00:00",
+        "max_reported_date": "2026-10-22T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 5465133
+      },
+      "arxiv_physics": {
+        "rows": 500,
+        "min_reported_date": "2026-10-19T00:00:00+00:00",
+        "max_reported_date": "2026-10-22T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 5550384
+      },
+      "bbc_news": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T15:32:32+00:00",
+        "max_reported_date": "2026-10-22T23:55:39+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 1525456
+      },
+      "biorxiv_all": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:00:00+00:00",
+        "max_reported_date": "2026-10-11T00:00:00+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 5878587
+      },
+      "github_cpp": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:23:17+00:00",
+        "max_reported_date": "2026-10-22T21:50:09+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 2387544
+      },
+      "github_javascript": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:58:51+00:00",
+        "max_reported_date": "2026-10-22T21:53:59+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 2761993
+      },
+      "github_markdown": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:58:12+00:00",
+        "max_reported_date": "2026-10-22T23:03:37+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 2846162
+      },
+      "github_other": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:58:12+00:00",
+        "max_reported_date": "2026-10-22T23:46:26+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 2606164
+      },
+      "github_python": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:21:55+00:00",
+        "max_reported_date": "2026-10-22T23:44:05+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 2754572
+      },
+      "wikipedia_english": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T20:15:11+00:00",
+        "max_reported_date": "2026-10-17T23:50:34+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 1475030
+      },
+      "wikipedia_nonenglish": {
+        "rows": 500,
+        "min_reported_date": "2026-10-01T00:01:02+00:00",
+        "max_reported_date": "2026-10-21T00:21:31+00:00",
+        "rows_strictly_after_cutoff": 500,
+        "content_bytes": 1854886
+      }
+    }
+  },
+  "fresh": {
+    "parquet_sha256": "451998af3166055c22ff160d120452b931a88bb9e06cf44d5b96e23834a4c1a5",
+    "schema": [
+      "id",
+      "source",
+      "title",
+      "url",
+      "created",
+      "licence",
+      "attribution",
+      "text",
+      "n_bytes",
+      "wiki_page_id",
+      "wiki_revision_id",
+      "arxiv_category"
+    ],
+    "groups": {
+      "arxiv": {
+        "rows": 1128,
+        "min_reported_date": "2026-10-01T02:29:02+00:00",
+        "max_reported_date": "2026-10-15T17:59:59+00:00",
+        "rows_strictly_after_cutoff": 1128,
+        "content_bytes": 1601078
+      },
+      "wikipedia": {
+        "rows": 542,
+        "min_reported_date": "2026-09-01T01:13:27+00:00",
+        "max_reported_date": "2026-10-15T21:59:32+00:00",
+        "rows_strictly_after_cutoff": 317,
+        "content_bytes": 2287599
+      }
+    }
+  },
+  "cross_benchmark": {
+    "shared_canonical_source_ids": 104,
+    "shared_normalized_text_hashes": 0
+  }
+}

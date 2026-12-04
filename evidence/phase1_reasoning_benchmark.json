@@ -1,0 +1,2377 @@
+{
+  "kind": "verified_phase1_reasoning_benchmark",
+  "drive_run_dir": "artifacts/phase1/phase1_completion/20261201T224302.861151Z/reasoning",
+  "logs": [
+    "20261201T224302.861151Z.log",
+    "20261202T000639.643363Z.log",
+    "20261202T100125.071713Z.log"
+  ],
+  "final_exit_status": 0,
+  "artifact_sha256": {
+    "summary_reasoning.json": "6c02d52e0d69f2beafda6e29dc535824260eea797a106d984b9beddd0937c72a",
+    "20261201T224302.861151Z.log": "5731100e912ef2362db96cb5c0bcd175e1ea0de7b5a45ce65b0a0644eaff398e",
+    "20261202T000639.643363Z.log": "08d3d428151ad89891d0b9eed753e4f2a31ce4a8c660e2cd28443a9e0647d34c",
+    "20261202T100125.071713Z.log": "63995cbde3026f9c3ac467423f7e86b0944cfdd0dd10df9fb8aa95b63f624999"
+  },
+  "summary": {
+    "schema": "phase1-reasoning-summary-v1",
+    "suite_sha256": "c33c2bd77d9f52fbefc6d3f7236895bb12b1f5ce13d2fcb2c3cfec8d2825ebed",
+    "suite_counts": {
+      "calibration_val": 24,
+      "test_id": 60,
+      "test_ood": 60,
+      "passk_subset": 48,
+      "retention_mcq": 40
+    },
+    "passk_n": 16,
+    "configurations": {
+      "pretrain_600000__rope_pretrain_600000": {
+        "checkpoint": "pretrain_600000",
+        "rope_from": "pretrain_600000",
+        "revision": "78aadbb59cd1aabaf29f549a9f0d2bf119411ba8",
+        "elapsed_seconds": 541.973872311,
+        "peak_allocated_gib": 2.2979660034179688,
+        "retention_mcq": {
+          "n": 40,
+          "accuracy_letter": 0.825,
+          "accuracy_full_choice": 0.85
+        },
+        "greedy_summary": {
+          "calibration_val__raw_cot": {
+            "n": 24,
+            "strict_accuracy": 0.7083333333333334,
+            "relaxed_accuracy": 0.7083333333333334,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 54.875,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.9166666666666666,
+                "relaxed_accuracy": 0.9166666666666666
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "calibration_val__raw_direct": {
+            "n": 24,
+            "strict_accuracy": 0.16666666666666666,
+            "relaxed_accuracy": 0.16666666666666666,
+            "parse_valid_rate": 0.9166666666666666,
+            "truncation_rate": 0.041666666666666664,
+            "mean_tokens": 4.333333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_id__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.75,
+            "relaxed_accuracy": 0.75,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.0,
+            "mean_tokens": 48.28333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.6,
+                "relaxed_accuracy": 0.6
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.35,
+                "relaxed_accuracy": 0.35
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_id__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.016666666666666666,
+            "relaxed_accuracy": 0.016666666666666666,
+            "parse_valid_rate": 0.9666666666666667,
+            "truncation_rate": 0.03333333333333333,
+            "mean_tokens": 4.0,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.03333333333333333,
+                "relaxed_accuracy": 0.03333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_ood__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.6333333333333333,
+            "relaxed_accuracy": 0.6333333333333333,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 56.28333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.7333333333333333,
+                "relaxed_accuracy": 0.7333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.5333333333333333,
+                "relaxed_accuracy": 0.5333333333333333
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.65,
+                "relaxed_accuracy": 0.65
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              }
+            }
+          },
+          "test_ood__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.2833333333333333,
+            "relaxed_accuracy": 0.2833333333333333,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.15,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.36666666666666664,
+                "relaxed_accuracy": 0.36666666666666664
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.2,
+                "relaxed_accuracy": 0.2
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.3,
+                "relaxed_accuracy": 0.3
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              }
+            }
+          }
+        },
+        "passk_summary": {
+          "test_id__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.7760416666666666,
+              "pass@4": 0.9173076923076923,
+              "pass@8": 0.9711149961149962,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.75,
+                "256": 0.875,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.7786458333333334,
+              "pass@4": 0.9223443223443223,
+              "pass@8": 0.9736790986790987,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.75,
+                "256": 0.875,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 51.705729166666664,
+            "truncation_rate": 0.0026041666666666665
+          },
+          "test_ood__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.5989583333333334,
+              "pass@4": 0.7753891941391942,
+              "pass@8": 0.8593596218596219,
+              "pass@16": 0.9583333333333334,
+              "fixed_token_budget_accuracy": {
+                "128": 0.75,
+                "256": 0.8333333333333334,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 0.9583333333333334,
+                "2048": 0.9583333333333334,
+                "4096": 0.9583333333333334
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.5989583333333334,
+              "pass@4": 0.7753891941391942,
+              "pass@8": 0.8593596218596219,
+              "pass@16": 0.9583333333333334,
+              "fixed_token_budget_accuracy": {
+                "128": 0.75,
+                "256": 0.8333333333333334,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 0.9583333333333334,
+                "2048": 0.9583333333333334,
+                "4096": 0.9583333333333334
+              }
+            },
+            "mean_tokens_per_sample": 53.231770833333336,
+            "truncation_rate": 0.0026041666666666665
+          }
+        }
+      },
+      "mid_2_47684__rope_rl_math1": {
+        "checkpoint": "mid_2_47684",
+        "rope_from": "rl_math1",
+        "revision": "7bf45b3582c2e0348c2cde47d5366588c357e771",
+        "elapsed_seconds": 2323.7167496929997,
+        "peak_allocated_gib": 2.2989344596862793,
+        "retention_mcq": {
+          "n": 40,
+          "accuracy_letter": 0.45,
+          "accuracy_full_choice": 0.3
+        },
+        "greedy_summary": {
+          "calibration_val__chat_think": {
+            "n": 24,
+            "strict_accuracy": 0.9166666666666666,
+            "relaxed_accuracy": 0.9166666666666666,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 160.625,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.9166666666666666,
+                "relaxed_accuracy": 0.9166666666666666
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.9166666666666666,
+                "relaxed_accuracy": 0.9166666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              }
+            }
+          },
+          "calibration_val__raw_cot": {
+            "n": 24,
+            "strict_accuracy": 0.6666666666666666,
+            "relaxed_accuracy": 0.6666666666666666,
+            "parse_valid_rate": 0.9166666666666666,
+            "truncation_rate": 0.041666666666666664,
+            "mean_tokens": 83.91666666666667,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              }
+            }
+          },
+          "calibration_val__raw_direct": {
+            "n": 24,
+            "strict_accuracy": 0.16666666666666666,
+            "relaxed_accuracy": 0.16666666666666666,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.1666666666666665,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_id__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.9166666666666666,
+            "relaxed_accuracy": 0.9166666666666666,
+            "parse_valid_rate": 0.9666666666666667,
+            "truncation_rate": 0.03333333333333333,
+            "mean_tokens": 146.43333333333334,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.85,
+                "relaxed_accuracy": 0.85
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_id__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.9166666666666666,
+            "relaxed_accuracy": 0.9166666666666666,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 65.05,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "test_id__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.06666666666666667,
+            "relaxed_accuracy": 0.06666666666666667,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.15,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.13333333333333333,
+                "relaxed_accuracy": 0.13333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.15,
+                "relaxed_accuracy": 0.15
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_ood__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.8333333333333334,
+            "relaxed_accuracy": 0.8333333333333334,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 188.85,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.7666666666666667,
+                "relaxed_accuracy": 0.7666666666666667
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              }
+            }
+          },
+          "test_ood__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.6666666666666666,
+            "relaxed_accuracy": 0.6666666666666666,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 77.33333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.7333333333333333,
+                "relaxed_accuracy": 0.7333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.6,
+                "relaxed_accuracy": 0.6
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.4,
+                "relaxed_accuracy": 0.4
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              }
+            }
+          },
+          "test_ood__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.23333333333333334,
+            "relaxed_accuracy": 0.25,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.1666666666666665,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.3333333333333333,
+                "relaxed_accuracy": 0.3333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.13333333333333333,
+                "relaxed_accuracy": 0.16666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.4,
+                "relaxed_accuracy": 0.45
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.25,
+                "relaxed_accuracy": 0.25
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              }
+            }
+          }
+        },
+        "passk_summary": {
+          "test_id__chat_think": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9114583333333334,
+              "pass@4": 0.9894459706959706,
+              "pass@8": 0.9994366744366744,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9166666666666666,
+                "256": 0.9166666666666666,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 0.9583333333333334,
+                "2048": 0.9583333333333334,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9270833333333334,
+              "pass@4": 0.991529304029304,
+              "pass@8": 0.9994658119658121,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9166666666666666,
+                "256": 0.9166666666666666,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 0.9583333333333334,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 136.02083333333334,
+            "truncation_rate": 0.020833333333333332
+          },
+          "test_id__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.8776041666666666,
+              "pass@4": 0.980746336996337,
+              "pass@8": 0.9978632478632479,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 1.0,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.8802083333333334,
+              "pass@4": 0.980746336996337,
+              "pass@8": 0.9978632478632479,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 1.0,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 66.84895833333333,
+            "truncation_rate": 0.010416666666666666
+          },
+          "test_ood__chat_think": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.8619791666666666,
+              "pass@4": 0.9560210622710623,
+              "pass@8": 0.9583300958300959,
+              "pass@16": 0.9583333333333334,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.875,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 0.9583333333333334,
+                "2048": 0.9583333333333334,
+                "4096": 0.9583333333333334
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.8619791666666666,
+              "pass@4": 0.9560210622710623,
+              "pass@8": 0.9583300958300959,
+              "pass@16": 0.9583333333333334,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.875,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 0.9583333333333334,
+                "2048": 0.9583333333333334,
+                "4096": 0.9583333333333334
+              }
+            },
+            "mean_tokens_per_sample": 176.89322916666666,
+            "truncation_rate": 0.015625
+          },
+          "test_ood__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.6119791666666666,
+              "pass@4": 0.874702380952381,
+              "pass@8": 0.9528749028749028,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.75,
+                "256": 0.8333333333333334,
+                "384": 0.8333333333333334,
+                "512": 0.875,
+                "1024": 0.9583333333333334,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.6145833333333334,
+              "pass@4": 0.8747252747252747,
+              "pass@8": 0.9528749028749028,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.75,
+                "256": 0.8333333333333334,
+                "384": 0.8333333333333334,
+                "512": 0.875,
+                "1024": 0.9583333333333334,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 81.27864583333333,
+            "truncation_rate": 0.015625
+          }
+        }
+      },
+      "rl_math1__rope_rl_math1": {
+        "checkpoint": "rl_math1",
+        "rope_from": "rl_math1",
+        "revision": "f7c200ee6b26e20123b028b64bd5c95021403395",
+        "elapsed_seconds": 2866.9703395660003,
+        "peak_allocated_gib": 2.298302173614502,
+        "retention_mcq": {
+          "n": 40,
+          "accuracy_letter": 0.5,
+          "accuracy_full_choice": 0.375
+        },
+        "greedy_summary": {
+          "calibration_val__chat_think": {
+            "n": 24,
+            "strict_accuracy": 0.9583333333333334,
+            "relaxed_accuracy": 0.9583333333333334,
+            "parse_valid_rate": 0.9583333333333334,
+            "truncation_rate": 0.041666666666666664,
+            "mean_tokens": 216.125,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.9166666666666666,
+                "relaxed_accuracy": 0.9166666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "calibration_val__raw_cot": {
+            "n": 24,
+            "strict_accuracy": 0.7916666666666666,
+            "relaxed_accuracy": 0.7916666666666666,
+            "parse_valid_rate": 0.9166666666666666,
+            "truncation_rate": 0.041666666666666664,
+            "mean_tokens": 84.95833333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.9166666666666666,
+                "relaxed_accuracy": 0.9166666666666666
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.6666666666666666,
+                "relaxed_accuracy": 0.6666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "calibration_val__raw_direct": {
+            "n": 24,
+            "strict_accuracy": 0.20833333333333334,
+            "relaxed_accuracy": 0.20833333333333334,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.2083333333333335,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.25,
+                "relaxed_accuracy": 0.25
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_id__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.9666666666666667,
+            "relaxed_accuracy": 0.9833333333333333,
+            "parse_valid_rate": 0.9666666666666667,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 166.63333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.9333333333333333,
+                "relaxed_accuracy": 0.9666666666666667
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "test_id__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.9666666666666667,
+            "relaxed_accuracy": 0.9666666666666667,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 68.41666666666667,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.9333333333333333,
+                "relaxed_accuracy": 0.9333333333333333
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "test_id__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.05,
+            "relaxed_accuracy": 0.05,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 3.533333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.1,
+                "relaxed_accuracy": 0.1
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.15,
+                "relaxed_accuracy": 0.15
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_ood__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.9,
+            "relaxed_accuracy": 0.9,
+            "parse_valid_rate": 0.9666666666666667,
+            "truncation_rate": 0.03333333333333333,
+            "mean_tokens": 264.96666666666664,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.9666666666666667,
+                "relaxed_accuracy": 0.9666666666666667
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "test_ood__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.8166666666666667,
+            "relaxed_accuracy": 0.8166666666666667,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 80.51666666666667,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.6,
+                "relaxed_accuracy": 0.6
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_ood__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.3,
+            "relaxed_accuracy": 0.3,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.1166666666666667,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.4,
+                "relaxed_accuracy": 0.4
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.2,
+                "relaxed_accuracy": 0.2
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.55,
+                "relaxed_accuracy": 0.55
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.3,
+                "relaxed_accuracy": 0.3
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              }
+            }
+          }
+        },
+        "passk_summary": {
+          "test_id__chat_think": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9583333333333334,
+              "pass@4": 0.9998855311355311,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9583333333333334,
+                "256": 0.9583333333333334,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9791666666666666,
+              "pass@4": 1.0,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9583333333333334,
+                "256": 0.9583333333333334,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 169.77083333333334,
+            "truncation_rate": 0.013020833333333334
+          },
+          "test_id__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9140625,
+              "pass@4": 0.991735347985348,
+              "pass@8": 0.9994658119658121,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9583333333333334,
+                "256": 0.9583333333333334,
+                "384": 0.9583333333333334,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9166666666666666,
+              "pass@4": 0.9919642857142857,
+              "pass@8": 0.9994658119658121,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9583333333333334,
+                "256": 0.9583333333333334,
+                "384": 0.9583333333333334,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 78.87760416666667,
+            "truncation_rate": 0.03125
+          },
+          "test_ood__chat_think": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9036458333333334,
+              "pass@4": 0.9984890109890109,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9166666666666666,
+                "256": 0.9166666666666666,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9114583333333334,
+              "pass@4": 0.9985119047619048,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9583333333333334,
+                "256": 0.9583333333333334,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 253.38802083333334,
+            "truncation_rate": 0.059895833333333336
+          },
+          "test_ood__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.7734375,
+              "pass@4": 0.9892399267399267,
+              "pass@8": 0.9998219373219372,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 0.9583333333333334,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.7864583333333334,
+              "pass@4": 0.9910027472527473,
+              "pass@8": 0.9998478373478373,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 0.9583333333333334,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 104.8046875,
+            "truncation_rate": 0.0703125
+          }
+        }
+      },
+      "rl_math2b__rope_rl_math2b": {
+        "checkpoint": "rl_math2b",
+        "rope_from": "rl_math2b",
+        "revision": "c1e52cdebc28aa59c5126922f2d4b96e934c10af",
+        "elapsed_seconds": 1485.0762516500001,
+        "peak_allocated_gib": 2.0476021766662598,
+        "retention_mcq": {
+          "n": 40,
+          "accuracy_letter": 0.5,
+          "accuracy_full_choice": 0.375
+        },
+        "greedy_summary": {
+          "calibration_val__chat_think": {
+            "n": 24,
+            "strict_accuracy": 0.9166666666666666,
+            "relaxed_accuracy": 0.9166666666666666,
+            "parse_valid_rate": 0.9583333333333334,
+            "truncation_rate": 0.041666666666666664,
+            "mean_tokens": 219.75,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "calibration_val__raw_cot": {
+            "n": 24,
+            "strict_accuracy": 0.875,
+            "relaxed_accuracy": 0.875,
+            "parse_valid_rate": 0.9166666666666666,
+            "truncation_rate": 0.08333333333333333,
+            "mean_tokens": 111.79166666666667,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.9166666666666666,
+                "relaxed_accuracy": 0.9166666666666666
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "calibration_val__raw_direct": {
+            "n": 24,
+            "strict_accuracy": 0.20833333333333334,
+            "relaxed_accuracy": 0.20833333333333334,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.2083333333333335,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.25,
+                "relaxed_accuracy": 0.25
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_id__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.9333333333333333,
+            "relaxed_accuracy": 0.9666666666666667,
+            "parse_valid_rate": 0.9666666666666667,
+            "truncation_rate": 0.0,
+            "mean_tokens": 166.65,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8666666666666667,
+                "relaxed_accuracy": 0.9333333333333333
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              }
+            }
+          },
+          "test_id__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.9666666666666667,
+            "relaxed_accuracy": 0.9666666666666667,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.0,
+            "mean_tokens": 68.31666666666666,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.9333333333333333,
+                "relaxed_accuracy": 0.9333333333333333
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "test_id__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.05,
+            "relaxed_accuracy": 0.05,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.2,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.1,
+                "relaxed_accuracy": 0.1
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.15,
+                "relaxed_accuracy": 0.15
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_ood__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.8666666666666667,
+            "relaxed_accuracy": 0.8666666666666667,
+            "parse_valid_rate": 0.9166666666666666,
+            "truncation_rate": 0.08333333333333333,
+            "mean_tokens": 290.3333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.9333333333333333,
+                "relaxed_accuracy": 0.9333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_ood__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.8333333333333334,
+            "relaxed_accuracy": 0.85,
+            "parse_valid_rate": 0.9333333333333333,
+            "truncation_rate": 0.05,
+            "mean_tokens": 92.41666666666667,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8666666666666667
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.85
+              }
+            }
+          },
+          "test_ood__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.3,
+            "relaxed_accuracy": 0.3,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.1333333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.4,
+                "relaxed_accuracy": 0.4
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.2,
+                "relaxed_accuracy": 0.2
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.55,
+                "relaxed_accuracy": 0.55
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.3,
+                "relaxed_accuracy": 0.3
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              }
+            }
+          }
+        },
+        "passk_summary": {}
+      },
+      "rl-mopd_249__rope_rl-mopd_249": {
+        "checkpoint": "rl-mopd_249",
+        "rope_from": "rl-mopd_249",
+        "revision": "7abae15437c2e7f1b2cd986be562344f204a17f3",
+        "elapsed_seconds": 2669.9812646220003,
+        "peak_allocated_gib": 2.2989344596862793,
+        "retention_mcq": {
+          "n": 40,
+          "accuracy_letter": 0.55,
+          "accuracy_full_choice": 0.375
+        },
+        "greedy_summary": {
+          "calibration_val__chat_think": {
+            "n": 24,
+            "strict_accuracy": 0.8333333333333334,
+            "relaxed_accuracy": 0.8333333333333334,
+            "parse_valid_rate": 0.875,
+            "truncation_rate": 0.125,
+            "mean_tokens": 191.08333333333334,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              }
+            }
+          },
+          "calibration_val__raw_cot": {
+            "n": 24,
+            "strict_accuracy": 0.9166666666666666,
+            "relaxed_accuracy": 0.9166666666666666,
+            "parse_valid_rate": 0.9166666666666666,
+            "truncation_rate": 0.08333333333333333,
+            "mean_tokens": 113.20833333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "calibration_val__raw_direct": {
+            "n": 24,
+            "strict_accuracy": 0.20833333333333334,
+            "relaxed_accuracy": 0.20833333333333334,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.2083333333333335,
+            "by_difficulty": {
+              "easy": {
+                "n": 12,
+                "strict_accuracy": 0.25,
+                "relaxed_accuracy": 0.25
+              },
+              "medium": {
+                "n": 12,
+                "strict_accuracy": 0.16666666666666666,
+                "relaxed_accuracy": 0.16666666666666666
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 4,
+                "strict_accuracy": 0.5,
+                "relaxed_accuracy": 0.5
+              },
+              "gcd_lcm": {
+                "n": 4,
+                "strict_accuracy": 0.75,
+                "relaxed_accuracy": 0.75
+              },
+              "linear_equation": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "modular_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "sequence_and_base": {
+                "n": 4,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_id__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.9833333333333333,
+            "relaxed_accuracy": 0.9833333333333333,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 126.55,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.9666666666666667,
+                "relaxed_accuracy": 0.9666666666666667
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_id__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.9666666666666667,
+            "relaxed_accuracy": 0.9666666666666667,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.0,
+            "mean_tokens": 67.58333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.9333333333333333,
+                "relaxed_accuracy": 0.9333333333333333
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 1.0,
+                "relaxed_accuracy": 1.0
+              }
+            }
+          },
+          "test_id__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.05,
+            "relaxed_accuracy": 0.05,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.2,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.1,
+                "relaxed_accuracy": 0.1
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            },
+            "by_family": {
+              "linear_equation": {
+                "n": 20,
+                "strict_accuracy": 0.15,
+                "relaxed_accuracy": 0.15
+              },
+              "modular_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              },
+              "multi_step_arithmetic": {
+                "n": 20,
+                "strict_accuracy": 0.0,
+                "relaxed_accuracy": 0.0
+              }
+            }
+          },
+          "test_ood__chat_think": {
+            "n": 60,
+            "strict_accuracy": 0.8833333333333333,
+            "relaxed_accuracy": 0.8833333333333333,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 188.05,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.9333333333333333,
+                "relaxed_accuracy": 0.9333333333333333
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8333333333333334,
+                "relaxed_accuracy": 0.8333333333333334
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.9,
+                "relaxed_accuracy": 0.9
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.8,
+                "relaxed_accuracy": 0.8
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_ood__raw_cot": {
+            "n": 60,
+            "strict_accuracy": 0.9166666666666666,
+            "relaxed_accuracy": 0.9166666666666666,
+            "parse_valid_rate": 0.9833333333333333,
+            "truncation_rate": 0.016666666666666666,
+            "mean_tokens": 107.5,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.9666666666666667,
+                "relaxed_accuracy": 0.9666666666666667
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.8666666666666667,
+                "relaxed_accuracy": 0.8666666666666667
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.85,
+                "relaxed_accuracy": 0.85
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.95,
+                "relaxed_accuracy": 0.95
+              }
+            }
+          },
+          "test_ood__raw_direct": {
+            "n": 60,
+            "strict_accuracy": 0.3,
+            "relaxed_accuracy": 0.3,
+            "parse_valid_rate": 1.0,
+            "truncation_rate": 0.0,
+            "mean_tokens": 3.1333333333333333,
+            "by_difficulty": {
+              "easy": {
+                "n": 30,
+                "strict_accuracy": 0.4,
+                "relaxed_accuracy": 0.4
+              },
+              "medium": {
+                "n": 30,
+                "strict_accuracy": 0.2,
+                "relaxed_accuracy": 0.2
+              }
+            },
+            "by_family": {
+              "combinatorics_counting": {
+                "n": 20,
+                "strict_accuracy": 0.55,
+                "relaxed_accuracy": 0.55
+              },
+              "gcd_lcm": {
+                "n": 20,
+                "strict_accuracy": 0.3,
+                "relaxed_accuracy": 0.3
+              },
+              "sequence_and_base": {
+                "n": 20,
+                "strict_accuracy": 0.05,
+                "relaxed_accuracy": 0.05
+              }
+            }
+          }
+        },
+        "passk_summary": {
+          "test_id__chat_think": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9296875,
+              "pass@4": 0.9943910256410257,
+              "pass@8": 0.9998543123543123,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.9583333333333334,
+                "256": 0.9583333333333334,
+                "384": 1.0,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9322916666666666,
+              "pass@4": 0.9943910256410257,
+              "pass@8": 0.9998543123543123,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 1.0,
+                "256": 1.0,
+                "384": 1.0,
+                "512": 1.0,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 126.21354166666667,
+            "truncation_rate": 0.015625
+          },
+          "test_id__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9140625,
+              "pass@4": 0.9940247252747253,
+              "pass@8": 0.9998543123543123,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 0.9583333333333334,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9192708333333334,
+              "pass@4": 0.994253663003663,
+              "pass@8": 0.9998543123543123,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 0.9583333333333334,
+                "512": 0.9583333333333334,
+                "1024": 0.9583333333333334,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 78.33072916666667,
+            "truncation_rate": 0.020833333333333332
+          },
+          "test_ood__chat_think": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.9088541666666666,
+              "pass@4": 0.9994963369963369,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.875,
+                "384": 0.9166666666666666,
+                "512": 0.9583333333333334,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.9114583333333334,
+              "pass@4": 0.9994963369963369,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.875,
+                "384": 0.9166666666666666,
+                "512": 0.9583333333333334,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 204.2421875,
+            "truncation_rate": 0.036458333333333336
+          },
+          "test_ood__raw_cot": {
+            "n_items": 24,
+            "samples_per_item": 16,
+            "strict": {
+              "pass@1": 0.8359375,
+              "pass@4": 0.9972527472527473,
+              "pass@8": 0.9999967624967625,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "relaxed": {
+              "pass@1": 0.8489583333333334,
+              "pass@4": 0.9981456043956044,
+              "pass@8": 1.0,
+              "pass@16": 1.0,
+              "fixed_token_budget_accuracy": {
+                "128": 0.875,
+                "256": 0.9166666666666666,
+                "384": 0.9166666666666666,
+                "512": 0.9166666666666666,
+                "1024": 1.0,
+                "2048": 1.0,
+                "4096": 1.0
+              }
+            },
+            "mean_tokens_per_sample": 123.70052083333333,
+            "truncation_rate": 0.049479166666666664
+          }
+        }
+      }
+    }
+  }
+}

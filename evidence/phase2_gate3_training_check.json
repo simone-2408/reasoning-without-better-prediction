@@ -1,0 +1,300 @@
+{
+  "kind": "verified_phase2_gate3_training_envelope",
+  "drive_run_dir": "artifacts/phase2/runs/20261203T110113.114692Z",
+  "log": "20261203T110113.114692Z.verify.log",
+  "exit_status": 0,
+  "artifact_sha256": {
+    "gate3_training_check.json": "2d629ba457ddc624446baaa878139d5913464895f6b6baaf103f5a83f7120edf",
+    "20261203T110113.114692Z.verify.log": "876513e519e71a273829d409b625254aa054eff4b98ffeaa5d8b117d6be462af"
+  },
+  "report": {
+    "schema": "phase2-training-envelope-v1",
+    "contract": {
+      "pool_train_sha256": "4c9dcdb1d21cc15d320f6be46e0a1d2ae148e7ac9593712f26ad4509bed85d11",
+      "target_flops": 3000000000000000.0,
+      "lr": 5e-06,
+      "gpu": "NVIDIA L4",
+      "gpu_capacity_bytes": 23659151360,
+      "offload_reference": true,
+      "torch": "2.14.1+cu130",
+      "accounting_revision": "batched-rollout-v2",
+      "code_sha256": {
+        "run_phase2_experiment.py": "b1bbd83893b597489b6558cb4cdd52163900efebc4dac9ab2ac83553969950ba",
+        "phase2_trainer.py": "419c27e9837e982017b2fda334909d7d42b24e459b0e771b4e3d7446fd53624b",
+        "phase2_flop_ledger.py": "3f28a8f99abc176eae38a4522fc8176a60c3ef7b83a704612211c3aa31d7bc87",
+        "run_phase1_reasoning.py": "e0f04cf9c0624c04ce0d210b5a3ddf1df0ae68cdea3af1bf0a0a851f5cb47ba1"
+      }
+    },
+    "arms": {
+      "M2": {
+        "ledger": {
+          "arm": "M2",
+          "seed": 20261202,
+          "grad_checkpointing": true,
+          "rollout_prefill_flops": 5021011542016,
+          "rollout_decode_flops": 2539066228736,
+          "rollout_decode_inactive_positions": 448,
+          "ref_forward_flops": 7174185156608,
+          "policy_train_flops": 28696740626432,
+          "optimizer_steps": 2,
+          "unique_prompts": 2,
+          "prompt_exposures": 2,
+          "generated_tokens": 818,
+          "failed_rollouts": 0,
+          "train_tokens_total": 3614,
+          "train_tokens_supervised": 798,
+          "padding_tokens": 0,
+          "gold_answer_bytes": 0,
+          "rollout_seconds": 11.578060882000045,
+          "ref_seconds": 4.723546422000027,
+          "train_seconds": 4.097015020000072,
+          "optimizer_seconds": 0.2440246329999809,
+          "verifier_seconds": 0.0026222930002859357,
+          "data_seconds": 0.0,
+          "checkpoint_io_seconds": 0.0,
+          "peak_allocated_gib": 18.207045555114746,
+          "gpu_capacity_gib": 22.0343017578125,
+          "accounting_revision": "batched-rollout-v2",
+          "total_model_flops": 43431003553792,
+          "total_wall_seconds": 20.64526925000041,
+          "effective_tflops": 2.103678233878744,
+          "peak_vram_fraction": 0.8263046297193983
+        },
+        "elapsed_wall_seconds": 23.610587816999896,
+        "optimizer_updates_in_final_stage": 2,
+        "step_logs": [
+          {
+            "prompt_idx": 1,
+            "optimizer_step": 1,
+            "mean_reward": 0.625,
+            "parse_valid_rate": 0.875,
+            "mixed": true,
+            "loss": -0.14660755544900894,
+            "kl": 0.0001974730335887353,
+            "grad_norm": 8.94351863861084,
+            "total_flops": 21432566710272,
+            "peak_gib": 16.208802223205566
+          },
+          {
+            "prompt_idx": 2,
+            "optimizer_step": 2,
+            "mean_reward": 0.875,
+            "parse_valid_rate": 0.875,
+            "mixed": true,
+            "loss": 0.2872834261506796,
+            "kl": 0.0007604941725730896,
+            "grad_norm": 9.91866683959961,
+            "total_flops": 43431003553792,
+            "peak_gib": 18.207045555114746
+          }
+        ],
+        "largest_observed_budget_increment": 21998436843520,
+        "fused_adamw": true,
+        "passed": true
+      },
+      "M3": {
+        "ledger": {
+          "arm": "M3",
+          "seed": 20261202,
+          "grad_checkpointing": true,
+          "rollout_prefill_flops": 5078684008448,
+          "rollout_decode_flops": 5376956432384,
+          "rollout_decode_inactive_positions": 1450,
+          "ref_forward_flops": 8022632169472,
+          "policy_train_flops": 37929033662464,
+          "optimizer_steps": 4,
+          "unique_prompts": 10,
+          "prompt_exposures": 10,
+          "generated_tokens": 1208,
+          "failed_rollouts": 0,
+          "train_tokens_total": 4774,
+          "train_tokens_supervised": 1918,
+          "padding_tokens": 0,
+          "gold_answer_bytes": 1101,
+          "rollout_seconds": 14.371785380999881,
+          "ref_seconds": 3.6049430479999955,
+          "train_seconds": 5.928127968000354,
+          "optimizer_seconds": 0.309642488999998,
+          "verifier_seconds": 0.003953458999831128,
+          "data_seconds": 0.005303735000097731,
+          "checkpoint_io_seconds": 0.0,
+          "peak_allocated_gib": 18.209824562072754,
+          "gpu_capacity_gib": 22.0343017578125,
+          "accounting_revision": "batched-rollout-v2",
+          "total_model_flops": 56407306272768,
+          "total_wall_seconds": 24.223756080000157,
+          "effective_tflops": 2.328594545225772,
+          "peak_vram_fraction": 0.8264307515719787
+        },
+        "elapsed_wall_seconds": 27.053173603999994,
+        "optimizer_updates_in_final_stage": 2,
+        "step_logs": {
+          "stage1_cpt": [
+            {
+              "step": 1,
+              "loss": 1.7598014175891876,
+              "grad_norm": 33.589012145996094,
+              "total_flops": 2867775275008,
+              "peak_gib": 16.241814613342285
+            },
+            {
+              "step": 2,
+              "loss": 1.6008378267288208,
+              "grad_norm": 31.877864837646484,
+              "total_flops": 5838504984576,
+              "peak_gib": 18.191482543945312
+            }
+          ],
+          "stage2_grpo": [
+            {
+              "prompt_idx": 1,
+              "optimizer_step": 3,
+              "mean_reward": 0.25,
+              "parse_valid_rate": 0.375,
+              "mixed": true,
+              "loss": 0.3300343230366707,
+              "kl": 0.00033648390923776933,
+              "grad_norm": 6.922140121459961,
+              "total_flops": 34423804559360,
+              "peak_gib": 18.191482543945312
+            },
+            {
+              "prompt_idx": 2,
+              "optimizer_step": 4,
+              "mean_reward": 0.875,
+              "parse_valid_rate": 1.0,
+              "mixed": true,
+              "loss": -0.08993658423423767,
+              "kl": 0.010153844589140357,
+              "grad_norm": 7.224541664123535,
+              "total_flops": 56407306272768,
+              "peak_gib": 18.209824562072754
+            }
+          ]
+        },
+        "largest_observed_budget_increment": 28585299574784,
+        "fused_adamw": true,
+        "passed": true
+      },
+      "M1": {
+        "ledger": {
+          "arm": "M1",
+          "seed": 20261202,
+          "grad_checkpointing": true,
+          "rollout_prefill_flops": 0,
+          "rollout_decode_flops": 0,
+          "rollout_decode_inactive_positions": 0,
+          "ref_forward_flops": 0,
+          "policy_train_flops": 5838504984576,
+          "optimizer_steps": 2,
+          "unique_prompts": 8,
+          "prompt_exposures": 8,
+          "generated_tokens": 0,
+          "failed_rollouts": 0,
+          "train_tokens_total": 741,
+          "train_tokens_supervised": 733,
+          "padding_tokens": 0,
+          "gold_answer_bytes": 1101,
+          "rollout_seconds": 0.0,
+          "ref_seconds": 0.0,
+          "train_seconds": 2.0822786629998973,
+          "optimizer_seconds": 0.1572121019999031,
+          "verifier_seconds": 0.0,
+          "data_seconds": 0.007227367999803391,
+          "checkpoint_io_seconds": 0.0,
+          "peak_allocated_gib": 18.191482543945312,
+          "gpu_capacity_gib": 22.0343017578125,
+          "accounting_revision": "batched-rollout-v2",
+          "total_model_flops": 5838504984576,
+          "total_wall_seconds": 2.2467181329996038,
+          "effective_tflops": 2.598681560815546,
+          "peak_vram_fraction": 0.8255983213761392
+        },
+        "elapsed_wall_seconds": 2.3742056880000746,
+        "optimizer_updates_in_final_stage": 2,
+        "step_logs": [
+          {
+            "step": 1,
+            "loss": 1.7598014175891876,
+            "grad_norm": 33.589012145996094,
+            "total_flops": 2867775275008,
+            "peak_gib": 16.241814613342285
+          },
+          {
+            "step": 2,
+            "loss": 1.6008378267288208,
+            "grad_norm": 31.877864837646484,
+            "total_flops": 5838504984576,
+            "peak_gib": 18.191482543945312
+          }
+        ],
+        "largest_observed_budget_increment": 2970729709568,
+        "fused_adamw": true,
+        "passed": true
+      },
+      "M4": {
+        "ledger": {
+          "arm": "M4",
+          "seed": 20261202,
+          "grad_checkpointing": true,
+          "rollout_prefill_flops": 0,
+          "rollout_decode_flops": 0,
+          "rollout_decode_inactive_positions": 0,
+          "ref_forward_flops": 0,
+          "policy_train_flops": 15362352611328,
+          "optimizer_steps": 2,
+          "unique_prompts": 8,
+          "prompt_exposures": 8,
+          "generated_tokens": 0,
+          "failed_rollouts": 0,
+          "train_tokens_total": 1933,
+          "train_tokens_supervised": 527,
+          "padding_tokens": 0,
+          "gold_answer_bytes": 1101,
+          "rollout_seconds": 0.0,
+          "ref_seconds": 0.0,
+          "train_seconds": 2.1063508739998724,
+          "optimizer_seconds": 0.15555231999996977,
+          "verifier_seconds": 0.0,
+          "data_seconds": 0.010038359999725799,
+          "checkpoint_io_seconds": 0.0,
+          "peak_allocated_gib": 18.23164939880371,
+          "gpu_capacity_gib": 22.0343017578125,
+          "accounting_revision": "batched-rollout-v2",
+          "total_model_flops": 15362352611328,
+          "total_wall_seconds": 2.271941553999568,
+          "effective_tflops": 6.761772803655019,
+          "peak_vram_fraction": 0.8274212452563641
+        },
+        "elapsed_wall_seconds": 2.396683759000098,
+        "optimizer_updates_in_final_stage": 2,
+        "step_logs": [
+          {
+            "step": 1,
+            "loss": 0.856007307767868,
+            "grad_norm": 40.67308044433594,
+            "total_flops": 7628810485760,
+            "peak_gib": 16.250842094421387
+          },
+          {
+            "step": 2,
+            "loss": 0.6762648895382881,
+            "grad_norm": 25.99370765686035,
+            "total_flops": 15362352611328,
+            "peak_gib": 18.23164939880371
+          }
+        ],
+        "largest_observed_budget_increment": 7733542125568,
+        "fused_adamw": true,
+        "passed": true
+      }
+    },
+    "gpu_name": "NVIDIA L4",
+    "gpu_capacity_gib": 22.0343017578125,
+    "peak_allocated_gib": 18.23164939880371,
+    "peak_vram_fraction": 0.8274212452563641,
+    "largest_observed_increment_fraction_of_full_target": 0.009528433191594667,
+    "max_realized_flop_spread": 0.05,
+    "passed": true
+  }
+}

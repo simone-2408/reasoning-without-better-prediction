@@ -1,0 +1,1756 @@
+{
+  "policy": "Source capture and reuse cue screen. All candidates still require a provenance and rights review.",
+  "cutoff": "2026-09-19T00:00:00+00:00",
+  "wikipedia": {
+    "counts": {
+      "first_revision_captured": 44
+    },
+    "uncaptured_revision_ids": [],
+    "records": [
+      {
+        "revision_id": 1377896779,
+        "page_id": 84386347,
+        "source_url": "https://en.wikipedia.org/wiki/Battle_of_Amzacea",
+        "source_wikitext_sha256": "03217b854b2d1c4854bf64c61fd53f3c46d54765142ebc5ba09b953bcbf1655c",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379066412,
+        "page_id": 84444552,
+        "source_url": "https://en.wikipedia.org/wiki/Poseidon_Karpathos_F.C.",
+        "source_wikitext_sha256": "646ad94342cf8ec641ad28248762043d9e943cdde01339c0edd1ef4c876af0e1",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379068877,
+        "page_id": 84444721,
+        "source_url": "https://en.wikipedia.org/wiki/A._D._Sui",
+        "source_wikitext_sha256": "0c4b1d2f14776a87563625b2cf7a90c55091edb301dea2cbaf5ef200e3fe33bf",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379078331,
+        "page_id": 84445230,
+        "source_url": "https://en.wikipedia.org/wiki/2026_Central_Oklahoma_Bronchos_football_team",
+        "source_wikitext_sha256": "9f1ecf64e5189128b0a28fa5f0470eec7181f3f0f6f549c8e13a6b8475e21d49",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379091955,
+        "page_id": 84445866,
+        "source_url": "https://en.wikipedia.org/wiki/Steven_Lawrence_(documentary_filmmaker)",
+        "source_wikitext_sha256": "0016bd60f05fa805c594c4a56b475a6682ee176f0918f9d8071b0a0cecfbbdc4",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379094522,
+        "page_id": 84445988,
+        "source_url": "https://en.wikipedia.org/wiki/HSwMS_Virgo_(1902)",
+        "source_wikitext_sha256": "c624b15b8d7b0b39bfbf0a05ff8a652dd3226a4bd3d78950c338761a30509545",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379409712,
+        "page_id": 84461086,
+        "source_url": "https://en.wikipedia.org/wiki/Killing_of_Christian_Zedig",
+        "source_wikitext_sha256": "5cfec40b9ee20d4aebbdb5f5a40fad7afb0db88273de42b1367e9e2179679fac",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379430094,
+        "page_id": 84462013,
+        "source_url": "https://en.wikipedia.org/wiki/1934–35_Jersey_Reds_season",
+        "source_wikitext_sha256": "f500eebc793dffaa2822f5b223102359d3ebdc5a58d4600dc88af2ce97b16220",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379781085,
+        "page_id": 84475472,
+        "source_url": "https://en.wikipedia.org/wiki/Stormy_Weather_(Stella_Parton_song)",
+        "source_wikitext_sha256": "655c788a03f6709a184878ffbbdc4ad9caa7d84a7421d442ec82a589975820a1",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1379790426,
+        "page_id": 84475889,
+        "source_url": "https://en.wikipedia.org/wiki/Kenneth_Senne",
+        "source_wikitext_sha256": "b45c4a81525ce8111f75b891d5271b9294a682beab3a9ae8799fe592370bdf15",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380091451,
+        "page_id": 84493824,
+        "source_url": "https://en.wikipedia.org/wiki/Bernhard_Greuter",
+        "source_wikitext_sha256": "663b8dbfb20a11f69736b001dc9b9eaedb5015d09af0ffa15d1bcffd96e95fe2",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380091474,
+        "page_id": 84493826,
+        "source_url": "https://en.wikipedia.org/wiki/Lordship_of_Rothenburg",
+        "source_wikitext_sha256": "14b6a29a52290c286fa98db74af8dc4ea008419ed86a0a40d7a508f50cd1335e",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380091735,
+        "page_id": 84493850,
+        "source_url": "https://en.wikipedia.org/wiki/Villaranon",
+        "source_wikitext_sha256": "667c6e560deb99ed863d3c40b43d9ac370e4233e8febf1d0d9ce0358ea10830f",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380094437,
+        "page_id": 84494040,
+        "source_url": "https://en.wikipedia.org/wiki/L'appel_(Belgian_magazine)",
+        "source_wikitext_sha256": "a8d4a161a7cfab587d6abf47573a6dd4a48a04a5cfdebaf4cad79f2ac2df640e",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380094501,
+        "page_id": 84494045,
+        "source_url": "https://en.wikipedia.org/wiki/Rodolfo_Zimmermann",
+        "source_wikitext_sha256": "79eb7dcdf32fd5fb400389e1ddbfb44e88a7f1e490a9a68af6e0bbee9976694d",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380113316,
+        "page_id": 84494950,
+        "source_url": "https://en.wikipedia.org/wiki/Max_20",
+        "source_wikitext_sha256": "94512493c0d960c91cbc7242a94d2fd15c2c81081409ca52b2400490389775a3",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380116460,
+        "page_id": 84495104,
+        "source_url": "https://en.wikipedia.org/wiki/2026–27_UC_San_Diego_Tritons_men's_basketball_team",
+        "source_wikitext_sha256": "ae2be1533bf462a16e0c7b829fe0d2336619dd8b8c89c9b931f9bacd76f3d09c",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380118888,
+        "page_id": 84495230,
+        "source_url": "https://en.wikipedia.org/wiki/AL_Deville-Maromme",
+        "source_wikitext_sha256": "56b235e4a15dea5a6af272e32a3d34679b43d2995e9d87095dbd24674bfd86e9",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380119959,
+        "page_id": 84495286,
+        "source_url": "https://en.wikipedia.org/wiki/Chandra_Narayan_Singha",
+        "source_wikitext_sha256": "db5327e19ada162ebc157447376edc1e7289ef7901a70fdac569fc2c02fc937c",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380130685,
+        "page_id": 84495743,
+        "source_url": "https://en.wikipedia.org/wiki/Mary_Wiedman",
+        "source_wikitext_sha256": "841d099ac47e8ebe0108c5b5509e526c71e7bb9875c79223ea2552c85c02e65e",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380232792,
+        "page_id": 84506329,
+        "source_url": "https://en.wikipedia.org/wiki/Battle_of_Saveh",
+        "source_wikitext_sha256": "2133724ec1d98fee9c9f61b31b0579f9de12090eed2dc441e52ab11ec5aa9a84",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380239528,
+        "page_id": 84506836,
+        "source_url": "https://en.wikipedia.org/wiki/Agnes_Hutapea",
+        "source_wikitext_sha256": "1a18bc9353df27154321fb6aa3651988488585bb4b0c24e7d594d737ff4b2204",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380255615,
+        "page_id": 84507690,
+        "source_url": "https://en.wikipedia.org/wiki/Muse_Knoxville",
+        "source_wikitext_sha256": "3e2dbec7deebd607d10f8723d48be1b842c5115a94ab8b76a87117ac8f424a8f",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380256088,
+        "page_id": 84507712,
+        "source_url": "https://en.wikipedia.org/wiki/Gymnocalycium_schickendantzii",
+        "source_wikitext_sha256": "854e491479dbe29cf981e283dee29b643b953fa66dcefe15cce3a7cc53867695",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380256634,
+        "page_id": 84507742,
+        "source_url": "https://en.wikipedia.org/wiki/Future_one_China",
+        "source_wikitext_sha256": "4d304aca49e49731fa4164d1da8baebe07bf29da015bb0a0b6ed530cc150e7f3",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380257323,
+        "page_id": 84507791,
+        "source_url": "https://en.wikipedia.org/wiki/1971–72_Tunisian_National_Championship",
+        "source_wikitext_sha256": "f9b6db88dd91b92ae2a5298639043a89b4a11da04d8945e4f60c5267cc4d7cae",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380257744,
+        "page_id": 84507814,
+        "source_url": "https://en.wikipedia.org/wiki/Crookedwood_GAA",
+        "source_wikitext_sha256": "d194d6839e2c9273dc5d165627bbd2b33faa5a3d150e851d20cb5e2ddd551bc1",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380268806,
+        "page_id": 84508284,
+        "source_url": "https://en.wikipedia.org/wiki/Stella_Grace_Fitzgerald",
+        "source_wikitext_sha256": "d11d77ee2c5f7265d8eb89cdecb181b77b225c74652287aba5b7e3ef89c34025",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380285535,
+        "page_id": 84508921,
+        "source_url": "https://en.wikipedia.org/wiki/Patricia_Radelet-de_Grave",
+        "source_wikitext_sha256": "fdc30ce248214c5c9b30d92d42d49f7f31cfbd79f85b2b9fadb744e0da87f334",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380287644,
+        "page_id": 84508985,
+        "source_url": "https://en.wikipedia.org/wiki/2026–27_Oregon_Ducks_men's_basketball_team",
+        "source_wikitext_sha256": "eb44aa7e2e53e15cd26caa58532da5f8d8c15dad279f103d5fb00b29ff6735e8",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380288303,
+        "page_id": 84509006,
+        "source_url": "https://en.wikipedia.org/wiki/2000_All-Big_East_Conference_football_team",
+        "source_wikitext_sha256": "d0f01c393d122a59ca58ffaee57c57b687e304ed4a3b2c9a60d61ebe7991ba4d",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380302432,
+        "page_id": 84510560,
+        "source_url": "https://en.wikipedia.org/wiki/Sumner_Township,_Sumner_County,_Kansas",
+        "source_wikitext_sha256": "59b4f26cf2de5db76c318c3d25ac2331525119f1102b97e1bfd8819497d129d1",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380438814,
+        "page_id": 84521142,
+        "source_url": "https://en.wikipedia.org/wiki/UK–US_Exchange_of_Notes_on_the_British_Indian_Ocean_Territory",
+        "source_wikitext_sha256": "38d9fd66378f1d06ec4a6358ef1d6b33e207a945d229609a3e280944f72b71a8",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380447489,
+        "page_id": 84521486,
+        "source_url": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Coudekerque-Branche",
+        "source_wikitext_sha256": "c904d33689b893cabd03545431de9e7ffde55815057dc77b469cc206248ebe03",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380451364,
+        "page_id": 84521686,
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_series",
+        "source_wikitext_sha256": "176edb70941476cac99edd65a8f52c50b3a665c6021b4237f2c056a10a57e062",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380451643,
+        "page_id": 84521706,
+        "source_url": "https://en.wikipedia.org/wiki/REO_Royale",
+        "source_wikitext_sha256": "43af5df53302d3d3d25d886476af814818d9a78b58d8daefd91748f3f4c46939",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380455026,
+        "page_id": 84521852,
+        "source_url": "https://en.wikipedia.org/wiki/Abu_Zayyan_IV",
+        "source_wikitext_sha256": "12677b0e3ba74113add89ba805a7ed6236e4568bc47b4104df8c0866dd9af33c",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380478727,
+        "page_id": 84524494,
+        "source_url": "https://en.wikipedia.org/wiki/Yoelkis_Guibert",
+        "source_wikitext_sha256": "417e9d5da22e96e8b08b420e2cea7c619f7f88731356745684484cc3dfeec9f7",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380479922,
+        "page_id": 84524555,
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships_–_Men's_singles",
+        "source_wikitext_sha256": "b39a0d873e0fce500927aa530ce28386485fdad0c499d032548a1933530f7dbe",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380603265,
+        "page_id": 84530249,
+        "source_url": "https://en.wikipedia.org/wiki/Anton_von_Wiplinger",
+        "source_wikitext_sha256": "a268f1d70b7b6ff3257dcd47c5cb41ed2c22e54b11974e584480231555f9d3dd",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380613162,
+        "page_id": 84530677,
+        "source_url": "https://en.wikipedia.org/wiki/List_of_Ples_sa_zvijezdama_episodes",
+        "source_wikitext_sha256": "91d78413af908abde82a54d3503e2b27a788a2f112ec41df5f10566a4fad4172",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380622703,
+        "page_id": 84531394,
+        "source_url": "https://en.wikipedia.org/wiki/Young-Kyoon_Kim_(urologist)",
+        "source_wikitext_sha256": "24195482ab00a55b061715ba8bbc5296c12378fe5099740ccce1f04fbc52a7ca",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380627863,
+        "page_id": 84531905,
+        "source_url": "https://en.wikipedia.org/wiki/Canal_55_El_Líder",
+        "source_wikitext_sha256": "696803277d31f156197385238bd211bb3f6d871169106ce0b38aabb0dd4eb5e4",
+        "status": "first_revision_captured"
+      },
+      {
+        "revision_id": 1380632201,
+        "page_id": 84532120,
+        "source_url": "https://en.wikipedia.org/wiki/2026_Cali_Open",
+        "source_wikitext_sha256": "2db331e49ef53f32f6a83008aaa5677d386ce2aaf0e68829e4c2ee454c367a95",
+        "status": "first_revision_captured"
+      }
+    ]
+  },
+  "news": {
+    "counts": {
+      "at_or_before_cutoff": 1,
+      "review_reuse_cues": 71,
+      "review_origin_and_rights": 64
+    },
+    "records": [
+      {
+        "id": 857538,
+        "source_url": "https://globalvoices.org/2026/10/25/between-two-shores-the-monhes-nationality-and-a-sense-of-belonging-in-mozambique/",
+        "date_gmt": "2026-10-25T16:00:16",
+        "modified_gmt": "2026-10-28T12:00:05",
+        "source_html_sha256": "5e4fc87e21c4bd021ce21027111718bd40caa2765df54e2f1041127e029f7bd8",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 857805,
+        "source_url": "https://globalvoices.org/2026/09/20/how-two-elections-reshaped-the-india-bangladesh-border/",
+        "date_gmt": "2026-09-20T14:30:33",
+        "modified_gmt": "2026-09-21T07:56:06",
+        "source_html_sha256": "89c3cef77c19c1dba1ab4825e6d177a2e37c0f46bf1ea131ed9a24931b4306a9",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 857871,
+        "source_url": "https://globalvoices.org/2026/09/19/how-journalism-inspired-a-youth-led-initiative-against-online-harm-in-armenia/",
+        "date_gmt": "2026-09-19T20:06:55",
+        "modified_gmt": "2026-09-19T14:57:46",
+        "source_html_sha256": "c95d3946ddb8bde3c5481e27e9da98da4b8f3548c3913a6d7bf1d033eef5d5c6",
+        "reuse_cues": [
+          "in partnership with"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858165,
+        "source_url": "https://globalvoices.org/2026/09/20/from-the-streets-to-the-ballot-box-what-hungary-can-teach-serbia/",
+        "date_gmt": "2026-09-20T06:35:09",
+        "modified_gmt": "2026-09-25T10:50:14",
+        "source_html_sha256": "310fbda73b101bfeeafff65fcea5414ecf203cb063570588c8f7df200ab6f511",
+        "reuse_cues": [
+          "edited version",
+          "first published",
+          "republished"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858212,
+        "source_url": "https://globalvoices.org/2026/09/19/a-place-of-silence-contemplation-and-beauty-can-also-become-a-form-of-resistance-in-conversation-with-catalan-artist-jaume-amigo/",
+        "date_gmt": "2026-09-19T08:01:45",
+        "modified_gmt": "2026-09-18T14:10:36",
+        "source_html_sha256": "bf8572902e5bc28a5a76ab4441a9e2cbf5a042e680ee10e10cd659ab4f306c53",
+        "reuse_cues": [],
+        "status": "at_or_before_cutoff"
+      },
+      {
+        "id": 858333,
+        "source_url": "https://globalvoices.org/2026/09/25/young-japanese-find-new-outlets-for-peace-activism-amid-rising-tensions-in-the-pacific/",
+        "date_gmt": "2026-09-25T06:52:28",
+        "modified_gmt": "2026-11-17T04:19:51",
+        "source_html_sha256": "f72de954f295b95ed901971c0117a6a073d3af54328d1429e92adad2f8092efc",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858338,
+        "source_url": "https://globalvoices.org/2026/09/21/what-deep-sea-mining-could-mean-for-jamaicas-fisherfolk/",
+        "date_gmt": "2026-09-21T12:03:52",
+        "modified_gmt": "2026-10-01T11:46:37",
+        "source_html_sha256": "ee2399a4b471d37df12188ab4ec471bf34b7ef58d496185ba126bc2003e18971",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858377,
+        "source_url": "https://globalvoices.org/2026/09/25/movement-from-behind-your-gadget/",
+        "date_gmt": "2026-09-25T18:58:21",
+        "modified_gmt": "2026-11-12T23:21:57",
+        "source_html_sha256": "d03afd4de7911822e9012a1955c5bb12c10f97b0c62912738f11477b830f5dff",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858399,
+        "source_url": "https://globalvoices.org/2026/09/22/technology-facilitated-trafficking-how-bangladeshi-migrants-become-victims-of-recruitment-in-cambodia/",
+        "date_gmt": "2026-09-22T08:12:06",
+        "modified_gmt": "2026-09-21T08:28:11",
+        "source_html_sha256": "699055deb4b40a32d12f4e65d84cee51d0ad7a79a1f1d221da1993129f66f8fe",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858429,
+        "source_url": "https://globalvoices.org/2026/10/06/young-people-are-bridging-the-climate-divide-for-oceania-and-the-caribbean/",
+        "date_gmt": "2026-10-06T08:05:24",
+        "modified_gmt": "2026-10-11T16:50:31",
+        "source_html_sha256": "03bd43e63b27c7db93d56bda6f3ff8745d36a52626928efc68ad552e745b88d7",
+        "reuse_cues": [
+          "edited version",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858442,
+        "source_url": "https://globalvoices.org/2026/10/08/el-nino-speeds-climate-crisis-and-tests-latin-americas-food-security/",
+        "date_gmt": "2026-10-08T05:00:54",
+        "modified_gmt": "2026-10-07T02:49:24",
+        "source_html_sha256": "be825a1c4c250812ffd295736ea0b3863bc6ab4a5e471e1d549d0b1d3b5ec68b",
+        "reuse_cues": [
+          "edited version",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858456,
+        "source_url": "https://globalvoices.org/2026/10/15/perus-indigenous-people-in-cutivireni-and-oviri-take-the-front-line-against-amazon-wildfires/",
+        "date_gmt": "2026-10-15T18:30:01",
+        "modified_gmt": "2026-10-14T13:50:12",
+        "source_html_sha256": "ee0596587f77ac4264c418ca1a73db0c6cb6182e42071b2596c385627c6b8f8d",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858498,
+        "source_url": "https://globalvoices.org/2026/09/28/after-five-years-of-war-how-do-ukrainian-small-businesses-survive/",
+        "date_gmt": "2026-09-28T06:00:15",
+        "modified_gmt": "2026-09-29T11:07:23",
+        "source_html_sha256": "143992dba6aa70859ff5b86a4c1f10149450433669199c31c4818716abae181c",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858522,
+        "source_url": "https://globalvoices.org/2026/09/21/russian-tiktokers-wanted-to-vote-for-an-anti-war-agenda-putins-farce-elections-did-not-allow-that/",
+        "date_gmt": "2026-09-21T13:15:19",
+        "modified_gmt": "2026-10-13T11:54:57",
+        "source_html_sha256": "026c31de3594f5c7181baa9b4322bc768165cdd6116b8f035e8e421069964190",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858537,
+        "source_url": "https://globalvoices.org/2026/09/23/thai-student-movement-forms-hope-theatre-making-the-stage-its-new-battleground/",
+        "date_gmt": "2026-09-23T06:42:41",
+        "modified_gmt": "2026-09-21T12:20:32",
+        "source_html_sha256": "7001bf933fd6d9adfc4e7755dd7bfb44fc30a292a3efb2419304d388b6e3d9b8",
+        "reuse_cues": [
+          "edited version",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858541,
+        "source_url": "https://globalvoices.org/2026/09/21/the-commodification-of-indigenous-cultures-and-traditions/",
+        "date_gmt": "2026-09-21T06:21:22",
+        "modified_gmt": "2026-09-21T05:21:44",
+        "source_html_sha256": "75df0c6dfa734cad9140199e6e2668a8183ee6a02b87109c98b43a36ff6b4b38",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858556,
+        "source_url": "https://globalvoices.org/2026/09/23/pskovs-medieval-religious-art-is-being-appropriated-by-the-russian-state-to-support-the-invasion-of-ukraine/",
+        "date_gmt": "2026-09-23T06:04:03",
+        "modified_gmt": "2026-09-21T08:28:44",
+        "source_html_sha256": "62a310ca0352164755618921e067a50d526e03c2a3e6f6a357cce40a5341d5b7",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858573,
+        "source_url": "https://globalvoices.org/2026/09/22/from-north-to-south-protests-sweep-across-tunisia-is-change-at-hand/",
+        "date_gmt": "2026-09-22T19:36:26",
+        "modified_gmt": "2026-10-23T12:26:12",
+        "source_html_sha256": "1c8ab5adfc59d4a60a062f9d1199e553afa465c91fa32b134941943788068265",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858581,
+        "source_url": "https://globalvoices.org/2026/10/05/when-radio-finds-a-new-digital-voice-bringing-romani-language-and-culture-online-in-kosovo/",
+        "date_gmt": "2026-10-05T18:37:01",
+        "modified_gmt": "2026-10-08T05:16:05",
+        "source_html_sha256": "1d7a9cb99bfdbd5e591664e93b1ac9cf86e8763167b5ee1c3451e24d9d2ae2df",
+        "reuse_cues": [
+          "in partnership with"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858599,
+        "source_url": "https://globalvoices.org/2026/10/10/how-ecuador-is-fighting-to-keep-industrial-trans-fats-off-the-food-shelf/",
+        "date_gmt": "2026-10-10T04:00:43",
+        "modified_gmt": "2026-10-07T02:50:18",
+        "source_html_sha256": "836b987c7b9ef2bddbdee81b4aafd23723369b2e7a9b2e4ee4bac8c096b19f1c",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858611,
+        "source_url": "https://globalvoices.org/2026/10/01/west-to-east-energy-east-to-west-computing-the-uyghur-costs-of-chinas-digital-order/",
+        "date_gmt": "2026-10-01T07:34:18",
+        "modified_gmt": "2026-10-01T07:33:08",
+        "source_html_sha256": "b1ad0e3cee1ded83767aac565d32de06275d281f6f1f802f8656d06fd2d1b5b8",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858619,
+        "source_url": "https://globalvoices.org/2026/09/24/trinidad-tobagos-special-operations-bill-and-the-geography-of-development/",
+        "date_gmt": "2026-09-24T20:31:08",
+        "modified_gmt": "2026-09-24T06:16:54",
+        "source_html_sha256": "482a08283ec2b1dbbb15fcd8613cda50b9791c8ea4b94af54e06535ab3e4b2cf",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858623,
+        "source_url": "https://globalvoices.org/2026/09/24/bangladesh-protests-can-change-governments-but-can-they-strengthen-democracy/",
+        "date_gmt": "2026-09-24T10:41:11",
+        "modified_gmt": "2026-09-24T08:44:17",
+        "source_html_sha256": "d8dc9530f60766ea0387fbf4c21ee0f1ca3c3c1133889d7a83c20568137c95ed",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858630,
+        "source_url": "https://globalvoices.org/2026/09/27/beyond-protest-mob-violence-and-the-struggle-for-institutional-response-in-bangladesh/",
+        "date_gmt": "2026-09-27T22:36:38",
+        "modified_gmt": "2026-11-12T23:23:19",
+        "source_html_sha256": "c425e8fe60bf80ab4c22041552b3fcd639e2169a43e29689c290ed9fbc759933",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858667,
+        "source_url": "https://globalvoices.org/2026/09/28/when-telcos-shut-down-the-internet-they-shut-down-protests-for-the-government/",
+        "date_gmt": "2026-09-28T18:11:19",
+        "modified_gmt": "2026-11-12T23:25:10",
+        "source_html_sha256": "2cf6657e671af2a72ac90b186caf42277fdd45c0e9796af52df408fb86a39f9b",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858669,
+        "source_url": "https://globalvoices.org/2026/09/30/who-can-speak-on-behalf-of-the-people-the-new-frontiers-of-protest-in-the-sahel/",
+        "date_gmt": "2026-09-30T03:37:48",
+        "modified_gmt": "2026-09-29T10:55:06",
+        "source_html_sha256": "a6c26f17aaad39e0f230406775b534f60d14b4831b7c723b904ccec89884f9f1",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858670,
+        "source_url": "https://globalvoices.org/2026/09/27/what-endsars-left-behind-in-nigeria-a-generation-caught-between-protest-politics-and-departure/",
+        "date_gmt": "2026-09-27T08:20:29",
+        "modified_gmt": "2026-11-18T13:19:23",
+        "source_html_sha256": "1fa807454dcc684bac5864e1d197b9cfdc85fd5de627be4946b4b73f6ac0b5bc",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858673,
+        "source_url": "https://globalvoices.org/2026/09/26/an-exiled-myanmar-journalists-story-echoing-publics-voice-and-resilience/",
+        "date_gmt": "2026-09-26T00:00:00",
+        "modified_gmt": "2026-09-25T09:11:45",
+        "source_html_sha256": "60f992d1585979f516d8598b86a97d34d83e3be92a64f2e91df9fd2a6283c7a3",
+        "reuse_cues": [
+          "edited version",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858724,
+        "source_url": "https://globalvoices.org/2026/09/27/we-cannot-take-it-anymore-haitis-informal-vendors-protest-over-gang-warfare/",
+        "date_gmt": "2026-09-27T13:03:40",
+        "modified_gmt": "2026-10-15T11:09:26",
+        "source_html_sha256": "9fce0300a0ec1f8ae0edfec837b7bdff4438e1801d9f8510893591d1b8533373",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858742,
+        "source_url": "https://globalvoices.org/2026/09/25/support-global-voices-spotlight-big-tech-and-authoritarianism/",
+        "date_gmt": "2026-09-25T09:03:15",
+        "modified_gmt": "2026-10-01T10:23:51",
+        "source_html_sha256": "93f646c1b140bc7181996db84ffc1bc2006977fda119abdb2203f3a78550f732",
+        "reuse_cues": [
+          "translation of"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858759,
+        "source_url": "https://globalvoices.org/2026/09/30/in-brazils-capital-residents-grow-their-own-heat-fighting-solutions/",
+        "date_gmt": "2026-09-30T14:09:26",
+        "modified_gmt": "2026-09-29T11:00:02",
+        "source_html_sha256": "a3d4dd0693e763197c6cc54c8a64316e86341e4918b57c85d1f031af60d92117",
+        "reuse_cues": [
+          "in partnership with",
+          "originally published",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858778,
+        "source_url": "https://globalvoices.org/2026/10/07/africas-governments-already-treat-the-internet-as-protest-infrastructure-its-courts-have-not-caught-up/",
+        "date_gmt": "2026-10-07T18:02:48",
+        "modified_gmt": "2026-10-13T20:54:16",
+        "source_html_sha256": "e4a85fb1d6e45a4a924f380116958e704cd3c279dade5cfc765e25b695d3cec9",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858828,
+        "source_url": "https://globalvoices.org/2026/09/28/bye-bye-birdie-the-calypso-king-of-the-world-dies-at-91/",
+        "date_gmt": "2026-09-28T14:37:18",
+        "modified_gmt": "2026-09-28T17:38:22",
+        "source_html_sha256": "6fad18d0bcf91c11d63e76ca6f5848f49a0e06dc696cbbef5c5e3e2b9b95a5b0",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858880,
+        "source_url": "https://globalvoices.org/2026/09/29/when-the-right-to-protest-remains-but-protesting-comes-at-a-price/",
+        "date_gmt": "2026-09-29T00:00:00",
+        "modified_gmt": "2026-11-12T23:26:15",
+        "source_html_sha256": "3d6c1ec6f1eed8b15c22b132dc85fd520373074e52c0b0c21bdfb2f8f87b8b13",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858882,
+        "source_url": "https://globalvoices.org/2026/10/01/the-sound-of-resistance/",
+        "date_gmt": "2026-10-01T20:45:32",
+        "modified_gmt": "2026-11-13T16:59:26",
+        "source_html_sha256": "f1763a4126a06fa2507ab2cc52dea8d0e7d639d12279f8c76c5a08468537439f",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858934,
+        "source_url": "https://globalvoices.org/2026/09/29/equating-protest-with-terrorism-a-narrative-against-dissent/",
+        "date_gmt": "2026-09-29T00:00:00",
+        "modified_gmt": "2026-09-29T10:47:32",
+        "source_html_sha256": "7f16da2a0c547f2911f08f1ce42e5c5f53300e8da3610ec5ad422f8fc5ba978e",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858962,
+        "source_url": "https://globalvoices.org/2026/10/02/how-cambodias-law-on-freedom-parks-curtailed-the-peoples-right-to-protest/",
+        "date_gmt": "2026-10-02T08:10:31",
+        "modified_gmt": "2026-10-13T20:49:20",
+        "source_html_sha256": "d241c1f84e6b5a0e244012956bf70f3fd38e1cdd55f98c90c833c2b911bfd4d0",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 858983,
+        "source_url": "https://globalvoices.org/2026/10/05/too-young-to-run-old-enough-to-protest-west-africas-unfinished-democratic-bargain/",
+        "date_gmt": "2026-10-05T05:22:25",
+        "modified_gmt": "2026-11-13T17:04:19",
+        "source_html_sha256": "1bfd1fdd6eaa876fc766e7b99eb3b04410d47406ea0cfec38cc095399b732e50",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 858991,
+        "source_url": "https://globalvoices.org/2026/10/03/how-a-farmers-protest-in-bucharest-was-inflated-online-then-hijacked/",
+        "date_gmt": "2026-10-03T18:40:44",
+        "modified_gmt": "2026-10-13T20:51:56",
+        "source_html_sha256": "b271c82198f6f8393473672c0e53f06772073a4931693c431d3d6c8a1f72535b",
+        "reuse_cues": [
+          "republished",
+          "translation of",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859020,
+        "source_url": "https://globalvoices.org/2026/10/11/when-free-speech-has-a-price-youth-voices-in-mozambique/",
+        "date_gmt": "2026-10-11T18:00:47",
+        "modified_gmt": "2026-10-13T21:01:25",
+        "source_html_sha256": "d53d23ad59011de31607b31a4a3413d74365262ca7c3f29d8b6e50eb05af3f94",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859064,
+        "source_url": "https://globalvoices.org/2026/10/14/in-kyrgyzstan-persons-with-disabilities-are-collecting-proof-of-physical-barriers-to-hold-the-government-accountable/",
+        "date_gmt": "2026-10-14T04:00:02",
+        "modified_gmt": "2026-10-13T23:13:16",
+        "source_html_sha256": "5af88fa259b628579896f68cb9d5730e5f41d473bdc838a5f33817883e1f2136",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859114,
+        "source_url": "https://globalvoices.org/2026/10/09/subsea-cables-and-oil-pipelines-the-infrastructure-linking-ai-empire-and-occupation/",
+        "date_gmt": "2026-10-09T06:15:45",
+        "modified_gmt": "2026-10-07T20:37:39",
+        "source_html_sha256": "181311ea3fdf42c981fcfeb13f5d8040468caa93c7d530a6d3294228df325dca",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859117,
+        "source_url": "https://globalvoices.org/2026/10/07/digital-hopes-real-power-from-connection-to-collective-action/",
+        "date_gmt": "2026-10-07T06:20:55",
+        "modified_gmt": "2026-10-09T08:22:02",
+        "source_html_sha256": "e77514c57d7c5aa5d47749bd4a1c551429fc26d730d036356f210e7bf5fc2ab9",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859131,
+        "source_url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
+        "date_gmt": "2026-10-22T20:06:56",
+        "modified_gmt": "2026-11-17T14:09:51",
+        "source_html_sha256": "73118dac2eae90224d8fa10a45b81fbd4e38c58e19205699c78403b9c43d447a",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859135,
+        "source_url": "https://globalvoices.org/2026/10/27/warning-signals-venezuela-and-the-risk-of-ai-powered-chinese-digital-authoritarianism/",
+        "date_gmt": "2026-10-27T21:10:54",
+        "modified_gmt": "2026-10-27T12:22:18",
+        "source_html_sha256": "db74ad63c2757dfa5fd9ee5eb2b84267fa8cf5bf7d8c04bd321bbcca6cb01ef9",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859174,
+        "source_url": "https://globalvoices.org/2026/10/08/alibaba-sues-pentagon-to-denounce-being-classified-as-a-chinese-military-affiliate/",
+        "date_gmt": "2026-10-08T18:31:42",
+        "modified_gmt": "2026-11-16T15:35:41",
+        "source_html_sha256": "f593ab39b1b379b09f3dcb8f5bc775ccb07d3afe449f22921d4b6370e2d4f411",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859183,
+        "source_url": "https://globalvoices.org/2026/10/17/at-the-un-plans-for-a-global-coalition-to-attack-lgbtq-and-reproductive-rights/",
+        "date_gmt": "2026-10-17T08:07:27",
+        "modified_gmt": "2026-10-14T17:22:13",
+        "source_html_sha256": "09eee2b7bc048ed3ecbcc20e3779e8491402cb43738c84ef6e82f346c8bff159",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859189,
+        "source_url": "https://globalvoices.org/2026/10/12/bangladesh-malaysia-recruitment-reforms-revive-old-questions-over-the-cost-of-migration/",
+        "date_gmt": "2026-10-12T06:39:35",
+        "modified_gmt": "2026-10-12T11:26:22",
+        "source_html_sha256": "4be13efbaedde5cf1cfe12686dbc2af5cb2b91a340a4721e858ef2429352c65d",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859195,
+        "source_url": "https://globalvoices.org/2026/10/09/trumps-agreements-on-reciprocal-trade-arts-threaten-equitable-access-to-the-internet-in-global-south/",
+        "date_gmt": "2026-10-09T19:22:38",
+        "modified_gmt": "2026-11-16T15:36:46",
+        "source_html_sha256": "2fd37ff26d9bc2249d426a903981c2057662d86628285138f76964a13e5eeba1",
+        "reuse_cues": [
+          "edited version",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859209,
+        "source_url": "https://globalvoices.org/2026/10/13/poetry-book-promotes-chabacano-asias-only-spanish-based-creole-language/",
+        "date_gmt": "2026-10-13T07:48:55",
+        "modified_gmt": "2026-10-15T21:16:51",
+        "source_html_sha256": "f99ef680434e26f2f289eb9cfb3016dd6b60c0332848d0daf438848d6d5f14ab",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859214,
+        "source_url": "https://globalvoices.org/2026/10/16/how-an-extremist-network-articulated-a-hoax-linking-brazils-president-lula-to-child-abuse-on-x/",
+        "date_gmt": "2026-10-16T13:10:39",
+        "modified_gmt": "2026-10-15T12:14:14",
+        "source_html_sha256": "68d0925e1cf945163b3df182157106f9c4b3e6569f9eb797d5205bfeaf14b5db",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859237,
+        "source_url": "https://globalvoices.org/2026/10/15/how-authoritarian-states-are-building-an-international-market-for-digital-surveillance/",
+        "date_gmt": "2026-10-15T04:00:07",
+        "modified_gmt": "2026-11-09T19:43:06",
+        "source_html_sha256": "c1054f8b1f756428c19a1485031b3f2cf4cb13a6990291a3cd689ce8b9a386b4",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859250,
+        "source_url": "https://globalvoices.org/2026/10/26/volunteers-from-poland-remember-how-poles-opened-their-homes-to-ukrainian-refugees-in-2022/",
+        "date_gmt": "2026-10-26T19:45:17",
+        "modified_gmt": "2026-11-09T19:40:04",
+        "source_html_sha256": "9ac2119d560d2e47a7f5bb89bb4f141068b4d3f66b1fb438c81a6cce2ec8e895",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859339,
+        "source_url": "https://globalvoices.org/2026/10/14/norways-telenor-telecom-faces-lawsuit-for-giving-user-data-to-myanmars-junta/",
+        "date_gmt": "2026-10-14T18:22:53",
+        "modified_gmt": "2026-11-13T17:26:47",
+        "source_html_sha256": "03d077f389be7be6130b052623d56f3913488a9be03188b00c8caed45f156179",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859352,
+        "source_url": "https://globalvoices.org/2026/10/13/after-flood-disasters-nepal-needs-clear-numbers-on-aid-and-a-reconstruction-plan/",
+        "date_gmt": "2026-10-13T18:21:20",
+        "modified_gmt": "2026-10-13T15:12:30",
+        "source_html_sha256": "3c66c5ca77613c9d8dfa6a26fe92ae651b04d20af23604d107f095b8c35c852f",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859389,
+        "source_url": "https://globalvoices.org/2026/10/19/students-air-their-frustrations-anonymously-online-as-emigration-tempts-many-young-people-in-north-macedonia/",
+        "date_gmt": "2026-10-19T05:37:23",
+        "modified_gmt": "2026-10-18T21:16:28",
+        "source_html_sha256": "2d252333cfbd94dac5410b4a9d65413b16e2b0718498015b9782600920f17cc1",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859392,
+        "source_url": "https://globalvoices.org/2026/10/20/how-a-civic-tech-platform-is-helping-women-in-serbia-get-home-safely/",
+        "date_gmt": "2026-10-20T15:10:41",
+        "modified_gmt": "2026-11-13T16:26:45",
+        "source_html_sha256": "e1ec150fcedc410e2351fabd0856f301ac7ae03673f44b2fa6f11c366fda25bd",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859396,
+        "source_url": "https://globalvoices.org/2026/10/12/what-african-elections-can-learn-from-the-borana-gadaa-system/",
+        "date_gmt": "2026-10-12T20:34:34",
+        "modified_gmt": "2026-10-12T19:38:43",
+        "source_html_sha256": "214568e3aa57bf585bf628d8732b21649066b92a856294686f93707c1b8d8088",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859400,
+        "source_url": "https://globalvoices.org/2026/10/18/activists-push-pakistan-to-recognise-and-support-people-with-albinism/",
+        "date_gmt": "2026-10-18T08:36:42",
+        "modified_gmt": "2026-10-14T17:37:37",
+        "source_html_sha256": "79b208fe3eb3bd59af7386ed7f2b3cf9840fe4b52b1fa71f80eed4c8d8a70e6f",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859424,
+        "source_url": "https://globalvoices.org/2026/10/16/hong-kong-police-launch-ai-powered-national-security-platform-for-school-pupils/",
+        "date_gmt": "2026-10-16T05:03:29",
+        "modified_gmt": "2026-10-21T19:29:51",
+        "source_html_sha256": "f294213c74be5719b78f3363831e8beb50aa0f442298d7f58f18ad40ed29cf27",
+        "reuse_cues": [
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859504,
+        "source_url": "https://globalvoices.org/2026/10/19/anthropic-exposes-ai-operation-that-drc-journalists-never-knew-existed/",
+        "date_gmt": "2026-10-19T20:11:30",
+        "modified_gmt": "2026-11-16T15:38:40",
+        "source_html_sha256": "d2cbfece71a86bafbea91f39716d5646cfb1a2aebd32089aaaf8eaaa2e49b998",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859530,
+        "source_url": "https://globalvoices.org/2026/10/23/complementary-forces-why-activism-needs-art-to-drive-action/",
+        "date_gmt": "2026-10-23T08:51:01",
+        "modified_gmt": "2026-11-13T17:06:57",
+        "source_html_sha256": "0d2cd3958f85499c2ae0c064331b3d7a9f32a1bbe1d12057c699c74e7b6756fa",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859567,
+        "source_url": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/",
+        "date_gmt": "2026-11-13T03:00:41",
+        "modified_gmt": "2026-11-13T15:07:31",
+        "source_html_sha256": "87339fc814a4dc4f84b148f54e772054673e957635f62305bb73949cb6e63abc",
+        "reuse_cues": [
+          "originally published",
+          "translated by"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859580,
+        "source_url": "https://globalvoices.org/2026/10/21/protest-as-a-pillar-of-democracy/",
+        "date_gmt": "2026-10-21T23:56:56",
+        "modified_gmt": "2026-10-21T19:42:51",
+        "source_html_sha256": "cf3b7a8ca803ee738f9a6b30cc062aee69100d46013b7e6fdedce5057ab1fe5c",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859584,
+        "source_url": "https://globalvoices.org/2026/10/26/vote-young-yet-govern-much-later-west-african-youths-struggle-for-power/",
+        "date_gmt": "2026-10-26T08:30:41",
+        "modified_gmt": "2026-10-24T21:10:54",
+        "source_html_sha256": "893b729a89e9e4564b9ba35ae2efd1b589685bdd51e30fe5ff9e0a4f4f0a07c0",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859596,
+        "source_url": "https://globalvoices.org/2026/10/20/built-for-boats-adrift-on-land-bangladeshs-bede-community-struggles-with-a-fixed-address-system/",
+        "date_gmt": "2026-10-20T20:06:51",
+        "modified_gmt": "2026-10-20T19:54:18",
+        "source_html_sha256": "4b00da04c4d1eaaafb0f7dbc4a206f01ab4837131661be5613d68aeb88f2d129",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859616,
+        "source_url": "https://globalvoices.org/2026/10/24/in-brazils-elections-big-techs-transparency-and-cooperation-policies-translate-as-governance-washing-according-to-this-expert/",
+        "date_gmt": "2026-10-24T08:55:06",
+        "modified_gmt": "2026-11-13T18:51:24",
+        "source_html_sha256": "914b081567389441d1d881baef153e07285dcbf030017310dfdc34307282f579",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859633,
+        "source_url": "https://globalvoices.org/2026/10/21/palestine-is-already-living-under-the-big-tech-authoritarianism-the-world-is-being-sold/",
+        "date_gmt": "2026-10-21T20:19:57",
+        "modified_gmt": "2026-10-21T19:43:22",
+        "source_html_sha256": "73c5a21944d756909cf21595f9179f5801fc1bbc5e93b8563dc8ebac79fd9477",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859639,
+        "source_url": "https://globalvoices.org/2026/10/21/when-big-tech-becomes-a-tool-of-state-control-in-kenya/",
+        "date_gmt": "2026-10-21T15:31:05",
+        "modified_gmt": "2026-10-23T12:20:51",
+        "source_html_sha256": "873ab2b44b48e7d98afee423bd5038aa123bb247ae6e981c854e136444244e98",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859645,
+        "source_url": "https://globalvoices.org/2026/10/24/big-tech-and-authoritarian-states-belarus/",
+        "date_gmt": "2026-10-24T18:11:42",
+        "modified_gmt": "2026-10-23T15:14:52",
+        "source_html_sha256": "b535f9b30200008b50a22cdc86ac48448a82ecb54528b4bec6e8ae25bcaa0a4a",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859649,
+        "source_url": "https://globalvoices.org/2026/10/23/independent-journalism-under-siege-in-georgia/",
+        "date_gmt": "2026-10-23T01:59:47",
+        "modified_gmt": "2026-10-26T11:42:09",
+        "source_html_sha256": "0305672afe3fab274cc18d6149c18fe8045ce06ccd899d0a82f1391c6e2b3e11",
+        "reuse_cues": [
+          "edited version",
+          "first published",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859658,
+        "source_url": "https://globalvoices.org/2026/10/25/queer-mediums-of-the-cult-of-maria-lionza-are-redefining-the-gender-binary-in-venezuelas-sacred-mountain/",
+        "date_gmt": "2026-10-25T09:23:17",
+        "modified_gmt": "2026-10-26T20:05:25",
+        "source_html_sha256": "afb10806c719605be9e113817da1f8d5236b2c07131f3d735867a3df7cff6291",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859719,
+        "source_url": "https://globalvoices.org/2026/10/23/in-bosnia-and-herzegovina-children-with-down-syndrome-are-using-a-video-game-to-safely-navigate-the-internet/",
+        "date_gmt": "2026-10-23T22:05:56",
+        "modified_gmt": "2026-10-23T12:14:14",
+        "source_html_sha256": "357724374a0e88a860bdf2ad3238312dd8138dd1b8d16d2f5e2e46c8d4ac930d",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859766,
+        "source_url": "https://globalvoices.org/2026/10/22/what-telecoms-leave-behind-when-they-exit-a-country/",
+        "date_gmt": "2026-10-22T12:20:06",
+        "modified_gmt": "2026-10-22T18:09:09",
+        "source_html_sha256": "978e4bc53b0afa172b07fbff4944f08b9a65179f6d62ce54d8f731440e24b06c",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859784,
+        "source_url": "https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/",
+        "date_gmt": "2026-10-28T15:25:02",
+        "modified_gmt": "2026-11-09T19:29:36",
+        "source_html_sha256": "7607f337d70df5347559d761803e608e4c57a1d5d60db7ac76c9c3ff630978de",
+        "reuse_cues": [
+          "translation of"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859785,
+        "source_url": "https://globalvoices.org/2026/10/22/riddims-against-copyright/",
+        "date_gmt": "2026-10-22T23:55:44",
+        "modified_gmt": "2026-10-22T19:58:28",
+        "source_html_sha256": "dbc36b032ab5d40825797cb80cc39c29e642acd43089ff8b0c4ec97622fb8e3c",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859801,
+        "source_url": "https://globalvoices.org/2026/10/27/fish-scarcity-tar-balls-and-displaced-dolphins-the-hidden-costs-of-offshore-platforms-in-cameroon-waters/",
+        "date_gmt": "2026-10-27T08:59:12",
+        "modified_gmt": "2026-11-09T06:38:28",
+        "source_html_sha256": "4115c4d3a9abb0ec6be11fd4ad37708aaedc3b30e44e2a8bd4af5e3a0f703cab",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859842,
+        "source_url": "https://globalvoices.org/2026/10/28/bangladesh-weighs-tougher-cyber-law-as-ai-generated-abuse-targets-women/",
+        "date_gmt": "2026-10-28T07:51:42",
+        "modified_gmt": "2026-11-09T06:56:15",
+        "source_html_sha256": "cdb1053a6591d6898caac91e3e167f1ad84048c8b8fc523538d494c20a9dbc45",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 859855,
+        "source_url": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
+        "date_gmt": "2026-10-30T19:30:47",
+        "modified_gmt": "2026-11-04T14:17:53",
+        "source_html_sha256": "5e696e339de68bcdd211f90cdec69850e66b06ab689aa687c8d1dbdb04dc4f8c",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859877,
+        "source_url": "https://globalvoices.org/2026/10/29/a-myanmar-journalists-reflection-when-other-peoples-pain-becomes-part-of-you/",
+        "date_gmt": "2026-10-29T18:13:03",
+        "modified_gmt": "2026-10-28T22:13:32",
+        "source_html_sha256": "81aab8042783ac673b7c8faeab3f0d449a20c560fc86905b32b6f81b1166b292",
+        "reuse_cues": [
+          "edited version",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859899,
+        "source_url": "https://globalvoices.org/2026/10/29/in-albania-rural-youth-are-campaigning-to-solve-local-environmental-problems/",
+        "date_gmt": "2026-10-29T13:40:53",
+        "modified_gmt": "2026-10-29T13:39:19",
+        "source_html_sha256": "962ca0556a7cb1e920a831684f9b48775ee8d78f8e94d44760682b8a9789460c",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859908,
+        "source_url": "https://globalvoices.org/2026/10/29/a-digital-publication-sheds-light-on-turkeys-prison-system/",
+        "date_gmt": "2026-10-29T23:06:48",
+        "modified_gmt": "2026-11-13T16:32:05",
+        "source_html_sha256": "d7845f8c7ee41e18e24e3e650a366662b264e348167e889bf42e61299c478bc2",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859927,
+        "source_url": "https://globalvoices.org/2026/10/30/how-the-streets-and-a-social-media-army-led-lula-to-a-historic-win-in-brazil/",
+        "date_gmt": "2026-10-30T16:37:15",
+        "modified_gmt": "2026-10-30T15:47:00",
+        "source_html_sha256": "ad5f4d24ac54638efc6e9a7ee8daa9f3c28446731dfb5d58fe43b18a1ce14903",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 859950,
+        "source_url": "https://globalvoices.org/2026/10/30/how-one-haitian-entrepreneur-found-success-by-supporting-all-things-local/",
+        "date_gmt": "2026-10-30T08:16:14",
+        "modified_gmt": "2026-10-28T22:14:07",
+        "source_html_sha256": "9b8a71e4ee66ef4efc4a6580d644282b7fb39488b83c82f41209feb8ac9c6359",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860027,
+        "source_url": "https://globalvoices.org/2026/11/04/the-scandals-and-suspects-surrounding-flavio-bolsonaro-according-to-the-brazilian-press/",
+        "date_gmt": "2026-11-04T17:38:28",
+        "modified_gmt": "2026-11-04T21:12:39",
+        "source_html_sha256": "cb632f9c346c29a269734e8f963b76efa5cb1604693b546d6a1a91c5238a5198",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860037,
+        "source_url": "https://globalvoices.org/2026/10/31/in-kazakhstan-rural-women-are-forming-collectives-to-improve-their-livelihoods/",
+        "date_gmt": "2026-10-31T13:38:41",
+        "modified_gmt": "2026-10-29T13:40:13",
+        "source_html_sha256": "8cfa435df3f96985a46b883bb626daf49c78953225e0f1abd2dadbc0d795e8ad",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860064,
+        "source_url": "https://globalvoices.org/2026/11/02/in-kosovo-a-new-app-makes-reporting-problems-to-the-government-fast-and-easy/",
+        "date_gmt": "2026-11-02T23:49:55",
+        "modified_gmt": "2026-11-02T18:52:17",
+        "source_html_sha256": "25a3a673b5c0fff541cc6a373dd90d13269c10266a6af220ca96b9b8020db0c0",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860136,
+        "source_url": "https://globalvoices.org/2026/11/03/unpacking-hong-kongs-rule-of-law-score-according-to-the-world-justice-projects-ranking/",
+        "date_gmt": "2026-11-03T03:21:48",
+        "modified_gmt": "2026-11-04T02:21:37",
+        "source_html_sha256": "3062a84fdd6f9f7e775231dc94ec7b0ced3e2751dce660d327e7cb0701847f2c",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860140,
+        "source_url": "https://globalvoices.org/2026/11/03/egypts-crackdown-on-independent-media-reaches-mada-masr-as-editor-faces-trial/",
+        "date_gmt": "2026-11-03T15:56:04",
+        "modified_gmt": "2026-11-10T05:37:51",
+        "source_html_sha256": "d1e374348a635d0a154c1523a971a56ab07a75efd97b7223c0749628a2b24665",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860143,
+        "source_url": "https://globalvoices.org/2026/11/09/big-tech-ai-and-the-quiet-expansion-of-digital-surveillance-in-nigeria/",
+        "date_gmt": "2026-11-09T07:34:09",
+        "modified_gmt": "2026-11-09T07:35:30",
+        "source_html_sha256": "4388f0f42ea9b94f543731daa55cec79853c78edc6ccc020dd7cfae8923c521f",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860151,
+        "source_url": "https://globalvoices.org/2026/11/04/tracing-the-recruitment-trap-behind-russias-war/",
+        "date_gmt": "2026-11-04T05:26:29",
+        "modified_gmt": "2026-11-03T16:17:11",
+        "source_html_sha256": "71270adb7a4e8e7620f0b8428ec306923c4a55f9644a11d398c47cb26911cac7",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860166,
+        "source_url": "https://globalvoices.org/2026/11/05/unmarried-chinese-women-are-rewriting-the-marriage-script/",
+        "date_gmt": "2026-11-05T06:03:41",
+        "modified_gmt": "2026-11-04T03:42:12",
+        "source_html_sha256": "7d000b6f72c0b343b9ed2ebbcf9403e7ee77c56c43f1d48acaea00e7ecf2806d",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860175,
+        "source_url": "https://globalvoices.org/2026/11/02/brazilian-lefts-quest-to-tame-meta-a-narrative-of-denouncement-and-resistance/",
+        "date_gmt": "2026-11-02T18:08:55",
+        "modified_gmt": "2026-11-13T11:41:48",
+        "source_html_sha256": "0b54bd3afd68ed23433551e42488144738bb5e26f7fc43514a6182a1c5b4f178",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860187,
+        "source_url": "https://globalvoices.org/2026/11/09/from-a-quiet-life-to-the-terror-of-armed-gangs-the-story-of-haitis-kenscoff-district/",
+        "date_gmt": "2026-11-09T20:03:48",
+        "modified_gmt": "2026-11-09T07:37:07",
+        "source_html_sha256": "d26512df0d6ce783516817046494b200ca2afc30dc2669caa7b0267fd7280161",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860191,
+        "source_url": "https://globalvoices.org/2026/11/11/estoring-social-media-access-comes-at-a-cost-in-gabon/",
+        "date_gmt": "2026-11-11T00:14:49",
+        "modified_gmt": "2026-11-22T14:40:27",
+        "source_html_sha256": "cd8982e99c118a7bc655bade4de2a0a22389a962a897564a3270de3de739de9e",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860221,
+        "source_url": "https://globalvoices.org/2026/11/06/venezuela-welcomes-opposition-leader-maria-corina-machado-home/",
+        "date_gmt": "2026-11-06T06:00:36",
+        "modified_gmt": "2026-11-09T19:28:52",
+        "source_html_sha256": "bcc70919e0525d1be55e9557d53dc773c783885ae52ddb13f8f5738cac35df78",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860226,
+        "source_url": "https://globalvoices.org/2026/11/06/global-voices-condemns-the-attacks-on-albanian-fact-checking-service-faktoje/",
+        "date_gmt": "2026-11-06T01:38:56",
+        "modified_gmt": "2026-11-06T01:38:56",
+        "source_html_sha256": "8b54e2d8be7dbc60802fa23c57ae3d134d21f62cf817081447c59425758105ff",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860258,
+        "source_url": "https://globalvoices.org/2026/11/12/ecuadorian-youth-unite-against-neoliberal-models-and-state-violence/",
+        "date_gmt": "2026-11-12T14:00:33",
+        "modified_gmt": "2026-11-11T18:56:53",
+        "source_html_sha256": "71dcfacc7a33ea1843c396fde0bf82ea1b3068d1b1ae61a99678ececc75e42db",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860353,
+        "source_url": "https://globalvoices.org/2026/11/08/beyond-the-beaches-the-dominican-republic-and-the-global-debate-over-deep-sea-mining/",
+        "date_gmt": "2026-11-08T14:12:02",
+        "modified_gmt": "2026-11-06T21:13:16",
+        "source_html_sha256": "ff59500afba4bf7959a0e767c3286db11115c1d7d11e6fc5c6204688cf0d1b5d",
+        "reuse_cues": [
+          "originally published"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860372,
+        "source_url": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
+        "date_gmt": "2026-11-09T05:00:27",
+        "modified_gmt": "2026-11-21T12:01:05",
+        "source_html_sha256": "d775b75a5ce47949c3a9ef750ef02dd8cb8482eee41ebc5010a8ed3724a0a30d",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860391,
+        "source_url": "https://globalvoices.org/2026/11/07/how-people-in-montenegro-are-making-their-country-cleaner/",
+        "date_gmt": "2026-11-07T08:09:15",
+        "modified_gmt": "2026-11-06T16:09:50",
+        "source_html_sha256": "60724e3b8767610c810dd20ca3aaa7ce96a47e65428f782971a154b3b23826f7",
+        "reuse_cues": [
+          "in partnership with"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860397,
+        "source_url": "https://globalvoices.org/2026/11/05/what-comes-after-networked-authoritarianism/",
+        "date_gmt": "2026-11-05T16:17:00",
+        "modified_gmt": "2026-11-05T18:46:01",
+        "source_html_sha256": "9798a44feb627fc3300c7ca54753b7e55900356ea7c79e4acfffb1e34013685f",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860409,
+        "source_url": "https://globalvoices.org/2026/11/10/in-ukraine-youth-are-finding-their-voices-in-the-digital-democracy/",
+        "date_gmt": "2026-11-10T19:49:12",
+        "modified_gmt": "2026-11-09T19:22:50",
+        "source_html_sha256": "c7401bedef28703f39b48e1f93262b1c31a2728f6d11eb332acb3960af2a7a7a",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860418,
+        "source_url": "https://globalvoices.org/2026/11/14/learning-under-trees-in-the-era-of-ai-the-paradox-of-education-in-mozambique/",
+        "date_gmt": "2026-11-14T18:39:17",
+        "modified_gmt": "2026-11-13T21:35:13",
+        "source_html_sha256": "9cf3754a63dacc733a3ce135ff2fcd2c850ef27c1d1989f48434225d730dc46b",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860420,
+        "source_url": "https://globalvoices.org/2026/11/16/civil-society-questions-decree-that-could-block-access-to-telecommunications-networks-in-mozambique/",
+        "date_gmt": "2026-11-16T08:38:21",
+        "modified_gmt": "2026-11-20T10:49:18",
+        "source_html_sha256": "329a2e7b5ecee959240569eca4e7ac2d28713d550436672759019d486c4ecf4b",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860481,
+        "source_url": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
+        "date_gmt": "2026-11-10T05:36:17",
+        "modified_gmt": "2026-11-10T05:36:42",
+        "source_html_sha256": "346e42d523cb8cef0ef5b4439affafdefb1bc78b06ce3556e8a567e2fa8c2778",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860491,
+        "source_url": "https://globalvoices.org/2026/11/12/can-regenerative-school-gardens-strengthen-food-security-in-cameroon/",
+        "date_gmt": "2026-11-12T07:27:40",
+        "modified_gmt": "2026-11-12T09:30:52",
+        "source_html_sha256": "c5ea990e144bd79c139684fbde2e5c880e8f0e447bbdd8a14ea3f5ec734e04b9",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860518,
+        "source_url": "https://globalvoices.org/2026/11/13/while-russia-tries-to-manipulate-information-local-civil-society-is-teaching-armenians-media-literacy/",
+        "date_gmt": "2026-11-13T20:20:36",
+        "modified_gmt": "2026-11-13T02:46:00",
+        "source_html_sha256": "9ca18b7d362b7ccd744fe5a86de56ddda8064c9188e93c31266e36951e7de401",
+        "reuse_cues": [
+          "in partnership with"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860535,
+        "source_url": "https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/",
+        "date_gmt": "2026-11-11T09:03:35",
+        "modified_gmt": "2026-11-17T21:27:46",
+        "source_html_sha256": "62e39ea12116ec47518015d69433c35c485722175a9d876280002813768d4dd0",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860541,
+        "source_url": "https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/",
+        "date_gmt": "2026-11-19T00:00:00",
+        "modified_gmt": "2026-12-01T03:00:34",
+        "source_html_sha256": "683ce45c97c710fc6ae11767dd27186263e63562da655bde6e404a4b985c6862",
+        "reuse_cues": [
+          "in partnership with",
+          "translation of"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860544,
+        "source_url": "https://globalvoices.org/2026/11/15/madagascar-aims-to-support-biodiversity-by-protecting-marine-areas/",
+        "date_gmt": "2026-11-15T08:11:47",
+        "modified_gmt": "2026-11-13T07:55:17",
+        "source_html_sha256": "e9b2bd38dd8ce6e9b34b935186b4cd779870636b5183a65c1c0476a5e30042c7",
+        "reuse_cues": [
+          "in partnership with",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860551,
+        "source_url": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom/",
+        "date_gmt": "2026-11-23T06:45:21",
+        "modified_gmt": "2026-11-24T04:36:06",
+        "source_html_sha256": "92a649c91e97e0671358ab738ad37db3319635758228e18c80a8be160accb758",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860558,
+        "source_url": "https://globalvoices.org/2026/11/12/trinbagonian-jason-jones-wins-landmark-privy-council-judgement-deeming-buggery-laws-unconstitutional/",
+        "date_gmt": "2026-11-12T20:00:11",
+        "modified_gmt": "2026-11-12T19:49:16",
+        "source_html_sha256": "9a20ea941cf51c420e0fa7903e41c4ad62f485d9d94279a5a4f31948ad486fbe",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860611,
+        "source_url": "https://globalvoices.org/2026/11/16/making-injustice-legal-how-israeli-law-legitimizes-apartheid-genocide-and-impunity/",
+        "date_gmt": "2026-11-16T00:00:00",
+        "modified_gmt": "2026-11-17T08:28:05",
+        "source_html_sha256": "b0d96829ed08fa57548a51af12bc70bb75b0377f86d9d8bf2df5be56dcf732ad",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860655,
+        "source_url": "https://globalvoices.org/2026/11/20/why-japans-anti-hate-measures-fall-short/",
+        "date_gmt": "2026-11-20T00:00:00",
+        "modified_gmt": "2026-11-20T01:43:53",
+        "source_html_sha256": "f1a0462b0626e73490f9891363a4e3a3d285d7d8ef6af9afbb959227ea5f6180",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860658,
+        "source_url": "https://globalvoices.org/2026/11/17/street-medicine-vendors-are-dangerously-filling-haitis-healthcare-gaps/",
+        "date_gmt": "2026-11-17T15:19:06",
+        "modified_gmt": "2026-11-17T13:21:28",
+        "source_html_sha256": "9f761f9be0f9c88a72ab68cc7bad0871162c8ed376b8064bee9751fb5d5de1ff",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860690,
+        "source_url": "https://globalvoices.org/2026/11/14/letter-from-a-jailed-azerbaijani-political-prisoner-reveals-deadly-consequences-of-silence/",
+        "date_gmt": "2026-11-14T06:11:53",
+        "modified_gmt": "2026-11-17T08:27:31",
+        "source_html_sha256": "c2ac807f53e40ad9bc521dc310bb9c23824b822f1d8924557f3690025e16319c",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860736,
+        "source_url": "https://globalvoices.org/2026/11/17/in-win-against-impunity-indonesian-court-orders-the-reform-of-military-justice-law/",
+        "date_gmt": "2026-11-17T06:55:29",
+        "modified_gmt": "2026-11-16T03:57:15",
+        "source_html_sha256": "9ae2202728a4f6dd0a3d1072b020589aaf05d8dee16c6df18e054c088e101c54",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860767,
+        "source_url": "https://globalvoices.org/2026/11/21/rereclaiming-indigenous-culinary-histories-in-nepal/",
+        "date_gmt": "2026-11-21T06:12:59",
+        "modified_gmt": "2026-11-18T06:03:08",
+        "source_html_sha256": "be3e497c44d5f47249d7ed40079197fb7da516366dcabb1a0b94096d10c055aa",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860772,
+        "source_url": "https://globalvoices.org/2026/11/22/breaking-the-silence-pratishtas-journey-from-childhood-abuse-to-advocacy/",
+        "date_gmt": "2026-11-22T06:10:07",
+        "modified_gmt": "2026-11-24T01:07:19",
+        "source_html_sha256": "2433e910c231377e1b77622ced88c9e2248142d0e7f1c6036a597adf14bc0b83",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860814,
+        "source_url": "https://globalvoices.org/2026/11/19/in-moldova-teens-are-learning-about-democracy-and-elections-through-an-app/",
+        "date_gmt": "2026-11-19T00:00:14",
+        "modified_gmt": "2026-11-19T08:15:54",
+        "source_html_sha256": "75e45ab8e2cc3d6f6c4c58fb5c8c6457bcc34f059cdf2eed35ac96a37b3ba39a",
+        "reuse_cues": [
+          "in partnership with"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860834,
+        "source_url": "https://globalvoices.org/2026/11/18/diversifying-funding-was-supposed-to-protect-civil-society-it-did-not/",
+        "date_gmt": "2026-11-18T02:40:58",
+        "modified_gmt": "2026-11-18T02:12:17",
+        "source_html_sha256": "2d38cad39c42cd872d96c3bfd7b0f909d464c4fb75897f994cc6bdc6ae0fa0f5",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860842,
+        "source_url": "https://globalvoices.org/2026/11/18/who-will-respond-jailed-hong-kong-pro-democracy-activist-joshua-wong-fears-being-forgotten-amid-10-year-sentence/",
+        "date_gmt": "2026-11-18T11:48:15",
+        "modified_gmt": "2026-11-20T10:38:29",
+        "source_html_sha256": "8bcb3e83e98bcb2462f210f1d68d5d347b6b795a2ba408ecc4a0bf3f35a84778",
+        "reuse_cues": [
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860854,
+        "source_url": "https://globalvoices.org/2026/11/20/the-ongoing-efforts-to-get-ecocide-recognized-at-the-international-criminal-court/",
+        "date_gmt": "2026-11-20T18:05:05",
+        "modified_gmt": "2026-11-23T09:17:50",
+        "source_html_sha256": "166697c921ed0c2d56a68687fba7e7f303e4bd2c016bcba499389c69ea6cdce9",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860878,
+        "source_url": "https://globalvoices.org/2026/11/18/an-ai-chatbot-can-explain-your-rights-but-can-it-get-you-justice/",
+        "date_gmt": "2026-11-18T18:05:21",
+        "modified_gmt": "2026-11-18T18:04:10",
+        "source_html_sha256": "742febf99e0829a6969ee0709b09f45f758fbe68d3bd5d45ea879364fe00bc3d",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860908,
+        "source_url": "https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/",
+        "date_gmt": "2026-11-25T08:33:17",
+        "modified_gmt": "2026-11-25T02:11:24",
+        "source_html_sha256": "29e733459143fd17c4e28b863fbdd527d36f0daffe036d39ed32da717ab3c5f4",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 860919,
+        "source_url": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict/",
+        "date_gmt": "2026-11-21T18:02:14",
+        "modified_gmt": "2026-11-20T04:26:41",
+        "source_html_sha256": "be320f46a485e383974d5a0f040cfd5b6d0302e5a030705408e4ddef679da57d",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860930,
+        "source_url": "https://globalvoices.org/2026/11/19/sharing-family-histories-about-a-region-in-georgias-democratic-past-and-soviet-repression/",
+        "date_gmt": "2026-11-19T08:00:05",
+        "modified_gmt": "2026-11-18T21:42:06",
+        "source_html_sha256": "c5bec33d331a6812610a4478a14399f68950a7ac863ca96f01d60fc9ded04373",
+        "reuse_cues": [
+          "in partnership with"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 860997,
+        "source_url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
+        "date_gmt": "2026-11-29T08:44:02",
+        "modified_gmt": "2026-11-27T07:49:51",
+        "source_html_sha256": "41458fcc6edabfb7d993a02e07dda5b71d31ed07e3ca77d0ba32ae53b979830a",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 861044,
+        "source_url": "https://globalvoices.org/2026/11/24/in-kyrgyzstan-public-meetings-with-the-president-turn-into-a-quest-to-seek-justice/",
+        "date_gmt": "2026-11-24T06:10:50",
+        "modified_gmt": "2026-11-24T06:07:34",
+        "source_html_sha256": "0aa613dc05d67e8296d433749e2034281fd973fd2e20dfe818b8dc45751ef141",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 861149,
+        "source_url": "https://globalvoices.org/2026/11/27/who-speaks-for-the-voiceless-in-tanzania/",
+        "date_gmt": "2026-11-27T07:54:18",
+        "modified_gmt": "2026-11-27T07:07:12",
+        "source_html_sha256": "8f63afe3960acf34aea1afde8759a033de4745dad41e014c2aae9a5edd09c804",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 861162,
+        "source_url": "https://globalvoices.org/2026/11/26/support-global-voices-january-spotlight-independent-journalism/",
+        "date_gmt": "2026-11-26T08:16:21",
+        "modified_gmt": "2026-11-26T07:40:12",
+        "source_html_sha256": "f7530ac912756b07bb676b98c3544421e19e71a68578f8990296d87efc258826",
+        "reuse_cues": [
+          "translation of"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 861172,
+        "source_url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
+        "date_gmt": "2026-11-27T20:07:43",
+        "modified_gmt": "2026-11-27T07:19:46",
+        "source_html_sha256": "b875838bb23b37c3f3aee783cf565d0f558afcd4279ae4c66542c7e5b699f985",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      },
+      {
+        "id": 861243,
+        "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
+        "date_gmt": "2026-11-28T08:32:56",
+        "modified_gmt": "2026-11-27T20:09:42",
+        "source_html_sha256": "0d3095dab478dceab54ff6af506014bb4f75761cd2e622be2edb243d6b5d86c4",
+        "reuse_cues": [
+          "edited version",
+          "originally published",
+          "republished",
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 861277,
+        "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+        "date_gmt": "2026-11-30T07:46:06",
+        "modified_gmt": "2026-11-30T06:20:04",
+        "source_html_sha256": "38026a469b3d363c3f71d0a79c02345ab0a1e9deabbcedf4097e5156188a6cd3",
+        "reuse_cues": [
+          "with permission"
+        ],
+        "status": "review_reuse_cues"
+      },
+      {
+        "id": 861303,
+        "source_url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+        "date_gmt": "2026-11-30T18:57:15",
+        "modified_gmt": "2026-11-30T04:58:01",
+        "source_html_sha256": "d0812a5181929113f829fcb47f05e3ed2bd0104387e2db3f687e3361ddef4f6f",
+        "reuse_cues": [],
+        "status": "review_origin_and_rights"
+      }
+    ]
+  },
+  "input_sha256": {
+    "phase1_wikipedia_intake.json": "791f89c4de2a4c8f76e88fabebc8baca5b3d8c14fd1a529745b8bd2c2a5bfe3a",
+    "rlvr-wiki-first-revids-20261201.json": "4c6a0db33d83755897064e3cc97437d2c36bfe90f30c3eec16058a6e4636b832",
+    "phase1_news_inventory.json": "450bb312c7e1508b0ebcfc3af311186d3a6ffc005c8fcda7d0aa0984a87ea6e3",
+    "rlvr-gv-posts-20261201-1.json": "6900f420bf1bae30a05659b580fd7b2c5c6cd6278984d5716f6f26691eeb498c",
+    "rlvr-gv-posts-20261201-2.json": "9b7870e49754bc1bdf5285da569c915c32b2e0663bdc977972e4c77e5ae81352"
+  }
+}

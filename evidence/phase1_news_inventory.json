@@ -1,0 +1,969 @@
+{
+  "source": "Global Voices public WordPress API",
+  "query": {
+    "per_page": 100,
+    "order": "asc",
+    "orderby": "date",
+    "after": "2026-09-19T00:00:00",
+    "before": "2026-12-01T00:00:00",
+    "_fields": "id,date_gmt,modified_gmt,link,author"
+  },
+  "publisher_post_count": 136,
+  "known_modification_on_or_before_cutoff": 1,
+  "originality_review_pending": true,
+  "records": [
+    {
+      "id": 858212,
+      "date_gmt": "2026-09-19T08:01:45",
+      "modified_gmt": "2026-09-18T14:10:36",
+      "link": "https://globalvoices.org/2026/09/19/a-place-of-silence-contemplation-and-beauty-can-also-become-a-form-of-resistance-in-conversation-with-catalan-artist-jaume-amigo/",
+      "author": 2325
+    },
+    {
+      "id": 857871,
+      "date_gmt": "2026-09-19T20:06:55",
+      "modified_gmt": "2026-09-19T14:57:46",
+      "link": "https://globalvoices.org/2026/09/19/how-journalism-inspired-a-youth-led-initiative-against-online-harm-in-armenia/",
+      "author": 2649
+    },
+    {
+      "id": 858165,
+      "date_gmt": "2026-09-20T06:35:09",
+      "modified_gmt": "2026-09-25T10:50:14",
+      "link": "https://globalvoices.org/2026/09/20/from-the-streets-to-the-ballot-box-what-hungary-can-teach-serbia/",
+      "author": 2629
+    },
+    {
+      "id": 857805,
+      "date_gmt": "2026-09-20T14:30:33",
+      "modified_gmt": "2026-09-21T07:56:06",
+      "link": "https://globalvoices.org/2026/09/20/how-two-elections-reshaped-the-india-bangladesh-border/",
+      "author": 3272
+    },
+    {
+      "id": 858541,
+      "date_gmt": "2026-09-21T06:21:22",
+      "modified_gmt": "2026-09-21T05:21:44",
+      "link": "https://globalvoices.org/2026/09/21/the-commodification-of-indigenous-cultures-and-traditions/",
+      "author": 3407
+    },
+    {
+      "id": 858338,
+      "date_gmt": "2026-09-21T12:03:52",
+      "modified_gmt": "2026-10-01T11:46:37",
+      "link": "https://globalvoices.org/2026/09/21/what-deep-sea-mining-could-mean-for-jamaicas-fisherfolk/",
+      "author": 3152
+    },
+    {
+      "id": 858522,
+      "date_gmt": "2026-09-21T13:15:19",
+      "modified_gmt": "2026-10-13T11:54:57",
+      "link": "https://globalvoices.org/2026/09/21/russian-tiktokers-wanted-to-vote-for-an-anti-war-agenda-putins-farce-elections-did-not-allow-that/",
+      "author": 2997
+    },
+    {
+      "id": 858399,
+      "date_gmt": "2026-09-22T08:12:06",
+      "modified_gmt": "2026-09-21T08:28:11",
+      "link": "https://globalvoices.org/2026/09/22/technology-facilitated-trafficking-how-bangladeshi-migrants-become-victims-of-recruitment-in-cambodia/",
+      "author": 3272
+    },
+    {
+      "id": 858573,
+      "date_gmt": "2026-09-22T19:36:26",
+      "modified_gmt": "2026-10-23T12:26:12",
+      "link": "https://globalvoices.org/2026/09/22/from-north-to-south-protests-sweep-across-tunisia-is-change-at-hand/",
+      "author": 3179
+    },
+    {
+      "id": 858556,
+      "date_gmt": "2026-09-23T06:04:03",
+      "modified_gmt": "2026-09-21T08:28:44",
+      "link": "https://globalvoices.org/2026/09/23/pskovs-medieval-religious-art-is-being-appropriated-by-the-russian-state-to-support-the-invasion-of-ukraine/",
+      "author": 2997
+    },
+    {
+      "id": 858537,
+      "date_gmt": "2026-09-23T06:42:41",
+      "modified_gmt": "2026-09-21T12:20:32",
+      "link": "https://globalvoices.org/2026/09/23/thai-student-movement-forms-hope-theatre-making-the-stage-its-new-battleground/",
+      "author": 1769
+    },
+    {
+      "id": 858623,
+      "date_gmt": "2026-09-24T10:41:11",
+      "modified_gmt": "2026-09-24T08:44:17",
+      "link": "https://globalvoices.org/2026/09/24/bangladesh-protests-can-change-governments-but-can-they-strengthen-democracy/",
+      "author": 59
+    },
+    {
+      "id": 858619,
+      "date_gmt": "2026-09-24T20:31:08",
+      "modified_gmt": "2026-09-24T06:16:54",
+      "link": "https://globalvoices.org/2026/09/24/trinidad-tobagos-special-operations-bill-and-the-geography-of-development/",
+      "author": 3322
+    },
+    {
+      "id": 858333,
+      "date_gmt": "2026-09-25T06:52:28",
+      "modified_gmt": "2026-11-17T04:19:51",
+      "link": "https://globalvoices.org/2026/09/25/young-japanese-find-new-outlets-for-peace-activism-amid-rising-tensions-in-the-pacific/",
+      "author": 3299
+    },
+    {
+      "id": 858742,
+      "date_gmt": "2026-09-25T09:03:15",
+      "modified_gmt": "2026-10-01T10:23:51",
+      "link": "https://globalvoices.org/2026/09/25/support-global-voices-spotlight-big-tech-and-authoritarianism/",
+      "author": 3238
+    },
+    {
+      "id": 858377,
+      "date_gmt": "2026-09-25T18:58:21",
+      "modified_gmt": "2026-11-12T23:21:57",
+      "link": "https://globalvoices.org/2026/09/25/movement-from-behind-your-gadget/",
+      "author": 1869
+    },
+    {
+      "id": 858673,
+      "date_gmt": "2026-09-26T00:00:00",
+      "modified_gmt": "2026-09-25T09:11:45",
+      "link": "https://globalvoices.org/2026/09/26/an-exiled-myanmar-journalists-story-echoing-publics-voice-and-resilience/",
+      "author": 3295
+    },
+    {
+      "id": 858670,
+      "date_gmt": "2026-09-27T08:20:29",
+      "modified_gmt": "2026-11-18T13:19:23",
+      "link": "https://globalvoices.org/2026/09/27/what-endsars-left-behind-in-nigeria-a-generation-caught-between-protest-politics-and-departure/",
+      "author": 3420
+    },
+    {
+      "id": 858724,
+      "date_gmt": "2026-09-27T13:03:40",
+      "modified_gmt": "2026-10-15T11:09:26",
+      "link": "https://globalvoices.org/2026/09/27/we-cannot-take-it-anymore-haitis-informal-vendors-protest-over-gang-warfare/",
+      "author": 3386
+    },
+    {
+      "id": 858630,
+      "date_gmt": "2026-09-27T22:36:38",
+      "modified_gmt": "2026-11-12T23:23:19",
+      "link": "https://globalvoices.org/2026/09/27/beyond-protest-mob-violence-and-the-struggle-for-institutional-response-in-bangladesh/",
+      "author": 3402
+    },
+    {
+      "id": 858498,
+      "date_gmt": "2026-09-28T06:00:15",
+      "modified_gmt": "2026-09-29T11:07:23",
+      "link": "https://globalvoices.org/2026/09/28/after-five-years-of-war-how-do-ukrainian-small-businesses-survive/",
+      "author": 1402
+    },
+    {
+      "id": 858828,
+      "date_gmt": "2026-09-28T14:37:18",
+      "modified_gmt": "2026-09-28T17:38:22",
+      "link": "https://globalvoices.org/2026/09/28/bye-bye-birdie-the-calypso-king-of-the-world-dies-at-91/",
+      "author": 306
+    },
+    {
+      "id": 858667,
+      "date_gmt": "2026-09-28T18:11:19",
+      "modified_gmt": "2026-11-12T23:25:10",
+      "link": "https://globalvoices.org/2026/09/28/when-telcos-shut-down-the-internet-they-shut-down-protests-for-the-government/",
+      "author": 3413
+    },
+    {
+      "id": 858880,
+      "date_gmt": "2026-09-29T00:00:00",
+      "modified_gmt": "2026-11-12T23:26:15",
+      "link": "https://globalvoices.org/2026/09/29/when-the-right-to-protest-remains-but-protesting-comes-at-a-price/",
+      "author": 2876
+    },
+    {
+      "id": 858934,
+      "date_gmt": "2026-09-29T00:00:00",
+      "modified_gmt": "2026-09-29T10:47:32",
+      "link": "https://globalvoices.org/2026/09/29/equating-protest-with-terrorism-a-narrative-against-dissent/",
+      "author": 2945
+    },
+    {
+      "id": 858669,
+      "date_gmt": "2026-09-30T03:37:48",
+      "modified_gmt": "2026-09-29T10:55:06",
+      "link": "https://globalvoices.org/2026/09/30/who-can-speak-on-behalf-of-the-people-the-new-frontiers-of-protest-in-the-sahel/",
+      "author": 3084
+    },
+    {
+      "id": 858759,
+      "date_gmt": "2026-09-30T14:09:26",
+      "modified_gmt": "2026-09-29T11:00:02",
+      "link": "https://globalvoices.org/2026/09/30/in-brazils-capital-residents-grow-their-own-heat-fighting-solutions/",
+      "author": 3400
+    },
+    {
+      "id": 858611,
+      "date_gmt": "2026-10-01T07:34:18",
+      "modified_gmt": "2026-10-01T07:33:08",
+      "link": "https://globalvoices.org/2026/10/01/west-to-east-energy-east-to-west-computing-the-uyghur-costs-of-chinas-digital-order/",
+      "author": 3360
+    },
+    {
+      "id": 858882,
+      "date_gmt": "2026-10-01T20:45:32",
+      "modified_gmt": "2026-11-13T16:59:26",
+      "link": "https://globalvoices.org/2026/10/01/the-sound-of-resistance/",
+      "author": 2893
+    },
+    {
+      "id": 858962,
+      "date_gmt": "2026-10-02T08:10:31",
+      "modified_gmt": "2026-10-13T20:49:20",
+      "link": "https://globalvoices.org/2026/10/02/how-cambodias-law-on-freedom-parks-curtailed-the-peoples-right-to-protest/",
+      "author": 261
+    },
+    {
+      "id": 858991,
+      "date_gmt": "2026-10-03T18:40:44",
+      "modified_gmt": "2026-10-13T20:51:56",
+      "link": "https://globalvoices.org/2026/10/03/how-a-farmers-protest-in-bucharest-was-inflated-online-then-hijacked/",
+      "author": 1586
+    },
+    {
+      "id": 858983,
+      "date_gmt": "2026-10-05T05:22:25",
+      "modified_gmt": "2026-11-13T17:04:19",
+      "link": "https://globalvoices.org/2026/10/05/too-young-to-run-old-enough-to-protest-west-africas-unfinished-democratic-bargain/",
+      "author": 3241
+    },
+    {
+      "id": 858581,
+      "date_gmt": "2026-10-05T18:37:01",
+      "modified_gmt": "2026-10-08T05:16:05",
+      "link": "https://globalvoices.org/2026/10/05/when-radio-finds-a-new-digital-voice-bringing-romani-language-and-culture-online-in-kosovo/",
+      "author": 2739
+    },
+    {
+      "id": 858429,
+      "date_gmt": "2026-10-06T08:05:24",
+      "modified_gmt": "2026-10-11T16:50:31",
+      "link": "https://globalvoices.org/2026/10/06/young-people-are-bridging-the-climate-divide-for-oceania-and-the-caribbean/",
+      "author": 1586
+    },
+    {
+      "id": 859117,
+      "date_gmt": "2026-10-07T06:20:55",
+      "modified_gmt": "2026-10-09T08:22:02",
+      "link": "https://globalvoices.org/2026/10/07/digital-hopes-real-power-from-connection-to-collective-action/",
+      "author": 362
+    },
+    {
+      "id": 858778,
+      "date_gmt": "2026-10-07T18:02:48",
+      "modified_gmt": "2026-10-13T20:54:16",
+      "link": "https://globalvoices.org/2026/10/07/africas-governments-already-treat-the-internet-as-protest-infrastructure-its-courts-have-not-caught-up/",
+      "author": 1259
+    },
+    {
+      "id": 858442,
+      "date_gmt": "2026-10-08T05:00:54",
+      "modified_gmt": "2026-10-07T02:49:24",
+      "link": "https://globalvoices.org/2026/10/08/el-nino-speeds-climate-crisis-and-tests-latin-americas-food-security/",
+      "author": 3198
+    },
+    {
+      "id": 859174,
+      "date_gmt": "2026-10-08T18:31:42",
+      "modified_gmt": "2026-11-16T15:35:41",
+      "link": "https://globalvoices.org/2026/10/08/alibaba-sues-pentagon-to-denounce-being-classified-as-a-chinese-military-affiliate/",
+      "author": 254
+    },
+    {
+      "id": 859114,
+      "date_gmt": "2026-10-09T06:15:45",
+      "modified_gmt": "2026-10-07T20:37:39",
+      "link": "https://globalvoices.org/2026/10/09/subsea-cables-and-oil-pipelines-the-infrastructure-linking-ai-empire-and-occupation/",
+      "author": 1586
+    },
+    {
+      "id": 859195,
+      "date_gmt": "2026-10-09T19:22:38",
+      "modified_gmt": "2026-11-16T15:36:46",
+      "link": "https://globalvoices.org/2026/10/09/trumps-agreements-on-reciprocal-trade-arts-threaten-equitable-access-to-the-internet-in-global-south/",
+      "author": 2689
+    },
+    {
+      "id": 858599,
+      "date_gmt": "2026-10-10T04:00:43",
+      "modified_gmt": "2026-10-07T02:50:18",
+      "link": "https://globalvoices.org/2026/10/10/how-ecuador-is-fighting-to-keep-industrial-trans-fats-off-the-food-shelf/",
+      "author": 2847
+    },
+    {
+      "id": 859020,
+      "date_gmt": "2026-10-11T18:00:47",
+      "modified_gmt": "2026-10-13T21:01:25",
+      "link": "https://globalvoices.org/2026/10/11/when-free-speech-has-a-price-youth-voices-in-mozambique/",
+      "author": 2012
+    },
+    {
+      "id": 859189,
+      "date_gmt": "2026-10-12T06:39:35",
+      "modified_gmt": "2026-10-12T11:26:22",
+      "link": "https://globalvoices.org/2026/10/12/bangladesh-malaysia-recruitment-reforms-revive-old-questions-over-the-cost-of-migration/",
+      "author": 3402
+    },
+    {
+      "id": 859396,
+      "date_gmt": "2026-10-12T20:34:34",
+      "modified_gmt": "2026-10-12T19:38:43",
+      "link": "https://globalvoices.org/2026/10/12/what-african-elections-can-learn-from-the-borana-gadaa-system/",
+      "author": 3057
+    },
+    {
+      "id": 859209,
+      "date_gmt": "2026-10-13T07:48:55",
+      "modified_gmt": "2026-10-15T21:16:51",
+      "link": "https://globalvoices.org/2026/10/13/poetry-book-promotes-chabacano-asias-only-spanish-based-creole-language/",
+      "author": 261
+    },
+    {
+      "id": 859352,
+      "date_gmt": "2026-10-13T18:21:20",
+      "modified_gmt": "2026-10-13T15:12:30",
+      "link": "https://globalvoices.org/2026/10/13/after-flood-disasters-nepal-needs-clear-numbers-on-aid-and-a-reconstruction-plan/",
+      "author": 3408
+    },
+    {
+      "id": 859064,
+      "date_gmt": "2026-10-14T04:00:02",
+      "modified_gmt": "2026-10-13T23:13:16",
+      "link": "https://globalvoices.org/2026/10/14/in-kyrgyzstan-persons-with-disabilities-are-collecting-proof-of-physical-barriers-to-hold-the-government-accountable/",
+      "author": 3095
+    },
+    {
+      "id": 859339,
+      "date_gmt": "2026-10-14T18:22:53",
+      "modified_gmt": "2026-11-13T17:26:47",
+      "link": "https://globalvoices.org/2026/10/14/norways-telenor-telecom-faces-lawsuit-for-giving-user-data-to-myanmars-junta/",
+      "author": 261
+    },
+    {
+      "id": 859237,
+      "date_gmt": "2026-10-15T04:00:07",
+      "modified_gmt": "2026-11-09T19:43:06",
+      "link": "https://globalvoices.org/2026/10/15/how-authoritarian-states-are-building-an-international-market-for-digital-surveillance/",
+      "author": 2997
+    },
+    {
+      "id": 858456,
+      "date_gmt": "2026-10-15T18:30:01",
+      "modified_gmt": "2026-10-14T13:50:12",
+      "link": "https://globalvoices.org/2026/10/15/perus-indigenous-people-in-cutivireni-and-oviri-take-the-front-line-against-amazon-wildfires/",
+      "author": 3412
+    },
+    {
+      "id": 859424,
+      "date_gmt": "2026-10-16T05:03:29",
+      "modified_gmt": "2026-10-21T19:29:51",
+      "link": "https://globalvoices.org/2026/10/16/hong-kong-police-launch-ai-powered-national-security-platform-for-school-pupils/",
+      "author": 1814
+    },
+    {
+      "id": 859214,
+      "date_gmt": "2026-10-16T13:10:39",
+      "modified_gmt": "2026-10-15T12:14:14",
+      "link": "https://globalvoices.org/2026/10/16/how-an-extremist-network-articulated-a-hoax-linking-brazils-president-lula-to-child-abuse-on-x/",
+      "author": 1392
+    },
+    {
+      "id": 859183,
+      "date_gmt": "2026-10-17T08:07:27",
+      "modified_gmt": "2026-10-14T17:22:13",
+      "link": "https://globalvoices.org/2026/10/17/at-the-un-plans-for-a-global-coalition-to-attack-lgbtq-and-reproductive-rights/",
+      "author": 3387
+    },
+    {
+      "id": 859400,
+      "date_gmt": "2026-10-18T08:36:42",
+      "modified_gmt": "2026-10-14T17:37:37",
+      "link": "https://globalvoices.org/2026/10/18/activists-push-pakistan-to-recognise-and-support-people-with-albinism/",
+      "author": 3333
+    },
+    {
+      "id": 859389,
+      "date_gmt": "2026-10-19T05:37:23",
+      "modified_gmt": "2026-10-18T21:16:28",
+      "link": "https://globalvoices.org/2026/10/19/students-air-their-frustrations-anonymously-online-as-emigration-tempts-many-young-people-in-north-macedonia/",
+      "author": 2997
+    },
+    {
+      "id": 859504,
+      "date_gmt": "2026-10-19T20:11:30",
+      "modified_gmt": "2026-11-16T15:38:40",
+      "link": "https://globalvoices.org/2026/10/19/anthropic-exposes-ai-operation-that-drc-journalists-never-knew-existed/",
+      "author": 1826
+    },
+    {
+      "id": 859392,
+      "date_gmt": "2026-10-20T15:10:41",
+      "modified_gmt": "2026-11-13T16:26:45",
+      "link": "https://globalvoices.org/2026/10/20/how-a-civic-tech-platform-is-helping-women-in-serbia-get-home-safely/",
+      "author": 2997
+    },
+    {
+      "id": 859596,
+      "date_gmt": "2026-10-20T20:06:51",
+      "modified_gmt": "2026-10-20T19:54:18",
+      "link": "https://globalvoices.org/2026/10/20/built-for-boats-adrift-on-land-bangladeshs-bede-community-struggles-with-a-fixed-address-system/",
+      "author": 3416
+    },
+    {
+      "id": 859639,
+      "date_gmt": "2026-10-21T15:31:05",
+      "modified_gmt": "2026-10-23T12:20:51",
+      "link": "https://globalvoices.org/2026/10/21/when-big-tech-becomes-a-tool-of-state-control-in-kenya/",
+      "author": 1586
+    },
+    {
+      "id": 859633,
+      "date_gmt": "2026-10-21T20:19:57",
+      "modified_gmt": "2026-10-21T19:43:22",
+      "link": "https://globalvoices.org/2026/10/21/palestine-is-already-living-under-the-big-tech-authoritarianism-the-world-is-being-sold/",
+      "author": 1586
+    },
+    {
+      "id": 859580,
+      "date_gmt": "2026-10-21T23:56:56",
+      "modified_gmt": "2026-10-21T19:42:51",
+      "link": "https://globalvoices.org/2026/10/21/protest-as-a-pillar-of-democracy/",
+      "author": 3235
+    },
+    {
+      "id": 859766,
+      "date_gmt": "2026-10-22T12:20:06",
+      "modified_gmt": "2026-10-22T18:09:09",
+      "link": "https://globalvoices.org/2026/10/22/what-telecoms-leave-behind-when-they-exit-a-country/",
+      "author": 3413
+    },
+    {
+      "id": 859131,
+      "date_gmt": "2026-10-22T20:06:56",
+      "modified_gmt": "2026-11-17T14:09:51",
+      "link": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
+      "author": 2715
+    },
+    {
+      "id": 859785,
+      "date_gmt": "2026-10-22T23:55:44",
+      "modified_gmt": "2026-10-22T19:58:28",
+      "link": "https://globalvoices.org/2026/10/22/riddims-against-copyright/",
+      "author": 2738
+    },
+    {
+      "id": 859649,
+      "date_gmt": "2026-10-23T01:59:47",
+      "modified_gmt": "2026-10-26T11:42:09",
+      "link": "https://globalvoices.org/2026/10/23/independent-journalism-under-siege-in-georgia/",
+      "author": 3419
+    },
+    {
+      "id": 859530,
+      "date_gmt": "2026-10-23T08:51:01",
+      "modified_gmt": "2026-11-13T17:06:57",
+      "link": "https://globalvoices.org/2026/10/23/complementary-forces-why-activism-needs-art-to-drive-action/",
+      "author": 1586
+    },
+    {
+      "id": 859719,
+      "date_gmt": "2026-10-23T22:05:56",
+      "modified_gmt": "2026-10-23T12:14:14",
+      "link": "https://globalvoices.org/2026/10/23/in-bosnia-and-herzegovina-children-with-down-syndrome-are-using-a-video-game-to-safely-navigate-the-internet/",
+      "author": 3095
+    },
+    {
+      "id": 859616,
+      "date_gmt": "2026-10-24T08:55:06",
+      "modified_gmt": "2026-11-13T18:51:24",
+      "link": "https://globalvoices.org/2026/10/24/in-brazils-elections-big-techs-transparency-and-cooperation-policies-translate-as-governance-washing-according-to-this-expert/",
+      "author": 1392
+    },
+    {
+      "id": 859645,
+      "date_gmt": "2026-10-24T18:11:42",
+      "modified_gmt": "2026-10-23T15:14:52",
+      "link": "https://globalvoices.org/2026/10/24/big-tech-and-authoritarian-states-belarus/",
+      "author": 2997
+    },
+    {
+      "id": 859658,
+      "date_gmt": "2026-10-25T09:23:17",
+      "modified_gmt": "2026-10-26T20:05:25",
+      "link": "https://globalvoices.org/2026/10/25/queer-mediums-of-the-cult-of-maria-lionza-are-redefining-the-gender-binary-in-venezuelas-sacred-mountain/",
+      "author": 3417
+    },
+    {
+      "id": 857538,
+      "date_gmt": "2026-10-25T16:00:16",
+      "modified_gmt": "2026-10-28T12:00:05",
+      "link": "https://globalvoices.org/2026/10/25/between-two-shores-the-monhes-nationality-and-a-sense-of-belonging-in-mozambique/",
+      "author": 2012
+    },
+    {
+      "id": 859584,
+      "date_gmt": "2026-10-26T08:30:41",
+      "modified_gmt": "2026-10-24T21:10:54",
+      "link": "https://globalvoices.org/2026/10/26/vote-young-yet-govern-much-later-west-african-youths-struggle-for-power/",
+      "author": 1826
+    },
+    {
+      "id": 859250,
+      "date_gmt": "2026-10-26T19:45:17",
+      "modified_gmt": "2026-11-09T19:40:04",
+      "link": "https://globalvoices.org/2026/10/26/volunteers-from-poland-remember-how-poles-opened-their-homes-to-ukrainian-refugees-in-2022/",
+      "author": 3184
+    },
+    {
+      "id": 859801,
+      "date_gmt": "2026-10-27T08:59:12",
+      "modified_gmt": "2026-11-09T06:38:28",
+      "link": "https://globalvoices.org/2026/10/27/fish-scarcity-tar-balls-and-displaced-dolphins-the-hidden-costs-of-offshore-platforms-in-cameroon-waters/",
+      "author": 2885
+    },
+    {
+      "id": 859135,
+      "date_gmt": "2026-10-27T21:10:54",
+      "modified_gmt": "2026-10-27T12:22:18",
+      "link": "https://globalvoices.org/2026/10/27/warning-signals-venezuela-and-the-risk-of-ai-powered-chinese-digital-authoritarianism/",
+      "author": 3189
+    },
+    {
+      "id": 859842,
+      "date_gmt": "2026-10-28T07:51:42",
+      "modified_gmt": "2026-11-09T06:56:15",
+      "link": "https://globalvoices.org/2026/10/28/bangladesh-weighs-tougher-cyber-law-as-ai-generated-abuse-targets-women/",
+      "author": 3416
+    },
+    {
+      "id": 859784,
+      "date_gmt": "2026-10-28T15:25:02",
+      "modified_gmt": "2026-11-09T19:29:36",
+      "link": "https://globalvoices.org/2026/10/28/support-global-voices-spotlight-justice-as-infrastructure/",
+      "author": 3238
+    },
+    {
+      "id": 859899,
+      "date_gmt": "2026-10-29T13:40:53",
+      "modified_gmt": "2026-10-29T13:39:19",
+      "link": "https://globalvoices.org/2026/10/29/in-albania-rural-youth-are-campaigning-to-solve-local-environmental-problems/",
+      "author": 3095
+    },
+    {
+      "id": 859877,
+      "date_gmt": "2026-10-29T18:13:03",
+      "modified_gmt": "2026-10-28T22:13:32",
+      "link": "https://globalvoices.org/2026/10/29/a-myanmar-journalists-reflection-when-other-peoples-pain-becomes-part-of-you/",
+      "author": 3295
+    },
+    {
+      "id": 859908,
+      "date_gmt": "2026-10-29T23:06:48",
+      "modified_gmt": "2026-11-13T16:32:05",
+      "link": "https://globalvoices.org/2026/10/29/a-digital-publication-sheds-light-on-turkeys-prison-system/",
+      "author": 2997
+    },
+    {
+      "id": 859950,
+      "date_gmt": "2026-10-30T08:16:14",
+      "modified_gmt": "2026-10-28T22:14:07",
+      "link": "https://globalvoices.org/2026/10/30/how-one-haitian-entrepreneur-found-success-by-supporting-all-things-local/",
+      "author": 3386
+    },
+    {
+      "id": 859927,
+      "date_gmt": "2026-10-30T16:37:15",
+      "modified_gmt": "2026-10-30T15:47:00",
+      "link": "https://globalvoices.org/2026/10/30/how-the-streets-and-a-social-media-army-led-lula-to-a-historic-win-in-brazil/",
+      "author": 2553
+    },
+    {
+      "id": 859855,
+      "date_gmt": "2026-10-30T19:30:47",
+      "modified_gmt": "2026-11-04T14:17:53",
+      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
+      "author": 1586
+    },
+    {
+      "id": 860037,
+      "date_gmt": "2026-10-31T13:38:41",
+      "modified_gmt": "2026-10-29T13:40:13",
+      "link": "https://globalvoices.org/2026/10/31/in-kazakhstan-rural-women-are-forming-collectives-to-improve-their-livelihoods/",
+      "author": 3095
+    },
+    {
+      "id": 860175,
+      "date_gmt": "2026-11-02T18:08:55",
+      "modified_gmt": "2026-11-13T11:41:48",
+      "link": "https://globalvoices.org/2026/11/02/brazilian-lefts-quest-to-tame-meta-a-narrative-of-denouncement-and-resistance/",
+      "author": 2945
+    },
+    {
+      "id": 860064,
+      "date_gmt": "2026-11-02T23:49:55",
+      "modified_gmt": "2026-11-02T18:52:17",
+      "link": "https://globalvoices.org/2026/11/02/in-kosovo-a-new-app-makes-reporting-problems-to-the-government-fast-and-easy/",
+      "author": 3095
+    },
+    {
+      "id": 860136,
+      "date_gmt": "2026-11-03T03:21:48",
+      "modified_gmt": "2026-11-04T02:21:37",
+      "link": "https://globalvoices.org/2026/11/03/unpacking-hong-kongs-rule-of-law-score-according-to-the-world-justice-projects-ranking/",
+      "author": 254
+    },
+    {
+      "id": 860140,
+      "date_gmt": "2026-11-03T15:56:04",
+      "modified_gmt": "2026-11-10T05:37:51",
+      "link": "https://globalvoices.org/2026/11/03/egypts-crackdown-on-independent-media-reaches-mada-masr-as-editor-faces-trial/",
+      "author": 3229
+    },
+    {
+      "id": 860151,
+      "date_gmt": "2026-11-04T05:26:29",
+      "modified_gmt": "2026-11-03T16:17:11",
+      "link": "https://globalvoices.org/2026/11/04/tracing-the-recruitment-trap-behind-russias-war/",
+      "author": 3272
+    },
+    {
+      "id": 860027,
+      "date_gmt": "2026-11-04T17:38:28",
+      "modified_gmt": "2026-11-04T21:12:39",
+      "link": "https://globalvoices.org/2026/11/04/the-scandals-and-suspects-surrounding-flavio-bolsonaro-according-to-the-brazilian-press/",
+      "author": 2553
+    },
+    {
+      "id": 860166,
+      "date_gmt": "2026-11-05T06:03:41",
+      "modified_gmt": "2026-11-04T03:42:12",
+      "link": "https://globalvoices.org/2026/11/05/unmarried-chinese-women-are-rewriting-the-marriage-script/",
+      "author": 3362
+    },
+    {
+      "id": 860397,
+      "date_gmt": "2026-11-05T16:17:00",
+      "modified_gmt": "2026-11-05T18:46:01",
+      "link": "https://globalvoices.org/2026/11/05/what-comes-after-networked-authoritarianism/",
+      "author": 3
+    },
+    {
+      "id": 860226,
+      "date_gmt": "2026-11-06T01:38:56",
+      "modified_gmt": "2026-11-06T01:38:56",
+      "link": "https://globalvoices.org/2026/11/06/global-voices-condemns-the-attacks-on-albanian-fact-checking-service-faktoje/",
+      "author": 1302
+    },
+    {
+      "id": 860221,
+      "date_gmt": "2026-11-06T06:00:36",
+      "modified_gmt": "2026-11-09T19:28:52",
+      "link": "https://globalvoices.org/2026/11/06/venezuela-welcomes-opposition-leader-maria-corina-machado-home/",
+      "author": 3421
+    },
+    {
+      "id": 860391,
+      "date_gmt": "2026-11-07T08:09:15",
+      "modified_gmt": "2026-11-06T16:09:50",
+      "link": "https://globalvoices.org/2026/11/07/how-people-in-montenegro-are-making-their-country-cleaner/",
+      "author": 2997
+    },
+    {
+      "id": 860353,
+      "date_gmt": "2026-11-08T14:12:02",
+      "modified_gmt": "2026-11-06T21:13:16",
+      "link": "https://globalvoices.org/2026/11/08/beyond-the-beaches-the-dominican-republic-and-the-global-debate-over-deep-sea-mining/",
+      "author": 3268
+    },
+    {
+      "id": 860372,
+      "date_gmt": "2026-11-09T05:00:27",
+      "modified_gmt": "2026-11-21T12:01:05",
+      "link": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
+      "author": 2711
+    },
+    {
+      "id": 860143,
+      "date_gmt": "2026-11-09T07:34:09",
+      "modified_gmt": "2026-11-09T07:35:30",
+      "link": "https://globalvoices.org/2026/11/09/big-tech-ai-and-the-quiet-expansion-of-digital-surveillance-in-nigeria/",
+      "author": 3420
+    },
+    {
+      "id": 860187,
+      "date_gmt": "2026-11-09T20:03:48",
+      "modified_gmt": "2026-11-09T07:37:07",
+      "link": "https://globalvoices.org/2026/11/09/from-a-quiet-life-to-the-terror-of-armed-gangs-the-story-of-haitis-kenscoff-district/",
+      "author": 3386
+    },
+    {
+      "id": 860481,
+      "date_gmt": "2026-11-10T05:36:17",
+      "modified_gmt": "2026-11-10T05:36:42",
+      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
+      "author": 2744
+    },
+    {
+      "id": 860409,
+      "date_gmt": "2026-11-10T19:49:12",
+      "modified_gmt": "2026-11-09T19:22:50",
+      "link": "https://globalvoices.org/2026/11/10/in-ukraine-youth-are-finding-their-voices-in-the-digital-democracy/",
+      "author": 3095
+    },
+    {
+      "id": 860191,
+      "date_gmt": "2026-11-11T00:14:49",
+      "modified_gmt": "2026-11-22T14:40:27",
+      "link": "https://globalvoices.org/2026/11/11/estoring-social-media-access-comes-at-a-cost-in-gabon/",
+      "author": 1826
+    },
+    {
+      "id": 860535,
+      "date_gmt": "2026-11-11T09:03:35",
+      "modified_gmt": "2026-11-17T21:27:46",
+      "link": "https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/",
+      "author": 3423
+    },
+    {
+      "id": 860491,
+      "date_gmt": "2026-11-12T07:27:40",
+      "modified_gmt": "2026-11-12T09:30:52",
+      "link": "https://globalvoices.org/2026/11/12/can-regenerative-school-gardens-strengthen-food-security-in-cameroon/",
+      "author": 3311
+    },
+    {
+      "id": 860258,
+      "date_gmt": "2026-11-12T14:00:33",
+      "modified_gmt": "2026-11-11T18:56:53",
+      "link": "https://globalvoices.org/2026/11/12/ecuadorian-youth-unite-against-neoliberal-models-and-state-violence/",
+      "author": 3372
+    },
+    {
+      "id": 860558,
+      "date_gmt": "2026-11-12T20:00:11",
+      "modified_gmt": "2026-11-12T19:49:16",
+      "link": "https://globalvoices.org/2026/11/12/trinbagonian-jason-jones-wins-landmark-privy-council-judgement-deeming-buggery-laws-unconstitutional/",
+      "author": 306
+    },
+    {
+      "id": 859567,
+      "date_gmt": "2026-11-13T03:00:41",
+      "modified_gmt": "2026-11-13T15:07:31",
+      "link": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/",
+      "author": 323
+    },
+    {
+      "id": 860518,
+      "date_gmt": "2026-11-13T20:20:36",
+      "modified_gmt": "2026-11-13T02:46:00",
+      "link": "https://globalvoices.org/2026/11/13/while-russia-tries-to-manipulate-information-local-civil-society-is-teaching-armenians-media-literacy/",
+      "author": 2997
+    },
+    {
+      "id": 860690,
+      "date_gmt": "2026-11-14T06:11:53",
+      "modified_gmt": "2026-11-17T08:27:31",
+      "link": "https://globalvoices.org/2026/11/14/letter-from-a-jailed-azerbaijani-political-prisoner-reveals-deadly-consequences-of-silence/",
+      "author": 2740
+    },
+    {
+      "id": 860418,
+      "date_gmt": "2026-11-14T18:39:17",
+      "modified_gmt": "2026-11-13T21:35:13",
+      "link": "https://globalvoices.org/2026/11/14/learning-under-trees-in-the-era-of-ai-the-paradox-of-education-in-mozambique/",
+      "author": 3416
+    },
+    {
+      "id": 860544,
+      "date_gmt": "2026-11-15T08:11:47",
+      "modified_gmt": "2026-11-13T07:55:17",
+      "link": "https://globalvoices.org/2026/11/15/madagascar-aims-to-support-biodiversity-by-protecting-marine-areas/",
+      "author": 3288
+    },
+    {
+      "id": 860420,
+      "date_gmt": "2026-11-16T08:38:21",
+      "modified_gmt": "2026-11-20T10:49:18",
+      "link": "https://globalvoices.org/2026/11/16/civil-society-questions-decree-that-could-block-access-to-telecommunications-networks-in-mozambique/",
+      "author": 3416
+    },
+    {
+      "id": 860611,
+      "date_gmt": "2026-11-16T00:00:00",
+      "modified_gmt": "2026-11-17T08:28:05",
+      "link": "https://globalvoices.org/2026/11/16/making-injustice-legal-how-israeli-law-legitimizes-apartheid-genocide-and-impunity/",
+      "author": 3229
+    },
+    {
+      "id": 860736,
+      "date_gmt": "2026-11-17T06:55:29",
+      "modified_gmt": "2026-11-16T03:57:15",
+      "link": "https://globalvoices.org/2026/11/17/in-win-against-impunity-indonesian-court-orders-the-reform-of-military-justice-law/",
+      "author": 261
+    },
+    {
+      "id": 860658,
+      "date_gmt": "2026-11-17T15:19:06",
+      "modified_gmt": "2026-11-17T13:21:28",
+      "link": "https://globalvoices.org/2026/11/17/street-medicine-vendors-are-dangerously-filling-haitis-healthcare-gaps/",
+      "author": 3386
+    },
+    {
+      "id": 860834,
+      "date_gmt": "2026-11-18T02:40:58",
+      "modified_gmt": "2026-11-18T02:12:17",
+      "link": "https://globalvoices.org/2026/11/18/diversifying-funding-was-supposed-to-protect-civil-society-it-did-not/",
+      "author": 3051
+    },
+    {
+      "id": 860842,
+      "date_gmt": "2026-11-18T11:48:15",
+      "modified_gmt": "2026-11-20T10:38:29",
+      "link": "https://globalvoices.org/2026/11/18/who-will-respond-jailed-hong-kong-pro-democracy-activist-joshua-wong-fears-being-forgotten-amid-10-year-sentence/",
+      "author": 1814
+    },
+    {
+      "id": 860878,
+      "date_gmt": "2026-11-18T18:05:21",
+      "modified_gmt": "2026-11-18T18:04:10",
+      "link": "https://globalvoices.org/2026/11/18/an-ai-chatbot-can-explain-your-rights-but-can-it-get-you-justice/",
+      "author": 3423
+    },
+    {
+      "id": 860814,
+      "date_gmt": "2026-11-19T00:00:14",
+      "modified_gmt": "2026-11-19T08:15:54",
+      "link": "https://globalvoices.org/2026/11/19/in-moldova-teens-are-learning-about-democracy-and-elections-through-an-app/",
+      "author": 2997
+    },
+    {
+      "id": 860541,
+      "date_gmt": "2026-11-19T00:00:00",
+      "modified_gmt": "2026-12-01T03:00:34",
+      "link": "https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/",
+      "author": 3238
+    },
+    {
+      "id": 860930,
+      "date_gmt": "2026-11-19T08:00:05",
+      "modified_gmt": "2026-11-18T21:42:06",
+      "link": "https://globalvoices.org/2026/11/19/sharing-family-histories-about-a-region-in-georgias-democratic-past-and-soviet-repression/",
+      "author": 2997
+    },
+    {
+      "id": 860655,
+      "date_gmt": "2026-11-20T00:00:00",
+      "modified_gmt": "2026-11-20T01:43:53",
+      "link": "https://globalvoices.org/2026/11/20/why-japans-anti-hate-measures-fall-short/",
+      "author": 3299
+    },
+    {
+      "id": 860854,
+      "date_gmt": "2026-11-20T18:05:05",
+      "modified_gmt": "2026-11-23T09:17:50",
+      "link": "https://globalvoices.org/2026/11/20/the-ongoing-efforts-to-get-ecocide-recognized-at-the-international-criminal-court/",
+      "author": 2893
+    },
+    {
+      "id": 860767,
+      "date_gmt": "2026-11-21T06:12:59",
+      "modified_gmt": "2026-11-18T06:03:08",
+      "link": "https://globalvoices.org/2026/11/21/rereclaiming-indigenous-culinary-histories-in-nepal/",
+      "author": 1456
+    },
+    {
+      "id": 860919,
+      "date_gmt": "2026-11-21T18:02:14",
+      "modified_gmt": "2026-11-20T04:26:41",
+      "link": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict/",
+      "author": 3303
+    },
+    {
+      "id": 860772,
+      "date_gmt": "2026-11-22T06:10:07",
+      "modified_gmt": "2026-11-24T01:07:19",
+      "link": "https://globalvoices.org/2026/11/22/breaking-the-silence-pratishtas-journey-from-childhood-abuse-to-advocacy/",
+      "author": 3408
+    },
+    {
+      "id": 860551,
+      "date_gmt": "2026-11-23T06:45:21",
+      "modified_gmt": "2026-11-24T04:36:06",
+      "link": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom/",
+      "author": 1826
+    },
+    {
+      "id": 861044,
+      "date_gmt": "2026-11-24T06:10:50",
+      "modified_gmt": "2026-11-24T06:07:34",
+      "link": "https://globalvoices.org/2026/11/24/in-kyrgyzstan-public-meetings-with-the-president-turn-into-a-quest-to-seek-justice/",
+      "author": 3095
+    },
+    {
+      "id": 860908,
+      "date_gmt": "2026-11-25T08:33:17",
+      "modified_gmt": "2026-11-25T02:11:24",
+      "link": "https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/",
+      "author": 1586
+    },
+    {
+      "id": 861162,
+      "date_gmt": "2026-11-26T08:16:21",
+      "modified_gmt": "2026-11-26T07:40:12",
+      "link": "https://globalvoices.org/2026/11/26/support-global-voices-january-spotlight-independent-journalism/",
+      "author": 3238
+    },
+    {
+      "id": 861149,
+      "date_gmt": "2026-11-27T07:54:18",
+      "modified_gmt": "2026-11-27T07:07:12",
+      "link": "https://globalvoices.org/2026/11/27/who-speaks-for-the-voiceless-in-tanzania/",
+      "author": 3132
+    },
+    {
+      "id": 861172,
+      "date_gmt": "2026-11-27T20:07:43",
+      "modified_gmt": "2026-11-27T07:19:46",
+      "link": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
+      "author": 261
+    },
+    {
+      "id": 861243,
+      "date_gmt": "2026-11-28T08:32:56",
+      "modified_gmt": "2026-11-27T20:09:42",
+      "link": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
+      "author": 3400
+    },
+    {
+      "id": 860997,
+      "date_gmt": "2026-11-29T08:44:02",
+      "modified_gmt": "2026-11-27T07:49:51",
+      "link": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
+      "author": 1826
+    },
+    {
+      "id": 861277,
+      "date_gmt": "2026-11-30T07:46:06",
+      "modified_gmt": "2026-11-30T06:20:04",
+      "link": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "author": 1648
+    },
+    {
+      "id": 861303,
+      "date_gmt": "2026-11-30T18:57:15",
+      "modified_gmt": "2026-11-30T04:58:01",
+      "link": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+      "author": 2945
+    }
+  ],
+  "license_policy": "https://globalvoices.org/about/global-voices-attribution-policy/"
+}
